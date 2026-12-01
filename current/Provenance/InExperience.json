@@ -1,52 +1,48 @@
 {
   "hashes": {
-    "PatchRoot/CoreScripts/Assets.txt": "5b4428ba2fe64cc448f4c46e2904794d00f0597ebcd256e62a38c44a20a43013",
+    "PatchRoot/CoreScripts/Assets.txt": "4d2fee257305e69ae3c3bc8a865a0155c5eb3a4894609cb58cbd8e39d7b3c333",
     "PatchRoot/CoreScripts/CoreScriptLocalization.json": "2cc84a6a872e1d34c1ef06d4424bd238b9c40828bcca62f82cd848cb82c50b81",
     "PatchRoot/CoreScripts/CoreScriptLocalizationTrimmed.json": "c1cf0c578093019fad01b906b2190d43a915babf504d9eb0afa2813c873591a7",
-    "PatchRoot/DataModelInstances/CorePackages/Packages/_Index/Facet/Facet/Upstream/vendor/compose/roblox/.luaurc.txt": "cc48087cfb78f2521c00a073ee5349eb0490f29995b985428d61f7ab64b8bb75",
     "PatchRoot/DataModelInstances/CorePackages/Packages/_Index/Resources/Resources/.luaurc.txt": "f0b3dd3cd533e9cd2446ba7555c1e66335d853c322625a0de96bf366f368ab05",
-    "PatchRoot/DataModelInstances/CorePackages/Packages/_Index/Signals-2c6549f3-b2eb785e/Signals/.luaurc.txt": "f0b3dd3cd533e9cd2446ba7555c1e66335d853c322625a0de96bf366f368ab05",
-    "PatchRoot/DataModelInstances/CorePackages/Packages/_Index/Signals-b8523d96-f281715e/Signals/.luaurc.txt": "f0b3dd3cd533e9cd2446ba7555c1e66335d853c322625a0de96bf366f368ab05",
+    "PatchRoot/DataModelInstances/CorePackages/Packages/_Index/Signals/Signals/.luaurc.txt": "f0b3dd3cd533e9cd2446ba7555c1e66335d853c322625a0de96bf366f368ab05",
     "PatchRoot/DataModelInstances/CorePackages/Packages/_Index/SignalsExperimental/SignalsExperimental/.luaurc.txt": "f0b3dd3cd533e9cd2446ba7555c1e66335d853c322625a0de96bf366f368ab05",
-    "PatchRoot/DataModelInstances/CorePackages/Packages/_Index/SignalsFlags/SignalsFlags/.luaurc.txt": "f0b3dd3cd533e9cd2446ba7555c1e66335d853c322625a0de96bf366f368ab05",
     "PatchRoot/DataModelInstances/CorePackages/Packages/_Index/SignalsReact/SignalsReact/.luaurc.txt": "f0b3dd3cd533e9cd2446ba7555c1e66335d853c322625a0de96bf366f368ab05",
-    "PatchRoot/DataModelInstances/CorePackages/Packages/_Index/SignalsScheduler-2c6549f3-b2eb785e/SignalsScheduler/.luaurc.txt": "f0b3dd3cd533e9cd2446ba7555c1e66335d853c322625a0de96bf366f368ab05",
-    "PatchRoot/DataModelInstances/CorePackages/Packages/_Index/SignalsScheduler-b8523d96-f281715e/SignalsScheduler/.luaurc.txt": "f0b3dd3cd533e9cd2446ba7555c1e66335d853c322625a0de96bf366f368ab05",
-    "instances.json": "602706b668d251d93aae650c225eae8df9ad918fe9e87ad11619c351e2eab7e6",
-    "latest-asset.json": "841574abb8aff355d70d7d7c4f069dd504adc539ed6285797ee8db58249c9c8f",
-    "metadata.json": "bc531b2a9daefaa52ef8598576d58850ccae748dcdd0d423020a903035e86832",
-    "ota-config.json": "7873b4e63ac4c74ea350407acca824f3d9c73ae8d44ac40655eec8863ed8d630"
+    "PatchRoot/DataModelInstances/CorePackages/Packages/_Index/SignalsScheduler/SignalsScheduler/.luaurc.txt": "f0b3dd3cd533e9cd2446ba7555c1e66335d853c322625a0de96bf366f368ab05",
+    "instances.json": "e0c1f02ba7d6f6a00a39c7655d96e2a4f22c55a17bba2af9f4a45283e1d97664",
+    "latest-asset.json": "d314e0bc52bdbf4d7557ffedce38defb25131c79dc216f567b876f0786cad332",
+    "metadata.json": "6b161c6248452354c7ffc89cf461d599ab847af0f0cce2dbbdab65844f857437",
+    "ota-config.json": "e3b559a769f16e28cf7fe26caf63ea0c5747dc8dbad02074a50876362b4d5300"
   },
-  "id": "faf8b01d8b5b57808b8e008d01fe299a8212b9c440e522217bcdb2b1f2fc1006",
+  "id": "341d7066d341ccc0bc8b79ac380ce1a42aa52af600e20a2e893eb84e3b2cb5b1",
   "observationMode": "live",
-  "observedAt": "2026-11-17T13:01:29.071Z",
+  "observedAt": "2026-12-01T07:20:44.581Z",
   "provenance": [
     {
       "bytes": 43095,
       "reference": "https://devforum.roblox.com/t/extreme-memory-leak-after-being-kicked-from-tower-of-hell/3978837",
-      "sha256": "9ea8209fc5634c496c275985d19c15bad1e17c795cd3ae978a58f6e13b45a749",
+      "sha256": "a2e9cb2614c86c1b7a9e9b2fee10e0bcf439102f53264b0330c154e398f82b47",
       "sourceType": "official",
-      "sourceUrl": "https://clientsettingscdn.roblox.com/v2/ota-version/WindowsPlayer?version=0.747.0.7471481&tag=Release&name=app-patch-in-experience"
+      "sourceUrl": "https://clientsettingscdn.roblox.com/v2/ota-version/WindowsPlayer?version=0.748.0.7481526&tag=Release&name=app-patch-in-experience"
     },
     {
-      "bytes": 19214914,
+      "bytes": 18159115,
       "derivedFrom": "InExperience.rbxm",
-      "sha256": "1e5ada8345e4b1b7cc5f6df341e259d9b00a00fc4e9605d0bc0ddfe0deffea17",
+      "sha256": "663219e69ef008c8b406618d1e55c7a7f6a4071fb853c442f58f91bdae2f1f2b",
       "sourceType": "derived-official",
-      "sourceUrl": "https://assetdelivery.roblox.com/v1/asset/?id=80471914653504&version=17633"
+      "sourceUrl": "https://assetdelivery.roblox.com/v1/asset/?id=80471914653504&version=18234"
     }
   ],
-  "sequence": 178,
+  "sequence": 179,
   "status": "partial",
   "summary": {
     "assetId": "80471914653504",
-    "assetVersion": "17633",
-    "configuredAssetVersion": "17466",
+    "assetVersion": "18234",
+    "configuredAssetVersion": "18108",
     "engineRevision": 1,
-    "instances": 42055,
+    "instances": 43864,
     "localizationFiles": 2,
     "sources": 0,
-    "unreadableScripts": 39137
+    "unreadableScripts": 40870
   },
   "surface": "InExperience",
   "target": "WindowsPlayer"

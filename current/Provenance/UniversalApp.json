@@ -1,50 +1,46 @@
 {
   "hashes": {
-    "PatchRoot/CoreScripts/Assets.txt": "5b4428ba2fe64cc448f4c46e2904794d00f0597ebcd256e62a38c44a20a43013",
-    "PatchRoot/DataModelInstances/CorePackages/Packages/_Index/Facet/Facet/Upstream/vendor/compose/roblox/.luaurc.txt": "cc48087cfb78f2521c00a073ee5349eb0490f29995b985428d61f7ab64b8bb75",
+    "PatchRoot/CoreScripts/Assets.txt": "4d2fee257305e69ae3c3bc8a865a0155c5eb3a4894609cb58cbd8e39d7b3c333",
     "PatchRoot/DataModelInstances/CorePackages/Packages/_Index/Resources/Resources/.luaurc.txt": "f0b3dd3cd533e9cd2446ba7555c1e66335d853c322625a0de96bf366f368ab05",
-    "PatchRoot/DataModelInstances/CorePackages/Packages/_Index/Signals-2c6549f3-b2eb785e/Signals/.luaurc.txt": "f0b3dd3cd533e9cd2446ba7555c1e66335d853c322625a0de96bf366f368ab05",
-    "PatchRoot/DataModelInstances/CorePackages/Packages/_Index/Signals-b8523d96-f281715e/Signals/.luaurc.txt": "f0b3dd3cd533e9cd2446ba7555c1e66335d853c322625a0de96bf366f368ab05",
+    "PatchRoot/DataModelInstances/CorePackages/Packages/_Index/Signals/Signals/.luaurc.txt": "f0b3dd3cd533e9cd2446ba7555c1e66335d853c322625a0de96bf366f368ab05",
     "PatchRoot/DataModelInstances/CorePackages/Packages/_Index/SignalsExperimental/SignalsExperimental/.luaurc.txt": "f0b3dd3cd533e9cd2446ba7555c1e66335d853c322625a0de96bf366f368ab05",
-    "PatchRoot/DataModelInstances/CorePackages/Packages/_Index/SignalsFlags/SignalsFlags/.luaurc.txt": "f0b3dd3cd533e9cd2446ba7555c1e66335d853c322625a0de96bf366f368ab05",
     "PatchRoot/DataModelInstances/CorePackages/Packages/_Index/SignalsReact/SignalsReact/.luaurc.txt": "f0b3dd3cd533e9cd2446ba7555c1e66335d853c322625a0de96bf366f368ab05",
-    "PatchRoot/DataModelInstances/CorePackages/Packages/_Index/SignalsScheduler-2c6549f3-b2eb785e/SignalsScheduler/.luaurc.txt": "f0b3dd3cd533e9cd2446ba7555c1e66335d853c322625a0de96bf366f368ab05",
-    "PatchRoot/DataModelInstances/CorePackages/Packages/_Index/SignalsScheduler-b8523d96-f281715e/SignalsScheduler/.luaurc.txt": "f0b3dd3cd533e9cd2446ba7555c1e66335d853c322625a0de96bf366f368ab05",
-    "instances.json": "e7891cabe2eb8bb0a2efe1b145a90d1fe38986d41c3d3b5afd8e66977ba7eafe",
-    "latest-asset.json": "69571367b7fa87f1c2d8b787e675c560d00219e833fe424a366ef2f3b7b7b3e0",
-    "metadata.json": "c4e6c4750a788b9bd41d45d30c4d7a8e162af8919fe492f61774f93c70fe21c2",
-    "ota-config.json": "159fc4eda83967b169f72a91634c43c5df7692b2411edb7a706ad926c4a8ef1c"
+    "PatchRoot/DataModelInstances/CorePackages/Packages/_Index/SignalsScheduler/SignalsScheduler/.luaurc.txt": "f0b3dd3cd533e9cd2446ba7555c1e66335d853c322625a0de96bf366f368ab05",
+    "instances.json": "0ae5d8045d6aa9f4432a0f7c5ca9c43e95c003407e842a1e66b60a2ab76e9a1a",
+    "latest-asset.json": "1f17f885ab39dc1488a9f11ec5383d876cc5dd2bdd728b3f3140b66adfa5417a",
+    "metadata.json": "a46326368a1bb7b3f26209f8571e91834e798a92e7a748f5162f151196b4830c",
+    "ota-config.json": "b7313fda10b29ab2d1d7d0165a780d1a34b25e9b6c7694835878549b2c5788d2"
   },
-  "id": "d27dc52193a11b66a1bec188ed25257ae35eea3ceb0f715701908fc52afa44f8",
+  "id": "f8d975b16463d6ebf294c76e5e60e853b469d99f70832479d01ea604105f5fd5",
   "observationMode": "live",
-  "observedAt": "2026-11-17T13:01:35.226Z",
+  "observedAt": "2026-12-01T07:20:50.041Z",
   "provenance": [
     {
       "bytes": 43096,
       "reference": "https://devforum.roblox.com/t/extreme-memory-leak-after-being-kicked-from-tower-of-hell/3978837",
-      "sha256": "cd1da71f7f4ff89fdb834b14daf41b7350604719fe922999fa3bf1e6a027efd0",
+      "sha256": "b6f7ff3e2ef2ce9c35cf7070bf34749b34d6b59bf57bfff27602941826cec8e0",
       "sourceType": "official",
-      "sourceUrl": "https://clientsettingscdn.roblox.com/v2/ota-version/WindowsPlayer?version=0.747.0.7471481&tag=Release&name=app-patch-universal-app"
+      "sourceUrl": "https://clientsettingscdn.roblox.com/v2/ota-version/WindowsPlayer?version=0.748.0.7481526&tag=Release&name=app-patch-universal-app"
     },
     {
-      "bytes": 18191329,
+      "bytes": 16887632,
       "derivedFrom": "UniversalApp.rbxm",
-      "sha256": "2047411a337964139ced64c100f2c8e3525bfa1f551239cb7c3e7e44aefb054b",
+      "sha256": "d0d34bc03f01cfaaa2b9018bd6382e3cf8becab427a3f46f5405bba2715aff41",
       "sourceType": "derived-official",
-      "sourceUrl": "https://assetdelivery.roblox.com/v1/asset/?id=118593852151835&version=17732"
+      "sourceUrl": "https://assetdelivery.roblox.com/v1/asset/?id=118593852151835&version=18336"
     }
   ],
-  "sequence": 177,
+  "sequence": 178,
   "status": "partial",
   "summary": {
     "assetId": "118593852151835",
-    "assetVersion": "17732",
-    "configuredAssetVersion": "17565",
+    "assetVersion": "18336",
+    "configuredAssetVersion": "18210",
     "engineRevision": 1,
-    "instances": 5944,
+    "instances": 5474,
     "localizationFiles": 0,
     "sources": 0,
-    "unreadableScripts": 5274
+    "unreadableScripts": 4819
   },
   "surface": "UniversalApp",
   "target": "WindowsPlayer"

@@ -711,11 +711,35 @@
             "line",
             "one"
           ]
+        },
+        {
+          "concepts": [
+            "avatar",
+            "abilities"
+          ],
+          "eventPath": "2026/12/01/07-20-54Z_datasets",
+          "evidencePath": "2026/12/01/07-20-54Z_datasets/changes.json",
+          "family": "LiveSettings",
+          "id": "deb0449bc215a4cbf509b5aa15cbe0842940f4edb4f999313ff737547be60340",
+          "key": "FFlagAvatarSettingsAbilityManagerOneLineInit",
+          "kind": "LiveSettings",
+          "observedAt": "2026-12-01T07:20:54.577Z",
+          "operation": "added",
+          "surface": "LiveSettings",
+          "target": "WindowsPlayer",
+          "tokens": [
+            "ability",
+            "avatar",
+            "init",
+            "line",
+            "one",
+            "settings"
+          ]
         }
       ],
       "firstObservedAt": "2026-09-08T23:42:52.368Z",
       "id": "avatar-abilities",
-      "lastObservedAt": "2026-11-17T21:40:01.931Z",
+      "lastObservedAt": "2026-12-01T07:20:54.577Z",
       "lifecycle": [
         {
           "observedAt": "2026-09-09T01:37:12.973Z",

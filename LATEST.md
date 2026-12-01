@@ -2,9 +2,9 @@
 
 # Latest Roblox Player Datamining
 
-**Observed:** 19/11/2026, 21:24:08 CET (20:24:08 UTC)
+**Observed:** 01/12/2026, 08:20:54 CET (07:20:54 UTC)
 
-**Event:** [`2026/11/19/20-24-08Z_live-settings/`](2026/11/19/20-24-08Z_live-settings/)
+**Event:** [`2026/12/01/07-20-54Z_datasets/`](2026/12/01/07-20-54Z_datasets/)
 
 **Build:** [`0.748.0.7481526`](current/Build/version.json)
 
@@ -13,14 +13,21 @@
 ## Summary
 
 ```text
+InExperience files +2 ~4 -6
+UniversalApp files +2 ~4 -6
+FastVariables files +0 ~0 -0
 LiveSettings files +0 ~1 -0
-LiveSettings       +36 ~7 -16
+Web files          +0 ~29 -0
+InExperience sources +0 ~0 -0
+UniversalApp sources +0 ~0 -0
+FastVariables      +0 ~0 -0
+LiveSettings       +401 ~32 -47
 ```
 
 File counts describe canonical files. Nested semantic rows describe values or API/source records inside those files.
 
 ## Findings
 
-No correlated findings for this event.
+- Avatar abilities — correlated
 
-See the [summary](2026/11/19/20-24-08Z_live-settings/summary.md), [diff](2026/11/19/20-24-08Z_live-settings/diff.md), [findings](2026/11/19/20-24-08Z_live-settings/findings.md), and [changes.json](2026/11/19/20-24-08Z_live-settings/changes.json).
+See the [summary](2026/12/01/07-20-54Z_datasets/summary.md), [diff](2026/12/01/07-20-54Z_datasets/diff.md), [findings](2026/12/01/07-20-54Z_datasets/findings.md), and [changes.json](2026/12/01/07-20-54Z_datasets/changes.json).

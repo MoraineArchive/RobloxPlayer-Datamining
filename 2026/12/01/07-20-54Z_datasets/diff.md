@@ -1,0 +1,641 @@
+[![Moraine Roblox Datamining](https://github.com/MoraineArchive/Moraine-asset/blob/main/roblox/banner_roblox.png?raw=true)](https://github.com/MoraineArchive/Moraine-asset/blob/main/roblox/banner_roblox.png)
+
+# Roblox Player Datamining Diff
+
+**Observed:** 01/12/2026, 08:20:54 CET (07:20:54 UTC)
+
+## InExperience
+
+**File changes:** +2 ~4 -6
+
+- **Added:** [`PatchRoot/DataModelInstances/CorePackages/Packages/_Index/Signals/Signals/.luaurc.txt`](../../../../current/InExperience/PatchRoot/DataModelInstances/CorePackages/Packages/_Index/Signals/Signals/.luaurc.txt)
+- **Added:** [`PatchRoot/DataModelInstances/CorePackages/Packages/_Index/SignalsScheduler/SignalsScheduler/.luaurc.txt`](../../../../current/InExperience/PatchRoot/DataModelInstances/CorePackages/Packages/_Index/SignalsScheduler/SignalsScheduler/.luaurc.txt)
+- **Changed:** [`PatchRoot/CoreScripts/Assets.txt`](../../../../current/InExperience/PatchRoot/CoreScripts/Assets.txt)
+- **Changed:** [`instances.json`](../../../../current/InExperience/instances.json)
+- **Changed:** [`latest-asset.json`](../../../../current/InExperience/latest-asset.json)
+- **Changed:** [`ota-config.json`](../../../../current/InExperience/ota-config.json)
+- **Removed:** `PatchRoot/DataModelInstances/CorePackages/Packages/_Index/Facet/Facet/Upstream/vendor/compose/roblox/.luaurc.txt`
+- **Removed:** `PatchRoot/DataModelInstances/CorePackages/Packages/_Index/Signals-2c6549f3-b2eb785e/Signals/.luaurc.txt`
+- **Removed:** `PatchRoot/DataModelInstances/CorePackages/Packages/_Index/Signals-b8523d96-f281715e/Signals/.luaurc.txt`
+- **Removed:** `PatchRoot/DataModelInstances/CorePackages/Packages/_Index/SignalsFlags/SignalsFlags/.luaurc.txt`
+- **Removed:** `PatchRoot/DataModelInstances/CorePackages/Packages/_Index/SignalsScheduler-2c6549f3-b2eb785e/SignalsScheduler/.luaurc.txt`
+- **Removed:** `PatchRoot/DataModelInstances/CorePackages/Packages/_Index/SignalsScheduler-b8523d96-f281715e/SignalsScheduler/.luaurc.txt`
+
+### sources
+
+
+## UniversalApp
+
+**File changes:** +2 ~4 -6
+
+- **Added:** [`PatchRoot/DataModelInstances/CorePackages/Packages/_Index/Signals/Signals/.luaurc.txt`](../../../../current/UniversalApp/PatchRoot/DataModelInstances/CorePackages/Packages/_Index/Signals/Signals/.luaurc.txt)
+- **Added:** [`PatchRoot/DataModelInstances/CorePackages/Packages/_Index/SignalsScheduler/SignalsScheduler/.luaurc.txt`](../../../../current/UniversalApp/PatchRoot/DataModelInstances/CorePackages/Packages/_Index/SignalsScheduler/SignalsScheduler/.luaurc.txt)
+- **Changed:** [`PatchRoot/CoreScripts/Assets.txt`](../../../../current/UniversalApp/PatchRoot/CoreScripts/Assets.txt)
+- **Changed:** [`instances.json`](../../../../current/UniversalApp/instances.json)
+- **Changed:** [`latest-asset.json`](../../../../current/UniversalApp/latest-asset.json)
+- **Changed:** [`ota-config.json`](../../../../current/UniversalApp/ota-config.json)
+- **Removed:** `PatchRoot/DataModelInstances/CorePackages/Packages/_Index/Facet/Facet/Upstream/vendor/compose/roblox/.luaurc.txt`
+- **Removed:** `PatchRoot/DataModelInstances/CorePackages/Packages/_Index/Signals-2c6549f3-b2eb785e/Signals/.luaurc.txt`
+- **Removed:** `PatchRoot/DataModelInstances/CorePackages/Packages/_Index/Signals-b8523d96-f281715e/Signals/.luaurc.txt`
+- **Removed:** `PatchRoot/DataModelInstances/CorePackages/Packages/_Index/SignalsFlags/SignalsFlags/.luaurc.txt`
+- **Removed:** `PatchRoot/DataModelInstances/CorePackages/Packages/_Index/SignalsScheduler-2c6549f3-b2eb785e/SignalsScheduler/.luaurc.txt`
+- **Removed:** `PatchRoot/DataModelInstances/CorePackages/Packages/_Index/SignalsScheduler-b8523d96-f281715e/SignalsScheduler/.luaurc.txt`
+
+### sources
+
+
+## FastVariables
+
+**File changes:** +0 ~0 -0
+
+
+### variables
+
+
+## LiveSettings
+
+**File changes:** +0 ~1 -0
+
+- **Changed:** [`current.json`](../../../../current/LiveSettings/current.json)
+
+### Values
+
+- **Added:** `DFFlagAcceptCloudClientJoins`
+- **Added:** `DFFlagAndroidNetworkTypeTelemetry`
+- **Added:** `DFFlagAnimRigClearBorrowedModel`
+- **Added:** `DFFlagBoolPropsAsyncDialog`
+- **Added:** `DFFlagCLI193954AddCsgDictionaryServiceTelemetry`
+- **Added:** `DFFlagClientGCSetsDependentByFirst`
+- **Added:** `DFFlagClientNetworkTelemetryRCCChannelName`
+- **Added:** `DFFlagCloudClientRREligibilityTelemetry`
+- **Added:** `DFFlagCloudEditNetworkFilterObjectProperties`
+- **Added:** `DFFlagCreatorBanTextFilter`
+- **Added:** `DFFlagDMCTTeardownStopJobsBeforeRelease`
+- **Added:** `DFFlagDataStoreCatchDeserializeExceptions`
+- **Added:** `DFFlagDebugDictationEchoCancellation_IXP`
+- **Added:** `DFFlagDebugDictationGainControl_IXP`
+- **Added:** `DFFlagDebugDictationNoiseSuppression_IXP`
+- **Added:** `DFFlagDefaultCollisionPrecisionRegressionBugFix`
+- **Added:** `DFFlagFixInvisibleHighlightSunReflections2`
+- **Added:** `DFFlagFixNoLeadingCdUpNonUtf8Path`
+- **Added:** `DFFlagGetFFlagsReportsPreOverrideDefaults`
+- **Added:** `DFFlagHRJLFix`
+- **Added:** `DFFlagHeapProfilerValidateOnNewData`
+- **Added:** `DFFlagHttpReportRequestResultCounter`
+- **Added:** `DFFlagIkControlTargetFadeOut`
+- **Added:** `DFFlagLuauOptimizeStringGsub`
+- **Added:** `DFFlagPerfDataExcludeDoubleCountedTimers`
+- **Added:** `DFFlagRCCGameStartLimitsUniversalFormat`
+- **Added:** `DFFlagRCCLimitsFlexibleFormat`
+- **Added:** `DFFlagRakNetEarlyOutDeadConnection`
+- **Added:** `DFFlagRakNetReapStaleIncompleteSplitPackets`
+- **Added:** `DFFlagRakNetSplitReassemblyMemoryCap`
+- **Added:** `DFFlagRbxTransportDischargeUnprocessedSizeOnPop`
+- **Added:** `DFFlagRbxTransportGuardNullConnectionOnDisconnect`
+- **Added:** `DFFlagRbxTransportH3UsageTracking`
+- **Added:** `DFFlagRbxTransportWasmConnectionStats`
+- **Added:** `DFFlagRbxTransportWebTransportReceiveCreditFix`
+- **Added:** `DFFlagReportEngineContextDataModelMismatch`
+- **Added:** `DFFlagRobustRetargeterJointMerging`
+- **Added:** `DFFlagRobustRetargeterPreserveEeffRotation`
+- **Added:** `DFFlagSatFaceClipFix`
+- **Added:** `DFFlagSensedMaterialOutputNoReplicate`
+- **Added:** `DFFlagSimFixDecodeRotationIdMatrix`
+- **Added:** `DFFlagSimRuntimeContentExtraChecks2`
+- **Added:** `DFFlagSimSensedMaterial2`
+- **Added:** `DFFlagStreamJobMinTimeIsFloor`
+- **Added:** `DFFlagStudioOnDemandLanguageService`
+- **Added:** `DFFlagTelemetryMigrationEnableNewAndroidSettingsLoadSuccess`
+- **Added:** `DFFlagTelemetryMigrationEnableNewFlagFetchingStarterModuleSettingsLoad`
+- **Added:** `DFFlagTelemetryMigrationEnableNewIosSettingsLoadSuccess`
+- **Added:** `DFFlagTelemetryMigrationEnableNewMacOSSettingsLoad`
+- **Added:** `DFFlagTelemetryMigrationEnableNewRCCSettingsLoadSuccess`
+- **Added:** `DFFlagTelemetryMigrationEnableNewXboxSettingsLoadSuccess`
+- **Added:** `DFFlagTemporaryFociCapCountsPendingAdditions`
+- **Added:** `DFFlagValueCurveRejectPartiallyDecodedKeys`
+- **Added:** `DFFlagVideoStripCdnAuthFromCacheKey`
+- **Added:** `DFFlagVideoUsageContext_PlaceFilter`
+- **Added:** `DFFlagWfhFixTextRelativePosition`
+- **Added:** `DFIntAudioSpeechToTextPlatformStreamingSpeechProbabilityThresholdx1000_IXP`
+- **Added:** `DFIntCLI193954AddCsgDictionaryServiceTelemetrySessionEventHundredths`
+- **Added:** `DFIntSQLiteCacheAssetDeliveryResponseTTLSeconds`
+- **Added:** `DFIntSQLiteCachePreloadedCacheTTLSeconds`
+- **Added:** `FFlagAACPublishOnPaste`
+- **Added:** `FFlagAESSearchCatalogRejectTimedOptions2`
+- **Added:** `FFlagAXAvatarMomentsCreation6`
+- **Added:** `FFlagAXAvatarPreviewPhotoboothMomentsButton3`
+- **Added:** `FFlagAXBackgroundsHideCreateTileWithoutAiEntitlement`
+- **Added:** `FFlagAXCharacterManagerResumeFromLastUpdate`
+- **Added:** `FFlagAXEnableUnifiedLoggingAvatarMoment2`
+- **Added:** `FFlagAXFixCameraFramingForDeviceSafeInsets`
+- **Added:** `FFlagAXFixCatalogSearchBarForDeviceSafeInsets`
+- **Added:** `FFlagAXFixSheetHeightForDeviceSafeInsets`
+- **Added:** `FFlagAXIaBDiscountPriceLine`
+- **Added:** `FFlagAXIaBEnableShopContext`
+- **Added:** `FFlagAXInExperienceNotificationsPassthrough`
+- **Added:** `FFlagAXItemDetailsSduiFillView`
+- **Added:** `FFlagAXMomentsLookTryOnCloseAfterPurchase`
+- **Added:** `FFlagAXMomentsLookTryOnDelayAutoSave`
+- **Added:** `FFlagAXMomentsLookTryOnOpaqueCloseButton`
+- **Added:** `FFlagAXOutfitSaveSkipUnownedTryOnBackground`
+- **Added:** `FFlagAXPhotoboothMomentsBugFixes`
+- **Added:** `FFlagAXPhotoboothMomentsButtonUnderRobuxBalance`
+- **Added:** `FFlagAXPhotoboothMomentsCurrentAvatarTile2`
+- **Added:** `FFlagAXPhotoboothMomentsFetchMissingDetails`
+- **Added:** `FFlagAXPhotoboothMomentsLogging2`
+- **Added:** `FFlagAXPhotoboothMomentsLookAccessoryAdjustments`
+- **Added:** `FFlagAXPhotoboothMomentsPage13`
+- **Added:** `FFlagAXPhotoboothMomentsResetOnReentry`
+- **Added:** `FFlagAXPhotoboothMomentsStableCamera`
+- **Added:** `FFlagAXPhotoboothMomentsTryOnAccessoryAdjustments`
+- **Added:** `FFlagAXPhotoboothMomentsTryOnEmotes`
+- **Added:** `FFlagAXSduiFeedSkipScrollWithoutContent`
+- **Added:** `FFlagAXShowPhotoboothMomentsButtonFtuxTooltip`
+- **Added:** `FFlagAXTabGroupScrollOnlyWhenClipped`
+- **Added:** `FFlagAXTryOnAvatarMomentLookAsAvatar`
+- **Added:** `FFlagAXTryOnBackgroundRespectsSelection`
+- **Added:** `FFlagAXTryOnWithoutEquippedBody`
+- **Added:** `FFlagAdaptiveAnimationAutoHandTpose`
+- **Added:** `FFlagAdaptiveAnimationBoneAcBridge`
+- **Added:** `FFlagAdaptiveAnimationCrossDescriptorMapping`
+- **Added:** `FFlagAdaptiveAnimationHandRigQoL2`
+- **Added:** `FFlagAddFriendsAcceptedRequestUx`
+- **Added:** `FFlagAddFriendsFriendRequestRowPresence_IXP`
+- **Added:** `FFlagAddPlayTesterPermission2`
+- **Added:** `FFlagAndroidActivityLifecycleReleaseActivityName`
+- **Added:** `FFlagAndroidEnableFlushingTelemetryV1Events`
+- **Added:** `FFlagAndroidEnableFlushingTelemetryV2Events_IXP`
+- **Added:** `FFlagAnimGraphFixReferenceCycles2`
+- **Added:** `FFlagAnimGraphLatchReplicatedTriggers`
+- **Added:** `FFlagAnimGraphUI_PinOffsetsUseRenderedWidth`
+- **Added:** `FFlagAnimationPlayerPreloadAtlases`
+- **Added:** `FFlagAppChatEnableReactions_IXP`
+- **Added:** `FFlagAppChatFixInExpSearchRowLayoutOrder`
+- **Added:** `FFlagAppChatKeepConversationListScrollOnVR`
+- **Added:** `FFlagAppIaHomeCampaignTabNewBadge_IXP`
+- **Added:** `FFlagAssetImportFittingMaps`
+- **Added:** `FFlagAssetQualityV2SummaryFromUrl`
+- **Added:** `FFlagAudioSpeechToTextFixMaxLengthSplit_IXP`
+- **Added:** `FFlagAudioSpeechToTextPlatformStreamingEnableVolumeCheck_IXP`
+- **Added:** `FFlagAutomaticDRSDisableInVR`
+- **Added:** `FFlagAvatarCreationTokenDetailsErrorInfo`
+- **Added:** `FFlagAvatarSettingsAbilityManagerOneLineInit`
+- **Added:** `FFlagAvatarSettingsDiscardFiresRefreshLocally`
+- **Added:** `FFlagBillboardGuiGestureAllocateOnHit`
+- **Added:** `FFlagBuildExperienceChatCaptureGalleryEmptyEducation`
+- **Added:** `FFlagBuildExperienceChatOpenTelemetry`
+- **Added:** `FFlagBuildExperienceChatSheetDesktopAutoFocus`
+- **Added:** `FFlagBuildExperienceFTUXChipConversationIdTelemetry`
+- **Added:** `FFlagBuildExperienceFTUXChipExhaustedTelemetry`
+- **Added:** `FFlagBuildExperienceFTUXChipLoadInAnimation`
+- **Added:** `FFlagBuildExperienceMyCreationsFindSessionsByUniverse`
+- **Added:** `FFlagBuildExperiencePlaytesterAddTelemetry`
+- **Added:** `FFlagBulkPurchaseTestPurchaseHint`
+- **Added:** `FFlagBuyRobuxRoutingAppendWebContext`
+- **Added:** `FFlagCLI235974`
+- **Added:** `FFlagCaptureNetworkTypeOnSessionTransitions`
+- **Added:** `FFlagChangeHistoryTerrainNetworkSourceIsReplicated`
+- **Added:** `FFlagClientGCRedecideQueuedSets`
+- **Added:** `FFlagCloudClientEligibilityRobloxPlusCheck`
+- **Added:** `FFlagCloudClientFlowEvent`
+- **Added:** `FFlagCloudClientRemoteTextBoxFocus`
+- **Added:** `FFlagCloudClientRobloxPlusRefusalIneligible`
+- **Added:** `FFlagCloudClientSafeAreaInsets`
+- **Added:** `FFlagCloudClientVpxVideoProfileDeviceCheck`
+- **Added:** `FFlagCodegenRuntimeBuildStats`
+- **Added:** `FFlagCollectionBatchContinuesAfterProtectedErrors`
+- **Added:** `FFlagCollectionIterationContinuesAfterErrors`
+- **Added:** `FFlagContextActionMatchBindingsWithoutCopy`
+- **Added:** `FFlagCoreScriptSentryReportDeviceContext`
+- **Added:** `FFlagCoreScriptSentryReportTags`
+- **Added:** `FFlagCoreScriptSentrySetUser`
+- **Added:** `FFlagCreatorConfigDialogEscapeAction`
+- **Added:** `FFlagCurrencyTransferHideAmountChipsAboveMax`
+- **Added:** `FFlagCustomDspHandleChannelLayoutChanges`
+- **Added:** `FFlagDMCTMigrateAttachment`
+- **Added:** `FFlagDMCTTeardown`
+- **Added:** `FFlagDMRecorderSendMetadataIfAlreadyLoaded`
+- **Added:** `FFlagDMRecorderUnifiedStop2`
+- **Added:** `FFlagDeprecateTimedOptionPurchases`
+- **Added:** `FFlagDevicePreferencesAppThemeClickUpsell`
+- **Added:** `FFlagDictationAudioDeviceInputEnabled`
+- **Added:** `FFlagDictationExplicitFinish2`
+- **Added:** `FFlagDictationSendUsageType`
+- **Added:** `FFlagDisableXboxMainLegacyTelemetry`
+- **Added:** `FFlagEditableImageFromRobloxScriptAcceptsMoreFormats`
+- **Added:** `FFlagEditableImageSeedHolderFromCanvas`
+- **Added:** `FFlagEditableMeshSerialDelta`
+- **Added:** `FFlagEditorSourceServiceTextDocument2`
+- **Added:** `FFlagEmoteUtilityCurveRotationOnlyJoints`
+- **Added:** `FFlagEnableFlushingTelemetryV1Events2`
+- **Added:** `FFlagEnableFlushingTelemetryV2Events3`
+- **Added:** `FFlagEnableFreeTrialChipReveal`
+- **Added:** `FFlagEnableFreeTrialTopBarChip`
+- **Added:** `FFlagEnableGamePassTrialUnifiedLogging`
+- **Added:** `FFlagEnableGetFriendsInServer`
+- **Added:** `FFlagEnableGetFriendsInUniverse`
+- **Added:** `FFlagEnableIsChartsInSubTab`
+- **Added:** `FFlagEnableManualVad_IXP`
+- **Added:** `FFlagEnableMetaSignupMinimumAgePolicy`
+- **Added:** `FFlagEnableMsaaAllocationTelemetry`
+- **Added:** `FFlagEnableNotificationsOrchestratorUnifiedLogging`
+- **Added:** `FFlagEnablePioneerLandingPageSso`
+- **Added:** `FFlagEnablePresenceOnlineInviteReceiver`
+- **Added:** `FFlagEnableSpawnEffects5`
+- **Added:** `FFlagEnableSubTabOverride_IXP`
+- **Added:** `FFlagEnableWebGPUChecks`
+- **Added:** `FFlagEphemeralCounterReadDenyListsWithoutCopy`
+- **Added:** `FFlagExpChatAutocompleteRematchOnCursorMove`
+- **Added:** `FFlagExpChatClearStaleSelectionOnClose`
+- **Added:** `FFlagExpChatDictationExplicitFinish2_IXP`
+- **Added:** `FFlagExpChatLazyMountRewriteToggle`
+- **Added:** `FFlagExpChatMemoizeAutocompleteCallback`
+- **Added:** `FFlagExpChatMemoizeExpressionTrayFocusRootRender`
+- **Added:** `FFlagExpChatTextChannelWindowQuickWordsNonDirect`
+- **Added:** `FFlagExpChatUnconditionalCombinedNameHook`
+- **Added:** `FFlagExpShareUploadedTextures`
+- **Added:** `FFlagExplorerStreaming4`
+- **Added:** `FFlagFacsJointTransformsPresizeMap`
+- **Added:** `FFlagFileMeshDataParserHardening`
+- **Added:** `FFlagFixAvatarSaveAchievementListenerRace`
+- **Added:** `FFlagFixFlyoutAccountSwitcherTooltipEmptyString`
+- **Added:** `FFlagFixFreeTrialTooltipLocalization`
+- **Added:** `FFlagFixFriendsListGapInConnectionsHub`
+- **Added:** `FFlagFixGSFailureContextUnwind`
+- **Added:** `FFlagFixHomeHeaderForDeviceSafeInsets`
+- **Added:** `FFlagFixKTXDoS`
+- **Added:** `FFlagFixLine3dAATransformAndDepth`
+- **Added:** `FFlagFixNegativePaddingBug`
+- **Added:** `FFlagFixSetListenerIssue`
+- **Added:** `FFlagFixSplitHashFullCompactionRounding`
+- **Added:** `FFlagFlyoutAddAdjustScreen`
+- **Added:** `FFlagFmodFixWavParsing`
+- **Added:** `FFlagFmodPlaybackSilenceWhenNewApiActive`
+- **Added:** `FFlagFmodRejectBogusVorbisLength`
+- **Added:** `FFlagFormattingIfExpressionLookbackSkipsComments`
+- **Added:** `FFlagFoundationLightweightGuiControlState`
+- **Added:** `FFlagFoundationRemoveDeprecatedSemanticTokens`
+- **Added:** `FFlagFoundationTabsAccessory`
+- **Added:** `FFlagFoundationTabsStableOnActivated`
+- **Added:** `FFlagFreeTrialChipBuyAnimation`
+- **Added:** `FFlagFriendsChatBubbleMessages_IXP`
+- **Added:** `FFlagFriendsChatIxpParallelScreenLayers`
+- **Added:** `FFlagFriendsChatPaginateOlderMessages_IXP`
+- **Added:** `FFlagFriendsChatScreenExitLoadedMessageCount`
+- **Added:** `FFlagFriendsDeepLinkInitialFilter`
+- **Added:** `FFlagGameDetailsMigrateOffLegacyPresence2_IXP`
+- **Added:** `FFlagGameTileMigrateOffLegacyPresence2_IXP`
+- **Added:** `FFlagGetWaveformAsyncSnapshotAsset`
+- **Added:** `FFlagGroupSduiPublishContainerWidth`
+- **Added:** `FFlagHandlesClearPressStateOnHide`
+- **Added:** `FFlagHardenKTXLoader`
+- **Added:** `FFlagHttpGzipSizeWindowToBody`
+- **Added:** `FFlagIASKeepEndedTouchForFrame`
+- **Added:** `FFlagIOSNetworkTypeReachabilityFallback`
+- **Added:** `FFlagISRPeerScopedPhysicsSynch2`
+- **Added:** `FFlagISRPreserveHumanoidStateWhileGrounded2`
+- **Added:** `FFlagImageConstructorFailNullFirstMip`
+- **Added:** `FFlagInExpAchievementsIsolateStartUpErrors`
+- **Added:** `FFlagIntegrityCheckedProcessorPlayerMetadataOncePerBatch`
+- **Added:** `FFlagJoinabilityCTARefactor_v4_IXP`
+- **Added:** `FFlagKtx2ReuseZstdDecompressContext`
+- **Added:** `FFlagLandingPageKeepDeviceSafeStatusBarHeight`
+- **Added:** `FFlagLeaveExperienceEndWarmAfterGameTeardown`
+- **Added:** `FFlagLightGridCPURejectEmptyLightExtents`
+- **Added:** `FFlagLightGridCPURejectImpreciseChunks`
+- **Added:** `FFlagLinuxCpuTempCacheSensorPaths`
+- **Added:** `FFlagLuaAppCloudClientOfferDecisionTelemetry`
+- **Added:** `FFlagLuaAppCloudClientSyncOfferEligibility`
+- **Added:** `FFlagLuaAppCollectionGridRemeasureOnMove`
+- **Added:** `FFlagLuaAppGameDetailsEventsReportInvalidArgs`
+- **Added:** `FFlagLuaAppSduiGameDwell_IXP`
+- **Added:** `FFlagLuaAppSduiGameTileInteractionFeedback`
+- **Added:** `FFlagLuaAppSduiHomePromptClientAttributes`
+- **Added:** `FFlagLuaAppSduiSearchAutocompleteIxpEnabled_IXP`
+- **Added:** `FFlagLuaAppSduiSearchAutocompleteSuggestionComponent_IXP`
+- **Added:** `FFlagLuaAppSduiSearchAutocomplete_IXP`
+- **Added:** `FFlagLuaAppSduiSuppressVideoDetectorDuringScroll_IXP`
+- **Added:** `FFlagLuaAppStratusBugReportAfterConnect`
+- **Added:** `FFlagLuaAppStratusDisableUAHotkeys2`
+- **Added:** `FFlagLuaAppStratusPassUniverseId`
+- **Added:** `FFlagLuaAppSuppressVideoDetectorDuringScroll_IXP`
+- **Added:** `FFlagLuaAppVideoViewportTargetedWinnerSubscription_IXP`
+- **Added:** `FFlagLuauCodegenSinkConstantLoads`
+- **Added:** `FFlagLuauCodegenUseFeedback`
+- **Added:** `FFlagLuauCompileCapturedCallTarget`
+- **Added:** `FFlagLuauSaltedInterningTable`
+- **Added:** `FFlagLuauSkipUnusedTypeTraversals`
+- **Added:** `FFlagMigrateConsumerAppFoundationTelemetryToV2`
+- **Added:** `FFlagMigrateDataModelPatchProviderTelemetryToV2`
+- **Added:** `FFlagMigrateExternalAntiCheatModuleTelemetryToV2`
+- **Added:** `FFlagMigrateFloodCheckerTelemetryToV2`
+- **Added:** `FFlagMigrateGameEngineAvatarTelemetryToV2`
+- **Added:** `FFlagMigratePlayStationIAPManagerLegacyTelemetry`
+- **Added:** `FFlagMigrateSoapHandlersTelemetryToV2`
+- **Added:** `FFlagMigrateXboxAnalyticsTelemetryToV2`
+- **Added:** `FFlagMobileGameJoinCardVideo2_IXP`
+- **Added:** `FFlagMomentScenesAvatarMomentDefaultClothing`
+- **Added:** `FFlagMomentScenesAvatarMomentUserId`
+- **Added:** `FFlagMomentsAvatarActionBarOutfitThumbnail`
+- **Added:** `FFlagMomentsAvatarLookTryOn`
+- **Added:** `FFlagMomentsAvatarSceneStage`
+- **Added:** `FFlagMomentsAvatarUnthrottleFramerate`
+- **Added:** `FFlagMomentsComments2`
+- **Added:** `FFlagMomentsCommentsCreatorControl`
+- **Added:** `FFlagMomentsCommentsIxpEnabled`
+- **Added:** `FFlagMomentsCreateAvatarPosts`
+- **Added:** `FFlagMomentsCreatorFollow_IXP`
+- **Added:** `FFlagMomentsFixFeedForDeviceSafeInsets`
+- **Added:** `FFlagMomentsFollowingFeed_IXP`
+- **Added:** `FFlagMomentsHidePostStatusToast_IXP`
+- **Added:** `FFlagMomentsHideUnavailableAvatarActionBar`
+- **Added:** `FFlagMomentsLinkCopiedOnlyWhenCopied`
+- **Added:** `FFlagMomentsOverflowButtonAnalytics`
+- **Added:** `FFlagMomentsPostFeedbackIxpEnabled_IXP`
+- **Added:** `FFlagMomentsPostFeedback_IXP`
+- **Added:** `FFlagMomentsRecommendationFeedType`
+- **Added:** `FFlagMomentsRenderAvatarPostsInFeed`
+- **Added:** `FFlagMomentsRenderAvatarPostsInFeed2`
+- **Added:** `FFlagMomentsRenderCreatePostStatus`
+- **Added:** `FFlagMpScopeThreadCacheGrowOnDemand`
+- **Added:** `FFlagNetworkOwnerJobReuseClientMapNodes`
+- **Added:** `FFlagPCLLegacyBodyColorsUseLoadAvatarRules`
+- **Added:** `FFlagPerfCountersInherit`
+- **Added:** `FFlagPerformanceControlFixSingleSurfaceAppTunableIdInitialization`
+- **Added:** `FFlagPerformanceControlHandleInvalidTunableIdRegistration`
+- **Added:** `FFlagPerformanceControlHarmonyMemoryShadowModeEnabled`
+- **Added:** `FFlagPerformanceControlSizeCriticalBufferToModifications`
+- **Added:** `FFlagPlacesListMigrateOffLegacyPresence2_IXP`
+- **Added:** `FFlagPlayerListContrastingTeamText`
+- **Added:** `FFlagPlayerListPersistVisibility`
+- **Added:** `FFlagProfileInsightsKeyByRankingStrategy`
+- **Added:** `FFlagProfileMomentSceneOutfitPoster`
+- **Added:** `FFlagProfileMomentsFeedAboveSplitPane`
+- **Added:** `FFlagProfileQRCodeGamepadBackFix`
+- **Added:** `FFlagProfileRenderAvatarMoments2`
+- **Added:** `FFlagPromptsModalSkipTelemetry`
+- **Added:** `FFlagPurchasePromptIgnoreConfirmWhilePurchaseInProgress`
+- **Added:** `FFlagRCCInstanceTrackingPerfCountersEarly`
+- **Added:** `FFlagRCCSettingsUpdateShutdownGuard`
+- **Added:** `FFlagRREligibilityHistoryEnforce`
+- **Added:** `FFlagRREligibilityRobloxPlusCheck`
+- **Added:** `FFlagRVideoCapWebmFrameSize`
+- **Added:** `FFlagRbxStorageReportDbChecksumEnabled`
+- **Added:** `FFlagRealtimeMediaFixedChannelLayout`
+- **Added:** `FFlagRecorderSendToCaptureService`
+- **Added:** `FFlagRefetchShopWidgetsAfterPassPurchase`
+- **Added:** `FFlagReimportEmptyModelPivotFix`
+- **Added:** `FFlagRejectBrokenThreadResumption`
+- **Added:** `FFlagRenderDisableSwoccOnLowCoreDevices`
+- **Added:** `FFlagRenderFrustumQueriesOnMainThreadLowCore`
+- **Added:** `FFlagRenderInstanceGlobUploadWrittenBytes`
+- **Added:** `FFlagRenderSelectSupportedMSAASampleCounts`
+- **Added:** `FFlagRenderTexturePackFidelityFromDeviceCaps`
+- **Added:** `FFlagResumeDelayedThreadsReuseQueue`
+- **Added:** `FFlagRpnEvaluatorExactIntegers`
+- **Added:** `FFlagSceneAnalysisCollisionGeometryMemoryEnabled`
+- **Added:** `FFlagScriptEditorReadOnlyApi3`
+- **Added:** `FFlagSduiSocialDataMigrateOffLegacyPresence2_IXP`
+- **Added:** `FFlagSegmentMeshSharedGenerationHelpers`
+- **Added:** `FFlagSelfViewRestorePoseSynchronization`
+- **Added:** `FFlagSerializerBinaryReuseZstdDecompressContext`
+- **Added:** `FFlagServerAuthorityPerPlayerInputBuffer`
+- **Added:** `FFlagServerDrivenObjectDeletion`
+- **Added:** `FFlagSetAllowCustomAnimationsBeforeFirstCharacterSpawn`
+- **Added:** `FFlagSharedMakeupThumbnailCamera`
+- **Added:** `FFlagSignUpFreezeScrollWhileDropdownOpen`
+- **Added:** `FFlagSimMoveBindToSimulationAfterAnimations2`
+- **Added:** `FFlagSimRuntimeContentMeshStreaming`
+- **Added:** `FFlagSimSolverBodyDataSleepWakeCallbacks`
+- **Added:** `FFlagSlimHideModelOnEntitySourceResolved`
+- **Added:** `FFlagSlimLocalTranscoderSafeFilename`
+- **Added:** `FFlagSocialCarouselInGameTitleMarquee4_IXP`
+- **Added:** `FFlagSoundAsAShimBetaFeature`
+- **Added:** `FFlagSplitPaneFullBleedEditProfile`
+- **Added:** `FFlagStratusFiniteScreenDpi`
+- **Added:** `FFlagStratusForwardTextBoxFocusRelease`
+- **Added:** `FFlagStreamingTerrainIterDescendRoot`
+- **Added:** `FFlagStructuredLoggingDeferErrorEmit2`
+- **Added:** `FFlagStudioDescriptorLookupsWithoutRtti`
+- **Added:** `FFlagStudioFixVisualizationModesPopupCrash`
+- **Added:** `FFlagStudioFoundationDialogWidthRenderFix`
+- **Added:** `FFlagStudioPersistScriptDockPanel`
+- **Added:** `FFlagTaskQueueMultiWorkerTaskFitsInline`
+- **Added:** `FFlagTerrainSolidCellFaceOwnership`
+- **Added:** `FFlagTextureGenDraggablePopover`
+- **Added:** `FFlagTiltLoadingScreenConsoleHints2`
+- **Added:** `FFlagTiltLoadingScreenDismissOnLoaded`
+- **Added:** `FFlagTiltLoadingScreenNoRootCanvasGroup`
+- **Added:** `FFlagTypesetterNullCheckEllipsisProvider`
+- **Added:** `FFlagUGCValidateTemporaryIdsBackendOnly`
+- **Added:** `FFlagUGCValidationBundleBodyPartsOnly`
+- **Added:** `FFlagUIScaleSliderImprovements`
+- **Added:** `FFlagUIShadowUnderlineAndStrikethrough`
+- **Added:** `FFlagUnifyShortcutBarExposureTelemetry_IXP`
+- **Added:** `FFlagUnifyShortcutBarQA_IXP`
+- **Added:** `FFlagUnifyShortcutBarUnifiedIXPExposure_IXP`
+- **Added:** `FFlagUseADPrewarmForRefresh`
+- **Added:** `FFlagUseDRSConfigString`
+- **Added:** `FFlagUseUIPaddingInNativeInputs4`
+- **Added:** `FFlagVideo2CapWebmFrameSize`
+- **Added:** `FFlagVideo2WindowsNativeDeviceCreation`
+- **Added:** `FFlagVideo2WindowsNativeDeviceCreation_IXP`
+- **Added:** `FFlagVideoMediaCodecSoftwareDecoderFallback`
+- **Added:** `FFlagVideoWinDecoderCropToDisplayAperture`
+- **Added:** `FFlagViewRecyclerReact084`
+- **Added:** `FFlagViewSelectorEmbedViewCubeModel`
+- **Added:** `FFlagVoroCDWaitForCompletedComputatedCacheEntry`
+- **Added:** `FFlagVoxelGridUpsampleSupportedWaterFillLevel`
+- **Added:** `FFlagWASMTextBoxFontFromBuffer`
+- **Added:** `FIntAXSpawnEffectPlaySeconds`
+- **Added:** `FIntAXSpawnEffectPreviewPauseSeconds`
+- **Added:** `FIntAssetAccessControllerPublishWaitTimeoutMs`
+- **Added:** `FIntExpChatMessageListOverscanRows_IXP`
+- **Added:** `FIntFriendsChatBubbleMaxMessages_IXP`
+- **Added:** `FIntMomentsPostStatusFailedDismissSeconds`
+- **Added:** `FIntMomentsPostStatusLiveDismissSeconds`
+- **Added:** `FIntUGCValidateBodyPartTranslationMaxDistanceHundredths`
+- **Added:** `FIntUGCValidateBoneTranslationMaxDistanceHundredths`
+- **Added:** `FIntUGCValidateLowerTorsoTranslationMaxDistanceHundredths`
+- **Added:** `FStringDRSConfigString`
+- **Added:** `FStringMomentsPostFeedbackIxpLayer`
+- **Added:** `FStringMomentsPostInsightsIxpLayer`
+- **Added:** `SFFlagSAuthLocallyPreservePVPosition`
+- **Changed:** `DFFlagDebugDynamicRCCMemoryLimitsIgnoreContainerLimit_DataCenterFilter`
+  - Before: `True;388;416;25502;26143;425;25960`
+  - After: `True;388;416;25502;26143;425;25960;25853`
+- **Changed:** `DFFlagEmptyMeshPartBoxFidelitySyncFix`
+  - Before: `False`
+  - After: `True`
+- **Changed:** `DFIntAudioSpeechToTextPlatformVadHoldMs_IXP`
+  - Before: `1;Portal.UniverseChat.NewInputBar-1781035962;UniverseChat.DictationV4;19796894;dev_controlled`
+  - After: `1;Portal.UniverseChat.NewInputBar-1781035962;UniverseChat.Dictation-Quality-Improvements;1186444690;flagbank`
+- **Changed:** `DFIntBadgeSlpInsightsClientRolloutPercentage`
+  - Before: `10`
+  - After: `100`
+- **Changed:** `DFIntClientScriptTimeoutValueMsec`
+  - Before: `40000`
+  - After: `20000`
+- **Changed:** `DFIntDMRMaxSendsPerSecond`
+  - Before: `20`
+  - After: `40`
+- **Changed:** `DFIntJoinLimitWin32x64`
+  - Before: `745`
+  - After: `746`
+- **Changed:** `DFStringFlagRepoGitHashDynamicString`
+  - Before: `091b9ffcd9a7a64f074a83e47a8a3845b0cf7565`
+  - After: `50ebd8af4732341ab15caf85ba9f6948e7211e04`
+- **Changed:** `DFStringFlipTimeStampDynamicString`
+  - Before: `2026-11-19T20:23:32.709Z`
+  - After: `2026-12-01T02:32:26.754Z`
+- **Changed:** `FFlagAXTimedOptionsSalesTypeFilterRevert`
+  - Before: `False`
+  - After: `True`
+- **Changed:** `FFlagAssetProviderPrewarmADCache`
+  - Before: `False`
+  - After: `True`
+- **Changed:** `FFlagAudioSpeechToTextPlatformEnableVolumeCheck_IXP`
+  - Before: `1;Portal.UniverseChat.NewInputBar-1781035962;UniverseChat.DictationV4;19796894;dev_controlled`
+  - After: `1;Portal.UniverseChat.NewInputBar-1781035962;UniverseChat.Dictation-Quality-Improvements;1533939301;dev_controlled`
+- **Changed:** `FFlagCLI227568ReplicateStitchedAttributes`
+  - Before: `True`
+  - After: `False`
+- **Changed:** `FFlagEnableStickyShortcutBarOnAllPlatforms_IXP`
+  - Before: `1;UniversalApp.UnifyShortcutBar;UnifyShortcutbar;244050677;dev_controlled`
+  - After: `1;UniversalApp.UnifyShortcutBar;UnifyShortcutbar-V2;1175604524;dev_controlled`
+- **Changed:** `FFlagFixMorePageLogOutCutOff_IXP`
+  - Before: `1;UniversalApp.UnifyShortcutBar;UnifyShortcutbar;244050677;dev_controlled`
+  - After: `1;UniversalApp.UnifyShortcutBar;UnifyShortcutbar-V2;1175604524;dev_controlled`
+- **Changed:** `FFlagFlagRolloutTestStaticBool14`
+  - Before: `False`
+  - After: `True`
+- **Changed:** `FFlagFriendsStoreSortOnlineFriendsByRank_IXP`
+  - Before: `1;Social.Friends;Social.HomePage.OnlineFriendsMigration;1048574906;flagbank`
+  - After: `1;Social.Friends;Social.HomePage.OnlineFriendsMigration-1795484199587;748604014;flagbank`
+- **Changed:** `FFlagGpuVoxelCompression`
+  - Before: `True`
+  - After: `False`
+- **Changed:** `FFlagLuaAppIsClickoutEnabledUniverse_UniverseFilter`
+  - Before: `True;9707042192;9671070925;8491889239;9164570436;9859999587;5824195619;9876947216;10004846655;9605987780;10036955953;10123702430;10241252491;10382950395;10390927281;10390930030;10390933265;10538358999;10538473450;7738776082;8005766508;10643104390;10631479676;10762769249;10765877033;10766493343;10766485671;4391533696;2564505263;10767763406;10768893031;10765530630;10357239521;10275212796;10770936218;887403347;5990940444;985731078;1235188606;5456952508;1299885893;4832841559;7681040001;4256727482...`
+  - After: `True;9707042192;9671070925;8491889239;9164570436;9859999587;5824195619;9876947216;10004846655;9605987780;10036955953;10123702430;10241252491;10382950395;10390927281;10390930030;10390933265;10538358999;10538473450;7738776082;8005766508;10643104390;10631479676;10762769249;10765877033;10766493343;10766485671;4391533696;2564505263;10767763406;10768893031;10765530630;10357239521;10275212796;10770936218;887403347;5990940444;985731078;1235188606;5456952508;1299885893;4832841559;7681040001;4256727482...`
+- **Changed:** `FFlagPurchasePromptSubtitleForTimedOptions2`
+  - Before: `True`
+  - After: `False`
+- **Changed:** `FFlagRenderAPI979Property3`
+  - Before: `False`
+  - After: `True`
+- **Changed:** `FFlagUnifyShortcutBarFixImpressions_IXP`
+  - Before: `1;UniversalApp.UnifyShortcutBar;UnifyShortcutbar;244050677;dev_controlled`
+  - After: `1;UniversalApp.UnifyShortcutBar;UnifyShortcutbar-V2;1175604524;dev_controlled`
+- **Changed:** `FFlagVideo2Switch3_IXP`
+  - Before: `1;Engine.Video.VideoPlayback;Engine.Video.Video2.Desktop.V1;1949169338;dev_controlled`
+  - After: `1;Engine.Video.VideoPlayback;Engine.Video.Video2.Desktop.V2;1949169338;dev_controlled`
+- **Changed:** `FFlagVideoApiEnabled5_PlaceFilter`
+  - Before: `True;127863843520618;107028958120249;92540165845503;131988988207445;80928167009449;103050087219606;75467626919852;105367763549847;103506668827966;91708113927022;136979595698984;87105585898144;102275973000315;90159781129598;127830186289117;89741522333138;108194620404229;78533368171928;131890646335001;87265254925239;105868495660726;93866646275922;94123586713231;119887281559953;105450852598759;109852527075942;126717016095151;132404650098218;94522119810308;83621382586683;137450197218005;138228542...`
+  - After: `True;127863843520618;107028958120249;92540165845503;131988988207445;80928167009449;103050087219606;75467626919852;105367763549847;103506668827966;91708113927022;136979595698984;87105585898144;102275973000315;90159781129598;127830186289117;89741522333138;108194620404229;78533368171928;131890646335001;87265254925239;105868495660726;93866646275922;94123586713231;119887281559953;105450852598759;109852527075942;126717016095151;132404650098218;94522119810308;83621382586683;137450197218005;138228542...`
+- **Changed:** `FStringEdpStorePreviewIXPLayersCommaSeparated`
+  - Before: `Economy.DeveloperMonetization.EdpStorePreview,Economy.DeveloperMonetization.UnifiedGameItemRanking,Economy.DeveloperMonetization.InExperienceVirtualProductsRanking`
+  - After: `Economy.DeveloperMonetization.EdpStorePreview,Economy.DeveloperMonetization.UnifiedGameItemRanking,Economy.DeveloperMonetization.EdpVirtualProductsRanking`
+- **Changed:** `FStringFlagRepoGitHashFastString`
+  - Before: `091b9ffcd9a7a64f074a83e47a8a3845b0cf7565`
+  - After: `50ebd8af4732341ab15caf85ba9f6948e7211e04`
+- **Changed:** `FStringFlipTimeStampFastString`
+  - Before: `2026-11-19T20:23:32.709Z`
+  - After: `2026-12-01T02:32:26.754Z`
+- **Changed:** `FStringIxpNewLayersForRegistration`
+  - Before: `Social.ConnectionsHub,App.AppPerf.Regression,AvatarMarketplace.SearchPageWidgetPlatform,AvatarMarketplace.Sorts,Consoles.App,DesignSystem.Font,ExperienceDetailPage.EnableSubscriptionPurchase,Growth.Notifications.GameInviteMenu,Notification.Toast,PlayerApp.GameJoin.UX,PlayerApp.HomepageUpsell.PhoneVerificationEntry,PlayerApp.HomePageUpsell.VNGApp,PlayerApp.Logout,PlayerApp.OmniSearchResultsPage.UX.Exposure,PlayerApp.PhoneVerification.Android,PlayerApp.PhoneVerification.iOS,Revenue.UA.Gamepass....`
+  - After: `Social.ConnectionsHub,App.AppPerf.Regression,AvatarMarketplace.SearchPageWidgetPlatform,AvatarMarketplace.Sorts,Consoles.App,DesignSystem.Font,ExperienceDetailPage.EnableSubscriptionPurchase,Growth.Notifications.GameInviteMenu,Notification.Toast,PlayerApp.GameJoin.UX,PlayerApp.HomepageUpsell.PhoneVerificationEntry,PlayerApp.HomePageUpsell.VNGApp,PlayerApp.Logout,PlayerApp.OmniSearchResultsPage.UX.Exposure,PlayerApp.PhoneVerification.Android,PlayerApp.PhoneVerification.iOS,Revenue.UA.Gamepass....`
+- **Changed:** `FStringPerformanceControlIncludedTunables`
+  - Before: `Texture quality, SingleSurfaceApp memory pressure, Streaming Distance, RenderingQuality, Video starting quality, Launch CrossExpVoice memory pressure, Continue CrossExpVoice memory pressure, WHAM1707 memory pressure, Physics Compute Tunable, StreamingCompute, Sound Cache`
+  - After: `Texture quality, SingleSurfaceApp memory pressure, Streaming Distance, RenderingQuality, Video starting quality, Launch CrossExpVoice memory pressure, Continue CrossExpVoice memory pressure, WHAM1707 memory pressure, Physics Compute Tunable, StreamingCompute, Sound Cache, DMCTBuffer`
+- **Changed:** `FStringUGCValidateMaxAnimationMovement`
+  - Before: `100`
+  - After: `170`
+- **Changed:** `FStringUGCValidationMaxAnimationBounds`
+  - Before: `5`
+  - After: `7.4`
+- **Changed:** `FStringUGCValidationMaxAnimationDeltas`
+  - Before: `1`
+  - After: `1.7`
+- **Removed:** `DFFlagValueCurveRejectPartiallyDecodedKeys_Staged`
+- **Removed:** `DFIntBadgeSlpInsightsClientRolloutPercentage_Staged`
+- **Removed:** `DFIntDMRMaxSendsPerSecond_IXP`
+- **Removed:** `DFIntSQLiteCacheAssetDeliveryResponseTTLSeconds_Staged`
+- **Removed:** `FFlagAXItemDetailsSduiFillView_Staged`
+- **Removed:** `FFlagAXSduiFeedSkipScrollWithoutContent_Staged`
+- **Removed:** `FFlagAXTabGroupScrollOnlyWhenClipped_Staged`
+- **Removed:** `FFlagAddFriendsAcceptedRequestUx_Staged`
+- **Removed:** `FFlagAnimGraphUI_PinOffsetsUseRenderedWidth_Staged`
+- **Removed:** `FFlagAvatarSettingsDiscardFiresRefreshLocally_Staged`
+- **Removed:** `FFlagBillboardGuiGestureAllocateOnHit_Staged`
+- **Removed:** `FFlagBulkPurchaseTestPurchaseHint_Staged`
+- **Removed:** `FFlagBuyRobuxRoutingAppendWebContext_Staged`
+- **Removed:** `FFlagCLI235974_Staged`
+- **Removed:** `FFlagCrashMetricRelaxAfterSuccessStreak_IXP`
+- **Removed:** `FFlagEnableStickyShortcutBarOnAllPlatformsIxpEnabled_IXP`
+- **Removed:** `FFlagExplorerStreaming4_Staged`
+- **Removed:** `FFlagFileMeshDataParserHardening_Staged`
+- **Removed:** `FFlagFixFlyoutAccountSwitcherTooltipEmptyString_IXP`
+- **Removed:** `FFlagFriendsChatScreenExitLoadedMessageCount_Staged`
+- **Removed:** `FFlagIntegrityCheckedProcessorPlayerMetadataOncePerBatch_Staged`
+- **Removed:** `FFlagLeaveExperienceEndWarmAfterGameTeardown_Staged`
+- **Removed:** `FFlagLinuxCpuTempCacheSensorPaths_Staged`
+- **Removed:** `FFlagLuaAppSduiGameTileInteractionFeedback_Staged`
+- **Removed:** `FFlagLuauSaltedInterningTable_Staged`
+- **Removed:** `FFlagMomentScenesAvatarMomentDefaultClothing_Staged`
+- **Removed:** `FFlagMomentsComments2_IXP`
+- **Removed:** `FFlagMomentsComments2_Staged`
+- **Removed:** `FFlagMomentsCommentsCreatorControl_IXP`
+- **Removed:** `FFlagMomentsCommentsCreatorControl_Staged`
+- **Removed:** `FFlagMomentsCommentsIxpEnabled_Staged`
+- **Removed:** `FFlagMpScopeThreadCacheGrowOnDemand_Staged`
+- **Removed:** `FFlagNetworkOwnerJobReuseClientMapNodes_Staged`
+- **Removed:** `FFlagPCLLegacyBodyColorsUseLoadAvatarRules_Staged`
+- **Removed:** `FFlagPerformanceControlSizeCriticalBufferToModifications_Staged`
+- **Removed:** `FFlagRVideoCapWebmFrameSize_Staged`
+- **Removed:** `FFlagResumeDelayedThreadsReuseQueue_Staged`
+- **Removed:** `FFlagSduiChartsSortDetailGenreFilter_IXP`
+- **Removed:** `FFlagSduiReleaseSearchResultsPageState_IXP`
+- **Removed:** `FFlagSerializerBinaryReuseZstdDecompressContext_Staged`
+- **Removed:** `FFlagSetAllowCustomAnimationsBeforeFirstCharacterSpawn_Staged`
+- **Removed:** `FFlagTiltLoadingScreenConsoleHints2_IXP`
+- **Removed:** `FFlagTiltLoadingScreenDismissOnLoaded_IXP`
+- **Removed:** `FFlagUserSearchPresenceStoreMigration_v2_IXP`
+- **Removed:** `FFlagVideo2CapWebmFrameSize_Staged`
+- **Removed:** `FFlagVoroCDWaitForCompletedComputatedCacheEntry_Staged`
+- **Removed:** `FStringMomentsPostInsightsIxpLayer_Staged`
+
+## Web
+
+**File changes:** +0 ~29 -0
+
+- **Changed:** [`assets.json`](../../../../current/Web/assets.json)
+- **Changed:** [`js.rbxcdn.com/page-0/AccessManagementUpsellV2.js`](../../../../current/Web/js.rbxcdn.com/page-0/AccessManagementUpsellV2.js)
+- **Changed:** [`js.rbxcdn.com/page-0/CoreUtilities.js`](../../../../current/Web/js.rbxcdn.com/page-0/CoreUtilities.js)
+- **Changed:** [`js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Authentication.Login.js`](../../../../current/Web/js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Authentication.Login.js)
+- **Changed:** [`js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_CommonUI.Features.js`](../../../../current/Web/js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_CommonUI.Features.js)
+- **Changed:** [`js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_CommonUI.Messages.js`](../../../../current/Web/js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_CommonUI.Messages.js)
+- **Changed:** [`js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.AccountSettings.js`](../../../../current/Web/js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.AccountSettings.js)
+- **Changed:** [`js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.Catalog.js`](../../../../current/Web/js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.Catalog.js)
+- **Changed:** [`js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.Parents.js`](../../../../current/Web/js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.Parents.js)
+- **Changed:** [`js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.RobloxSubscription.js`](../../../../current/Web/js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.RobloxSubscription.js)
+- **Changed:** [`js.rbxcdn.com/page-0/ItemDetailsHydrationService.js`](../../../../current/Web/js.rbxcdn.com/page-0/ItemDetailsHydrationService.js)
+- **Changed:** [`js.rbxcdn.com/page-0/ItemPurchase.js`](../../../../current/Web/js.rbxcdn.com/page-0/ItemPurchase.js)
+- **Changed:** [`js.rbxcdn.com/page-0/SduiLandingPage.js`](../../../../current/Web/js.rbxcdn.com/page-0/SduiLandingPage.js)
+- **Changed:** [`js.rbxcdn.com/page-0/pageEnd.js`](../../../../current/Web/js.rbxcdn.com/page-0/pageEnd.js)
+- **Changed:** [`js.rbxcdn.com/page-1/AccessManagementUpsellV2.js`](../../../../current/Web/js.rbxcdn.com/page-1/AccessManagementUpsellV2.js)
+- **Changed:** [`js.rbxcdn.com/page-1/AccountSwitcher.js`](../../../../current/Web/js.rbxcdn.com/page-1/AccountSwitcher.js)
+- **Changed:** [`js.rbxcdn.com/page-1/CoreUtilities.js`](../../../../current/Web/js.rbxcdn.com/page-1/CoreUtilities.js)
+- **Changed:** [`js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Authentication.Login.js`](../../../../current/Web/js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Authentication.Login.js)
+- **Changed:** [`js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_CommonUI.Features.js`](../../../../current/Web/js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_CommonUI.Features.js)
+- **Changed:** [`js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_CommonUI.Messages.js`](../../../../current/Web/js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_CommonUI.Messages.js)
+- **Changed:** [`js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.AccountSettings.js`](../../../../current/Web/js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.AccountSettings.js)
+- **Changed:** [`js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.Catalog.js`](../../../../current/Web/js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.Catalog.js)
+- **Changed:** [`js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.Parents.js`](../../../../current/Web/js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.Parents.js)
+- **Changed:** [`js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.RobloxSubscription.js`](../../../../current/Web/js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.RobloxSubscription.js)
+- **Changed:** [`js.rbxcdn.com/page-1/ItemDetailsHydrationService.js`](../../../../current/Web/js.rbxcdn.com/page-1/ItemDetailsHydrationService.js)
+- **Changed:** [`js.rbxcdn.com/page-1/ItemPurchase.js`](../../../../current/Web/js.rbxcdn.com/page-1/ItemPurchase.js)
+- **Changed:** [`js.rbxcdn.com/page-1/Navigation.js`](../../../../current/Web/js.rbxcdn.com/page-1/Navigation.js)
+- **Changed:** [`js.rbxcdn.com/page-1/SearchLandingPage.js`](../../../../current/Web/js.rbxcdn.com/page-1/SearchLandingPage.js)
+- **Changed:** [`js.rbxcdn.com/page-1/pageEnd.js`](../../../../current/Web/js.rbxcdn.com/page-1/pageEnd.js)
+
