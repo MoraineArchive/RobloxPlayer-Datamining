@@ -1,0 +1,112 @@
+{
+  "FastVariables": [
+    {
+      "buildGuid": "version-2c6fd5e09aaf4cfa",
+      "bytes": 138433382,
+      "derivedFrom": "RobloxPlayerBeta.exe",
+      "sha256": "d20324cf73e089ac7dacaff3718903a0b3f9ca214eba68801811e46e5828480a",
+      "sourceType": "derived-official",
+      "sourceUrl": "https://setup.rbxcdn.com/version-2c6fd5e09aaf4cfa-RobloxApp.zip"
+    },
+    {
+      "bytes": 43095,
+      "reference": "https://devforum.roblox.com/t/extreme-memory-leak-after-being-kicked-from-tower-of-hell/3978837",
+      "sha256": "a2e9cb2614c86c1b7a9e9b2fee10e0bcf439102f53264b0330c154e398f82b47",
+      "sourceType": "official",
+      "sourceUrl": "https://clientsettingscdn.roblox.com/v2/ota-version/WindowsPlayer?version=0.748.0.7481526&tag=Release&name=app-patch-in-experience"
+    },
+    {
+      "bytes": 18152933,
+      "derivedFrom": "InExperience.rbxm",
+      "sha256": "53d5eee72ef9380bca766c71e001b90eac6dcfb964bf718efe5e4439fa64914e",
+      "sourceType": "derived-official",
+      "sourceUrl": "https://assetdelivery.roblox.com/v1/asset/?id=80471914653504&version=18240"
+    },
+    {
+      "bytes": 43096,
+      "reference": "https://devforum.roblox.com/t/extreme-memory-leak-after-being-kicked-from-tower-of-hell/3978837",
+      "sha256": "b6f7ff3e2ef2ce9c35cf7070bf34749b34d6b59bf57bfff27602941826cec8e0",
+      "sourceType": "official",
+      "sourceUrl": "https://clientsettingscdn.roblox.com/v2/ota-version/WindowsPlayer?version=0.748.0.7481526&tag=Release&name=app-patch-universal-app"
+    },
+    {
+      "bytes": 16889354,
+      "derivedFrom": "UniversalApp.rbxm",
+      "sha256": "474da2e01b12657ca70dd8c968a4613b6c5120594e4352e57f3bb98816f25a25",
+      "sourceType": "derived-official",
+      "sourceUrl": "https://assetdelivery.roblox.com/v1/asset/?id=118593852151835&version=18342"
+    },
+    {
+      "buildGuid": "version-2c6fd5e09aaf4cfa",
+      "bytes": 307051,
+      "derivedFrom": "content-configs.zip",
+      "sha256": "e3d515573338c760fd32353a4397f18f4723bfb3dd2a2bc33dec4962bfa2091c",
+      "sourceType": "derived-official",
+      "sourceUrl": "https://setup.rbxcdn.com/version-2c6fd5e09aaf4cfa-content-configs.zip"
+    },
+    {
+      "buildGuid": "version-2c6fd5e09aaf4cfa",
+      "bytes": 620166,
+      "derivedFrom": "content-models.zip",
+      "sha256": "bd9d84b18399042e0478ccdc989081d48a82279a498b36efaa197a317e01df76",
+      "sourceType": "derived-official",
+      "sourceUrl": "https://setup.rbxcdn.com/version-2c6fd5e09aaf4cfa-content-models.zip"
+    },
+    {
+      "buildGuid": "version-2c6fd5e09aaf4cfa",
+      "bytes": 2774847,
+      "derivedFrom": "extracontent-luapackages.zip",
+      "sha256": "90cade7d69c9970a107f6df19cbf5a9115c3fe63fbd0d4065d534aca83c32883",
+      "sourceType": "derived-official",
+      "sourceUrl": "https://setup.rbxcdn.com/version-2c6fd5e09aaf4cfa-extracontent-luapackages.zip"
+    },
+    {
+      "buildGuid": "version-2c6fd5e09aaf4cfa",
+      "bytes": 29760128,
+      "derivedFrom": "extracontent-models.zip",
+      "sha256": "0496439a08a1c66cc212dedc8bfaa1ff193767c2e51192a87b73fac22b8c66fd",
+      "sourceType": "derived-official",
+      "sourceUrl": "https://setup.rbxcdn.com/version-2c6fd5e09aaf4cfa-extracontent-models.zip"
+    },
+    {
+      "buildGuid": "version-2c6fd5e09aaf4cfa",
+      "bytes": 610717,
+      "derivedFrom": "extracontent-translations.zip",
+      "sha256": "16cd03787910fec0340c58cd4efd4ba47d1f00d61395c76693cd5db695db58a4",
+      "sourceType": "derived-official",
+      "sourceUrl": "https://setup.rbxcdn.com/version-2c6fd5e09aaf4cfa-extracontent-translations.zip"
+    }
+  ],
+  "InExperience": [
+    {
+      "bytes": 43095,
+      "reference": "https://devforum.roblox.com/t/extreme-memory-leak-after-being-kicked-from-tower-of-hell/3978837",
+      "sha256": "a2e9cb2614c86c1b7a9e9b2fee10e0bcf439102f53264b0330c154e398f82b47",
+      "sourceType": "official",
+      "sourceUrl": "https://clientsettingscdn.roblox.com/v2/ota-version/WindowsPlayer?version=0.748.0.7481526&tag=Release&name=app-patch-in-experience"
+    },
+    {
+      "bytes": 18152933,
+      "derivedFrom": "InExperience.rbxm",
+      "sha256": "53d5eee72ef9380bca766c71e001b90eac6dcfb964bf718efe5e4439fa64914e",
+      "sourceType": "derived-official",
+      "sourceUrl": "https://assetdelivery.roblox.com/v1/asset/?id=80471914653504&version=18240"
+    }
+  ],
+  "UniversalApp": [
+    {
+      "bytes": 43096,
+      "reference": "https://devforum.roblox.com/t/extreme-memory-leak-after-being-kicked-from-tower-of-hell/3978837",
+      "sha256": "b6f7ff3e2ef2ce9c35cf7070bf34749b34d6b59bf57bfff27602941826cec8e0",
+      "sourceType": "official",
+      "sourceUrl": "https://clientsettingscdn.roblox.com/v2/ota-version/WindowsPlayer?version=0.748.0.7481526&tag=Release&name=app-patch-universal-app"
+    },
+    {
+      "bytes": 16889354,
+      "derivedFrom": "UniversalApp.rbxm",
+      "sha256": "474da2e01b12657ca70dd8c968a4613b6c5120594e4352e57f3bb98816f25a25",
+      "sourceType": "derived-official",
+      "sourceUrl": "https://assetdelivery.roblox.com/v1/asset/?id=118593852151835&version=18342"
+    }
+  ]
+}
