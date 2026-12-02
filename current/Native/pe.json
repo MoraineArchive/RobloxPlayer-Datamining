@@ -3,133 +3,133 @@
     "AmdPowerXpressRequestHighPerformance",
     "NvOptimusEnablement"
   ],
-  "fileBytes": 143850960,
-  "imageSize": 154566656,
+  "fileBytes": 145310672,
+  "imageSize": 156057600,
   "imports": [
     "RobloxPlayerBeta.dll"
   ],
   "machine": 34404,
-  "peTimestamp": 1327875843,
+  "peTimestamp": 3651405652,
   "sections": [
     {
       "characteristics": 32,
       "name": ".text",
       "rawOffset": 1536,
-      "rawSize": 105075712,
+      "rawSize": 106413056,
       "virtualAddress": 4096,
-      "virtualSize": 105075596
+      "virtualSize": 106412556
     },
     {
       "characteristics": 1610612768,
       "name": ".rodata",
-      "rawOffset": 105077248,
+      "rawOffset": 106414592,
       "rawSize": 2560,
-      "virtualAddress": 105082880,
+      "virtualAddress": 106418176,
       "virtualSize": 2288
     },
     {
       "characteristics": 1073741888,
       "name": ".rdata",
-      "rawOffset": 105079808,
-      "rawSize": 30011904,
-      "virtualAddress": 105086976,
-      "virtualSize": 30011466
+      "rawOffset": 106417152,
+      "rawSize": 30217728,
+      "virtualAddress": 106422272,
+      "virtualSize": 30217332
     },
     {
       "characteristics": 3221225536,
       "name": ".data",
-      "rawOffset": 135091712,
-      "rawSize": 3489280,
-      "virtualAddress": 135102464,
-      "virtualSize": 14178848
+      "rawOffset": 136634880,
+      "rawSize": 3422208,
+      "virtualAddress": 136642560,
+      "virtualSize": 14145712
     },
     {
       "characteristics": 1073741888,
       "name": "",
-      "rawOffset": 138580992,
-      "rawSize": 3213824,
-      "virtualAddress": 149282816,
-      "virtualSize": 3213804
+      "rawOffset": 140057088,
+      "rawSize": 3193856,
+      "virtualAddress": 150790144,
+      "virtualSize": 3193620
     },
     {
       "characteristics": 3221225536,
       "name": ".didat",
-      "rawOffset": 141794816,
+      "rawOffset": 143250944,
       "rawSize": 512,
-      "virtualAddress": 152498176,
+      "virtualAddress": 153985024,
       "virtualSize": 376
     },
     {
       "characteristics": 3221225536,
       "name": "CPADinfo",
-      "rawOffset": 141795328,
+      "rawOffset": 143251456,
       "rawSize": 512,
-      "virtualAddress": 152502272,
+      "virtualAddress": 153989120,
       "virtualSize": 56
     },
     {
       "characteristics": 1073741888,
       "name": "_RDATA",
-      "rawOffset": 141795840,
+      "rawOffset": 143251968,
       "rawSize": 1024,
-      "virtualAddress": 152506368,
+      "virtualAddress": 153993216,
       "virtualSize": 560
     },
     {
       "characteristics": 1073741888,
       "name": "ls",
-      "rawOffset": 141796864,
-      "rawSize": 135168,
-      "virtualAddress": 152510464,
-      "virtualSize": 134704
+      "rawOffset": 143252992,
+      "rawSize": 134656,
+      "virtualAddress": 153997312,
+      "virtualSize": 134584
     },
     {
       "characteristics": 3254779968,
       "name": ".xbld",
-      "rawOffset": 141932032,
+      "rawOffset": 143387648,
       "rawSize": 512,
-      "virtualAddress": 152645632,
+      "virtualAddress": 154132480,
       "virtualSize": 445
     },
     {
       "characteristics": 3221225536,
       "name": ".rsrc",
-      "rawOffset": 141932544,
+      "rawOffset": 143388160,
       "rawSize": 761344,
-      "virtualAddress": 152649728,
+      "virtualAddress": 154136576,
       "virtualSize": 761016
     },
     {
       "characteristics": 1107296320,
       "name": ".reloc",
-      "rawOffset": 142693888,
-      "rawSize": 1144832,
-      "virtualAddress": 153411584,
-      "virtualSize": 1144740
+      "rawOffset": 144149504,
+      "rawSize": 1148928,
+      "virtualAddress": 154898432,
+      "virtualSize": 1148904
     },
     {
       "characteristics": 3221225536,
       "name": "tempest",
-      "rawOffset": 143838720,
+      "rawOffset": 145298432,
       "rawSize": 512,
-      "virtualAddress": 154558464,
+      "virtualAddress": 156049408,
       "virtualSize": 20
     },
     {
       "characteristics": 3221225536,
       "name": ".byfron",
-      "rawOffset": 143839232,
+      "rawOffset": 145298944,
       "rawSize": 1024,
-      "virtualAddress": 154562560,
+      "virtualAddress": 156053504,
       "virtualSize": 594
     }
   ],
-  "sha256": "dfdae08055af124973b6605f756ef394520164fd381b7287af8612d350f418de",
+  "sha256": "4011637bb0c8f167a263224ce1d2dc931f8b72fc325b7f57f29c1deef8db62b9",
   "signing": {
     "certificates": [
       {
         "revision": 512,
-        "sha256": "6598dd0f2ac17332fdd58f692b51032f524d2fb0e6629e15709df4c11d1693a6",
+        "sha256": "9ad41ff25227e690775534d0c8174a5461848bb69df4e89bc16166e7ccc13950",
         "size": 10704,
         "type": 2
       }
@@ -140,8 +140,8 @@
   "versionResource": {
     "fileFlags": 0,
     "fileType": 1,
-    "fileVersion": "0.748.0.10422",
-    "productVersion": "0.748.0.10422"
+    "fileVersion": "0.749.0.20322",
+    "productVersion": "0.749.0.20322"
   },
   "warnings": []
 }

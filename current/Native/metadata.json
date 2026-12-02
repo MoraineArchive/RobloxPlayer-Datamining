@@ -2,30 +2,30 @@
   "observationMode": "live",
   "provenance": [
     {
-      "buildGuid": "version-2c6fd5e09aaf4cfa",
-      "bytes": 138433382,
+      "buildGuid": "version-a6be0dc9d0dd480e",
+      "bytes": 140054008,
       "derivedFrom": "RobloxPlayerBeta.exe",
-      "sha256": "d20324cf73e089ac7dacaff3718903a0b3f9ca214eba68801811e46e5828480a",
+      "sha256": "62af5aa0831c43fa5e488d15bcf60f80b2a41a5d8c88054b9bf42f14bf59aeba",
       "sourceType": "derived-official",
-      "sourceUrl": "https://setup.rbxcdn.com/version-2c6fd5e09aaf4cfa-RobloxApp.zip"
+      "sourceUrl": "https://setup.rbxcdn.com/version-a6be0dc9d0dd480e-RobloxApp.zip"
     }
   ],
   "status": "available",
   "summary": {
-    "ascii": 1519532,
+    "ascii": 1538930,
     "demangleStatus": "Windows DbgHelp offline undecoration; no Roblox process",
     "demangled": 7,
     "engineRevision": 1,
     "executable": "RobloxPlayerBeta.exe",
     "fastVariableMethod": "Explicit prefixed identifier strings only; unclassified registration candidates stored separately without guessed prefixes.",
-    "fastVariables": 29,
-    "guid": "version-2c6fd5e09aaf4cfa",
-    "identifiers": 93396,
-    "sha256": "dfdae08055af124973b6605f756ef394520164fd381b7287af8612d350f418de",
-    "symbols": 22020,
+    "fastVariables": 28,
+    "guid": "version-a6be0dc9d0dd480e",
+    "identifiers": 93038,
+    "sha256": "4011637bb0c8f167a263224ce1d2dc931f8b72fc325b7f57f29c1deef8db62b9",
+    "symbols": 22103,
     "unclassifiedRegistrationCandidates": 0,
-    "utf16": 127484,
-    "utf8": 310
+    "utf16": 126764,
+    "utf8": 320
   },
   "target": "WindowsPlayer"
 }

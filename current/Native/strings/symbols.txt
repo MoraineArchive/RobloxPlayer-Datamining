@@ -247,6 +247,7 @@
 .?AUBufferBase@?$DynamicBuffers@UDefaultSchema@GeoGen@RBX@@@GeoGen@RBX@@
 .?AUBufferElementCounts@GeometryGeneratorTypes@Graphics@RBX@@
 .?AUBuoyancyOctants@Solver@RBX@@
+.?AUCallingPCObserver@WebRTCSession@Voice@RBX@@
 .?AUCameraDeviceOpenParams@RBX@@
 .?AUCandidatePair@webrtc@@
 .?AUCanvasGroupStyledProps@RBX@@
@@ -291,7 +292,6 @@
 .?AUDockWidgetPluginGuiStyledProps@RBX@@
 .?AUEmptyImpl@RBX@@
 .?AUError@detail@PropertySet@RBX@@
-.?AUErrorHandler@nvtt@@
 .?AUExpandFactory@webrtc@@
 .?AUExperienceEvent@RBX@@
 .?AUFMOD_OUTPUT_STATE@@
@@ -429,11 +429,8 @@
 .?AUNotificationClient@@
 .?AUNotificationClient@OutputWASAPI@FMOD@@
 .?AUNotificationClient@WinSonic_State@@
-.?AUNvttErrorHandler@PBRSynth@@
-.?AUNvttOutputHandler@PBRSynth@@
 .?AUOperatorX2_cJDxTO@CorrectivesLogic@RBX@@
 .?AUOptionsBase@CSG3@RBX@@
-.?AUOutputHandler@nvtt@@
 .?AUParallelTaskDispatcher@nvtt@@
 .?AUParseError@RojoProjectParser@@
 .?AUPartOperationConfig@GeoGen@RBX@@
@@ -444,7 +441,6 @@
 .?AUPoolData@BaseThreadPool@RBX@@
 .?AUPooledDecoderReturn@DecoderPool@Video@RBX@@
 .?AUPreemptiveExpandFactory@webrtc@@
-.?AUPrivate@Surface@nvtt@@
 .?AUProductionCompressorBC4@nv@@
 .?AUProductionCompressorBC5@nv@@
 .?AUProfilerAdorn@Graphics@RBX@@
@@ -655,6 +651,7 @@
 .?AU_TaskProcHandle@details@Concurrency@@
 .?AU_Task_impl_base@details@Concurrency@@
 .?AUambiguous_result@local_time@boost@@
+.?AUarray_size_overflow@v1@msgpack@@
 .?AUbad_adjustment@local_time@boost@@
 .?AUbad_alloc_@exception_detail@boost@@
 .?AUbad_day_of_month@gregorian@boost@@
@@ -664,18 +661,27 @@
 .?AUbad_offset@local_time@boost@@
 .?AUbad_weekday@gregorian@boost@@
 .?AUbad_year@gregorian@boost@@
+.?AUbin_size_overflow@v1@msgpack@@
 .?AUbtDiscreteCollisionDetectorInterface@@
 .?AUbuffer_traits@detail@v8@fmt@@
 .?AUctype_base@std@@
+.?AUdepth_size_overflow@v1@msgpack@@
 .?AUerror_info_container@exception_detail@boost@@
+.?AUext_size_overflow@v1@msgpack@@
 .?AUinput_adapter_protocol@detail@nlohmann@@
+.?AUinsufficient_bytes@v1@msgpack@@
+.?AUmap_size_overflow@v1@msgpack@@
 .?AUmessages_base@std@@
 .?AUmoney_base@std@@
 .?AUmultimesh_t@mesh@@
+.?AUparse_error@v1@msgpack@@
 .?AUscheduler_interface@Concurrency@@
+.?AUsize_overflow@v1@msgpack@@
+.?AUstr_size_overflow@v1@msgpack@@
 .?AUthread_data_base@detail@boost@@
 .?AUtime_base@std@@
 .?AUtime_label_invalid@local_time@boost@@
+.?AUunpack_error@v1@msgpack@@
 .?AUutf8_codecvt_facet@detail@program_options@boost@@
 .?AV?$AP4_Array@E@@
 .?AV?$AP4_Array@I@@
@@ -744,9 +750,9 @@
 .?AV?$Allocator@V?$unique_ptr@UDeferredOperation@Impl@Io@RbxTransport@RBX@@U?$default_delete@UDeferredOperation@Impl@Io@RbxTransport@RBX@@@std@@@std@@@Detail@RSL@@
 .?AV?$AsyncHttpCache@UCachedRawLuaWebServiceInfo@LuaWebService@RBX@@@RBX@@
 .?AV?$AsyncPlayerCallbackQueueHandler@V?$shared_ptr@$$CBVValueTable@Reflection@RBX@@@std@@@RBX@@
-.?AV?$AudioDecoderFactoryT@UAudioDecoderOpus@webrtc@@U?$NotAdvertised@UAudioDecoderMultiChannelOpus@webrtc@@@?A0x810688e0@2@UAudioDecoderG722@2@UAudioDecoderG711@2@U?$NotAdvertised@UAudioDecoderL16@webrtc@@@42@@audio_decoder_factory_template_impl@webrtc@@
+.?AV?$AudioDecoderFactoryT@UAudioDecoderOpus@webrtc@@U?$NotAdvertised@UAudioDecoderMultiChannelOpus@webrtc@@@?A0x08ce1800@2@UAudioDecoderG722@2@UAudioDecoderG711@2@U?$NotAdvertised@UAudioDecoderL16@webrtc@@@42@@audio_decoder_factory_template_impl@webrtc@@
 .?AV?$AudioDeviceModuleDefault@VAudioDeviceModule@webrtc@@@webrtc_impl@webrtc@@
-.?AV?$AudioEncoderFactoryT@UAudioEncoderOpus@webrtc@@U?$NotAdvertised@UAudioEncoderMultiChannelOpus@webrtc@@@?A0xab337bd6@2@UAudioEncoderG722@2@UAudioEncoderG711@2@U?$NotAdvertised@UAudioEncoderL16@webrtc@@@42@@audio_encoder_factory_template_impl@webrtc@@
+.?AV?$AudioEncoderFactoryT@UAudioEncoderOpus@webrtc@@U?$NotAdvertised@UAudioEncoderMultiChannelOpus@webrtc@@@?A0x22fbeb36@2@UAudioEncoderG722@2@UAudioEncoderG711@2@U?$NotAdvertised@UAudioEncoderL16@webrtc@@@42@@audio_encoder_factory_template_impl@webrtc@@
 .?AV?$AudioInstance@VAudioAnalyzer@Soundscape@RBX@@@Soundscape@RBX@@
 .?AV?$AudioInstance@VAudioChannelMixer@Soundscape@RBX@@@Soundscape@RBX@@
 .?AV?$AudioInstance@VAudioChannelSplitter@Soundscape@RBX@@@Soundscape@RBX@@
@@ -835,6 +841,7 @@
 .?AV?$BoundFuncDesc@VAdGui@Ads@RBX@@$$A6AXW4AdUIEventType@23@@Z$0A@$00@Reflection@RBX@@
 .?AV?$BoundFuncDesc@VAdGui@Ads@RBX@@$$A6AXXZ$0A@$0A@@Reflection@RBX@@
 .?AV?$BoundFuncDesc@VAdGui@Ads@RBX@@$$A8@@EBA?AV?$shared_ptr@$$CBV?$map@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@VVariant@Reflection@RBX@@U?$less@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@2@V?$allocator@U?$pair@$$CBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@VVariant@Reflection@RBX@@@std@@@2@@std@@@std@@XZ$0A@$0A@@Reflection@RBX@@
+.?AV?$BoundFuncDesc@VAdService@Ads@RBX@@$$A6A?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ$0A@$0A@@Reflection@RBX@@
 .?AV?$BoundFuncDesc@VAdService@Ads@RBX@@$$A6A?AV?$shared_ptr@$$CBUTuple@Reflection@RBX@@@std@@XZ$0A@$0A@@Reflection@RBX@@
 .?AV?$BoundFuncDesc@VAdService@Ads@RBX@@$$A6A?AV?$shared_ptr@$$CBVValueTable@Reflection@RBX@@@std@@XZ$0A@$0A@@Reflection@RBX@@
 .?AV?$BoundFuncDesc@VAdService@Ads@RBX@@$$A6A?AVAdReward@23@_J@Z$0A@$00@Reflection@RBX@@
@@ -928,10 +935,13 @@
 .?AV?$BoundFuncDesc@VAppUpdateService@RBX@@$$A6A?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ$0A@$0A@@Reflection@RBX@@
 .?AV?$BoundFuncDesc@VAppUpdateService@RBX@@$$A6AXVWeakObjectRef@Lua@2@@Z$0A@$00@Reflection@RBX@@
 .?AV?$BoundFuncDesc@VAppUpdateService@RBX@@$$A6A_NXZ$0A@$0A@@Reflection@RBX@@
+.?AV?$BoundFuncDesc@VAssetQualityService@RBX@@$$A6A?AV?$shared_ptr@$$CBV?$vector@VVariant@Reflection@RBX@@V?$allocator@VVariant@Reflection@RBX@@@std@@@std@@@std@@V?$shared_ptr@VInstance@RBX@@@4@H@Z$0A@$01@Reflection@RBX@@
+.?AV?$BoundFuncDesc@VAssetQualityService@RBX@@$$A6A?AV?$shared_ptr@VInstance@RBX@@@std@@V34@@Z$0A@$00@Reflection@RBX@@
 .?AV?$BoundFuncDesc@VAssetService@RBX@@$$A6A?AV?$shared_ptr@$$CBVValueTable@Reflection@RBX@@@std@@VContent@2@@Z$0A@$00@Reflection@RBX@@
 .?AV?$BoundFuncDesc@VAssetService@RBX@@$$A6A?AV?$shared_ptr@VEditableImage@RBX@@@std@@V?$optional@V?$shared_ptr@$$CBVValueTable@Reflection@RBX@@@std@@@4@@Z$0A@$00@Reflection@RBX@@
 .?AV?$BoundFuncDesc@VAssetService@RBX@@$$A6A?AV?$shared_ptr@VEditableMesh@RBX@@@std@@V?$optional@V?$shared_ptr@$$CBVValueTable@Reflection@RBX@@@std@@@4@@Z$0A@$00@Reflection@RBX@@
 .?AV?$BoundFuncDesc@VAssetService@RBX@@$$A6A?AV?$shared_ptr@VInstance@RBX@@@std@@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@4@@Z$0A@$00@Reflection@RBX@@
+.?AV?$BoundFuncDesc@VAssetService@RBX@@$$A8@@EBA?AV?$shared_ptr@$$CBV?$vector@VVariant@Reflection@RBX@@V?$allocator@VVariant@Reflection@RBX@@@std@@@std@@@std@@V?$shared_ptr@VDecal@RBX@@@4@@Z$0A@$00@Reflection@RBX@@
 .?AV?$BoundFuncDesc@VAttachment@RBX@@$$A6A?AV?$shared_ptr@$$CBV?$vector@V?$shared_ptr@VConstraint@Constraints@RBX@@@std@@V?$allocator@V?$shared_ptr@VConstraint@Constraints@RBX@@@std@@@2@@std@@@std@@XZ$0A@$0A@@Reflection@RBX@@
 .?AV?$BoundFuncDesc@VAttachment@RBX@@$$A6AXVVector3@2@@Z$0A@$00@Reflection@RBX@@
 .?AV?$BoundFuncDesc@VAudioAnalyzer@Soundscape@RBX@@$$A8@@EBA?AV?$shared_ptr@$$CBV?$vector@V?$shared_ptr@VWire@RBX@@@std@@V?$allocator@V?$shared_ptr@VWire@RBX@@@std@@@2@@std@@@std@@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@5@@Z$0A@$00@Reflection@RBX@@
@@ -1052,6 +1062,8 @@
 .?AV?$BoundFuncDesc@VAvatarChatService@RBX@@$$A8@@EBA_NXZ$0A@$0A@@Reflection@RBX@@
 .?AV?$BoundFuncDesc@VAvatarCreationService@RBX@@$$A6A?AV?$shared_ptr@$$CBVValueTable@Reflection@RBX@@@std@@XZ$0A@$0A@@Reflection@RBX@@
 .?AV?$BoundFuncDesc@VAvatarCreationService@RBX@@$$A6A?AV?$shared_ptr@VInstance@RBX@@@std@@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@4@@Z$0A@$00@Reflection@RBX@@
+.?AV?$BoundFuncDesc@VAvatarCreationService@RBX@@$$A6AXV?$shared_ptr@VEditableImage@RBX@@@std@@@Z$0A@$00@Reflection@RBX@@
+.?AV?$BoundFuncDesc@VAvatarCreationService@RBX@@$$A6AXXZ$0A@$0A@@Reflection@RBX@@
 .?AV?$BoundFuncDesc@VAvatarCreationService@RBX@@$$A6AX_N@Z$0A@$00@Reflection@RBX@@
 .?AV?$BoundFuncDesc@VAvatarCreationService@RBX@@$$A6AX_NV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z$0A@$01@Reflection@RBX@@
 .?AV?$BoundFuncDesc@VAvatarEditorService@RBX@@$$A6A?AW4AccessoryType@2@W4AvatarAssetType@2@@Z$0A@$00@Reflection@RBX@@
@@ -1246,6 +1258,9 @@
 .?AV?$BoundFuncDesc@VCustomEvent@RBX@@$$A6A?AV?$shared_ptr@$$CBV?$vector@V?$shared_ptr@VInstance@RBX@@@std@@V?$allocator@V?$shared_ptr@VInstance@RBX@@@std@@@2@@std@@@std@@XZ$0A@$0A@@Reflection@RBX@@
 .?AV?$BoundFuncDesc@VCustomEvent@RBX@@$$A6AXM@Z$0A@$00@Reflection@RBX@@
 .?AV?$BoundFuncDesc@VCustomEventReceiver@RBX@@$$A6AMXZ$0A@$0A@@Reflection@RBX@@
+.?AV?$BoundFuncDesc@VCustomFaceControls@RBX@@$$A6A?AV?$shared_ptr@$$CBV?$vector@VVariant@Reflection@RBX@@V?$allocator@VVariant@Reflection@RBX@@@std@@@std@@@std@@XZ$0A@$0A@@Reflection@RBX@@
+.?AV?$BoundFuncDesc@VCustomFaceControls@RBX@@$$A6AMV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z$0A@$00@Reflection@RBX@@
+.?AV?$BoundFuncDesc@VCustomFaceControls@RBX@@$$A6AXV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@M@Z$0A@$01@Reflection@RBX@@
 .?AV?$BoundFuncDesc@VCustomLog@RBX@@$$A6A?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ$0A@$0A@@Reflection@RBX@@
 .?AV?$BoundFuncDesc@VCustomLog@RBX@@$$A6AXVStringView@2@@Z$0A@$00@Reflection@RBX@@
 .?AV?$BoundFuncDesc@VCustomLog@RBX@@$$A6AXXZ$0A@$0A@@Reflection@RBX@@
@@ -1481,6 +1496,7 @@
 .?AV?$BoundFuncDesc@VGlobalAdvancedSettings@RBX@@$$A6A?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@V34@@Z$0A@$00@Reflection@RBX@@
 .?AV?$BoundFuncDesc@VGlobalAdvancedSettings@RBX@@$$A6A?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ$0A@$0A@@Reflection@RBX@@
 .?AV?$BoundFuncDesc@VGlobalAdvancedSettings@RBX@@$$A6A_NV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z$0A@$00@Reflection@RBX@@
+.?AV?$BoundFuncDesc@VGlobalAdvancedSettings@RBX@@$$A6A_NV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@_N@Z$0A@$01@Reflection@RBX@@
 .?AV?$BoundFuncDesc@VGlobalBasicSettings@RBX@@$$A6AXXZ$0A@$0A@@Reflection@RBX@@
 .?AV?$BoundFuncDesc@VGlobalBasicSettings@RBX@@$$A6A_NV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z$0A@$00@Reflection@RBX@@
 .?AV?$BoundFuncDesc@VGroupService@RBX@@$$A6AX_J_NW4GroupMembershipStatus@Enums@2@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z$0A@$03@Reflection@RBX@@
@@ -1614,6 +1630,7 @@
 .?AV?$BoundFuncDesc@VInputAction@RBX@@$$A8@@EBA?AV?$shared_ptr@$$CBV?$vector@V?$shared_ptr@VInputBinding@RBX@@@std@@V?$allocator@V?$shared_ptr@VInputBinding@RBX@@@std@@@2@@std@@@std@@H@Z$0A@$00@Reflection@RBX@@
 .?AV?$BoundFuncDesc@VInputAction@RBX@@$$A8@@EBA?AVVariant@Reflection@2@XZ$0A@$0A@@Reflection@RBX@@
 .?AV?$BoundFuncDesc@VInputBinding@RBX@@$$A6AXVVariant@Reflection@2@@Z$0A@$00@Reflection@RBX@@
+.?AV?$BoundFuncDesc@VInputBinding@RBX@@$$A6AXXZ$0A@$0A@@Reflection@RBX@@
 .?AV?$BoundFuncDesc@VInputContext@RBX@@$$A6A?AV?$shared_ptr@$$CBV?$vector@V?$shared_ptr@VInputAction@RBX@@@std@@V?$allocator@V?$shared_ptr@VInputAction@RBX@@@std@@@2@@std@@@std@@XZ$0A@$0A@@Reflection@RBX@@
 .?AV?$BoundFuncDesc@VInputObject@RBX@@$$A8@@EBA_NW4ModifierKey@ModifierKeyEnum@Enums@2@@Z$0A@$00@Reflection@RBX@@
 .?AV?$BoundFuncDesc@VInsertService@RBX@@$$A6A?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@V34@@Z$0A@$00@Reflection@RBX@@
@@ -2057,6 +2074,7 @@
 .?AV?$BoundFuncDesc@VProximityPrompt@RBX@@$$A6AXXZ$0A@$0A@@Reflection@RBX@@
 .?AV?$BoundFuncDesc@VPublishService@RBX@@$$A6AXV?$shared_ptr@VInstance@RBX@@@std@@@Z$0A@$00@Reflection@RBX@@
 .?AV?$BoundFuncDesc@VPublishService@RBX@@$$A6A_NV?$shared_ptr@VInstance@RBX@@@std@@@Z$0A@$00@Reflection@RBX@@
+.?AV?$BoundFuncDesc@VQueueMessage@RBX@@$$A8@@EBA?AVVariant@Reflection@2@XZ$0A@$0A@@Reflection@RBX@@
 .?AV?$BoundFuncDesc@VQueueService@RBX@@$$A6A?AV?$shared_ptr@VStandardQueue@RBX@@@std@@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@4@@Z$0A@$00@Reflection@RBX@@
 .?AV?$BoundFuncDesc@VRTAnimationTracker@RealTimeAnimation@RBX@@$$A6AXXZ$0A@$0A@@Reflection@RBX@@
 .?AV?$BoundFuncDesc@VRbxAnalyticsService@RBX@@$$A6A?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ$0A@$0A@@Reflection@RBX@@
@@ -2225,6 +2243,8 @@
 .?AV?$BoundFuncDesc@VStarterGuiService@RBX@@$$A6AXV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@VWeakObjectRef@Lua@2@@Z$0A@$01@Reflection@RBX@@
 .?AV?$BoundFuncDesc@VStarterGuiService@RBX@@$$A6AXW4CoreGuiType@CoreGuiTypeEnum@Enums@2@_N@Z$0A@$01@Reflection@RBX@@
 .?AV?$BoundFuncDesc@VStarterGuiService@RBX@@$$A6A_NW4CoreGuiType@CoreGuiTypeEnum@Enums@2@@Z$0A@$00@Reflection@RBX@@
+.?AV?$BoundFuncDesc@VStarterPlayerService@RBX@@$$A6A?AW4LoadCharacterLayeredClothing@2@XZ$0A@$0A@@Reflection@RBX@@
+.?AV?$BoundFuncDesc@VStarterPlayerService@RBX@@$$A6AXW4LoadCharacterLayeredClothing@2@@Z$0A@$00@Reflection@RBX@@
 .?AV?$BoundFuncDesc@VStartupMessageService@RBX@@$$A6A?AVVariant@Reflection@2@XZ$0A@$0A@@Reflection@RBX@@
 .?AV?$BoundFuncDesc@VStartupMessageService@RBX@@$$A6AXXZ$0A@$0A@@Reflection@RBX@@
 .?AV?$BoundFuncDesc@VStatsService@Stats@RBX@@$$A6A?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ$0A@$0A@@Reflection@RBX@@
@@ -2615,6 +2635,7 @@
 .?AV?$BoundYieldFuncDesc@VAssetQualityService@RBX@@$$A6A?AV?$shared_ptr@$$CBVValueTable@Reflection@RBX@@@std@@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@4@0V?$shared_ptr@$$CBV?$vector@VVariant@Reflection@RBX@@V?$allocator@VVariant@Reflection@RBX@@@std@@@std@@@4@@Z$0A@$02@Reflection@RBX@@
 .?AV?$BoundYieldFuncDesc@VAssetQualityService@RBX@@$$A6A?AV?$shared_ptr@$$CBVValueTable@Reflection@RBX@@@std@@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@4@@Z$0A@$00@Reflection@RBX@@
 .?AV?$BoundYieldFuncDesc@VAssetQualityService@RBX@@$$A6A?AV?$shared_ptr@$$CBVValueTable@Reflection@RBX@@@std@@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@4@V?$shared_ptr@$$CBV?$vector@VVariant@Reflection@RBX@@V?$allocator@VVariant@Reflection@RBX@@@std@@@std@@@4@@Z$0A@$01@Reflection@RBX@@
+.?AV?$BoundYieldFuncDesc@VAssetQualityService@RBX@@$$A6A?AV?$shared_ptr@$$CBVValueTable@Reflection@RBX@@@std@@V?$shared_ptr@$$CBV?$vector@VVariant@Reflection@RBX@@V?$allocator@VVariant@Reflection@RBX@@@std@@@std@@@4@0HV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@4@@Z$0A@$03@Reflection@RBX@@
 .?AV?$BoundYieldFuncDesc@VAssetQualityService@RBX@@$$A6A?AV?$shared_ptr@$$CBVValueTable@Reflection@RBX@@@std@@V?$shared_ptr@$$CBV?$vector@VVariant@Reflection@RBX@@V?$allocator@VVariant@Reflection@RBX@@@std@@@std@@@4@0V34@@Z$0A@$02@Reflection@RBX@@
 .?AV?$BoundYieldFuncDesc@VAssetService@RBX@@$$A6A?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@VContent@2@@Z$0A@$00@Reflection@RBX@@
 .?AV?$BoundYieldFuncDesc@VAssetService@RBX@@$$A6A?AV?$shared_ptr@$$CBUTuple@Reflection@RBX@@@std@@V?$shared_ptr@VObject@RBX@@@4@W4AssetType@2@V?$shared_ptr@$$CBVValueTable@Reflection@RBX@@@4@@Z$0A@$02@Reflection@RBX@@
@@ -3163,8 +3184,8 @@
 .?AV?$ColorBlender@$0O@$0A@$0A@@RBX@@
 .?AV?$ComRefCount@VCaptureInputPin@videocapturemodule@webrtc@@@videocapturemodule@webrtc@@
 .?AV?$ComRefCount@VCaptureSinkFilter@videocapturemodule@webrtc@@@videocapturemodule@webrtc@@
-.?AV?$ComRefCount@VEnumPins@?A0xa1705f55@videocapturemodule@webrtc@@@videocapturemodule@webrtc@@
-.?AV?$ComRefCount@VMediaTypesEnum@?A0xa1705f55@videocapturemodule@webrtc@@@videocapturemodule@webrtc@@
+.?AV?$ComRefCount@VEnumPins@?A0x1bd5bd00@videocapturemodule@webrtc@@@videocapturemodule@webrtc@@
+.?AV?$ComRefCount@VMediaTypesEnum@?A0x1bd5bd00@videocapturemodule@webrtc@@@videocapturemodule@webrtc@@
 .?AV?$ComponentModifierBase@VUIAspectRatioConstraint@RBX@@VAspectRatioConstraintState@2@VUIAspectRatioConstraintProxy@2@@RBX@@
 .?AV?$ComponentModifierBase@VUIBlur@RBX@@VBlurState@2@VUIBlurProxy@2@@RBX@@
 .?AV?$ComponentModifierBase@VUICorner@RBX@@VCornerState@2@VUICornerProxy@2@@RBX@@
@@ -3366,11 +3387,13 @@
 .?AV?$Creator@VCurveAnimation@RBX@@@RBX@@
 .?AV?$Creator@VCustomEvent@RBX@@@RBX@@
 .?AV?$Creator@VCustomEventReceiver@RBX@@@RBX@@
+.?AV?$Creator@VCustomFaceControls@RBX@@@RBX@@
 .?AV?$Creator@VCustomLog@RBX@@@RBX@@
 .?AV?$Creator@VCustomParticleEmitter@RBX@@@RBX@@
 .?AV?$Creator@VCylinderHandleAdornment@RBX@@@RBX@@
 .?AV?$Creator@VCylinderMesh@RBX@@@RBX@@
 .?AV?$Creator@VCylindricalConstraint@Constraints@RBX@@@RBX@@
+.?AV?$Creator@VDataModelChangeLogService@RBX@@@RBX@@
 .?AV?$Creator@VDataStoreGetOptions@RBX@@@RBX@@
 .?AV?$Creator@VDataStoreIncrementOptions@RBX@@@RBX@@
 .?AV?$Creator@VDataStoreOptions@RBX@@@RBX@@
@@ -3555,6 +3578,10 @@
 .?AV?$Creator@VMotor@RBX@@@RBX@@
 .?AV?$Creator@VMotorFeature@RBX@@@RBX@@
 .?AV?$Creator@VMouseService@RBX@@@RBX@@
+.?AV?$Creator@VNavigationGenerator@RBX@@@RBX@@
+.?AV?$Creator@VNavigationLink@RBX@@@RBX@@
+.?AV?$Creator@VNavigationModifier@RBX@@@RBX@@
+.?AV?$Creator@VNavigationServiceV2@RBX@@@RBX@@
 .?AV?$Creator@VNegateOperation@RBX@@@RBX@@
 .?AV?$Creator@VNetworkSettings@RBX@@@RBX@@
 .?AV?$Creator@VNoCollisionConstraint@Constraints@RBX@@@RBX@@
@@ -3912,7 +3939,7 @@
 .?AV?$CustomBoundFuncDesc@VWorldRoot@RBX@@$$A6A?AV?$shared_ptr@$$CBV?$vector@V?$shared_ptr@VBasePart@RBX@@@std@@V?$allocator@V?$shared_ptr@VBasePart@RBX@@@std@@@2@@std@@@std@@VVector3@2@MAEBULuaOverlapParams@2@@Z$0A@$02@Reflection@RBX@@
 .?AV?$CustomBoundFuncDesc@VWorldRoot@RBX@@$$A8@@EBA?AV?$shared_ptr@$$CBV?$vector@V?$shared_ptr@VBasePart@RBX@@@std@@V?$allocator@V?$shared_ptr@VBasePart@RBX@@@std@@@2@@std@@@std@@XZ$0A@$0A@@Reflection@RBX@@
 .?AV?$CustomBoundFuncDesc@VWorldRoot@RBX@@$$A8@@EBA?AV?$shared_ptr@$$CBV?$vector@VVariant@Reflection@RBX@@V?$allocator@VVariant@Reflection@RBX@@@std@@@std@@@std@@XZ$0A@$0A@@Reflection@RBX@@
-.?AV?$DataChannelProxyWithInternal@VDataChannelInterface@webrtc@@@?A0xb34659e8@webrtc@@
+.?AV?$DataChannelProxyWithInternal@VDataChannelInterface@webrtc@@@?A0x2cc715e0@webrtc@@
 .?AV?$DepthFirstTraverser@VCornerTable@draco@@V?$MeshAttributeIndicesEncodingObserver@VCornerTable@draco@@@2@@draco@@
 .?AV?$DepthFirstTraverser@VMeshAttributeCornerTable@draco@@V?$MeshAttributeIndicesEncodingObserver@VMeshAttributeCornerTable@draco@@@2@@draco@@
 .?AV?$Deque@G@Detail@RSL@@
@@ -4082,6 +4109,7 @@
 .?AV?$Described@VPoseBase@RBX@@VInstance@2@@RBX@@
 .?AV?$Described@VPostEffect@RBX@@VInstance@2@@RBX@@
 .?AV?$Described@VProcessInstancePhysicsService@RBX@@VServiceInstance@2@@RBX@@
+.?AV?$Described@VQueueMessage@RBX@@VInstance@2@@RBX@@
 .?AV?$Described@VRecommendationPages@RBX@@VPages@2@@RBX@@
 .?AV?$Described@VRemoteDebuggerServer@Scripting@RBX@@VServiceInstance@3@@RBX@@
 .?AV?$Described@VReplicator@Network@RBX@@VIdSerializer@23@@RBX@@
@@ -4299,11 +4327,13 @@
 .?AV?$DescribedCreatable@VCurveAnimation@RBX@@VAnimationClip@2@@RBX@@
 .?AV?$DescribedCreatable@VCustomEvent@RBX@@VInstance@2@@RBX@@
 .?AV?$DescribedCreatable@VCustomEventReceiver@RBX@@VInstance@2@@RBX@@
+.?AV?$DescribedCreatable@VCustomFaceControls@RBX@@VFaceControls@2@@RBX@@
 .?AV?$DescribedCreatable@VCustomLog@RBX@@VInstance@2@@RBX@@
 .?AV?$DescribedCreatable@VCustomParticleEmitter@RBX@@VInstance@2@@RBX@@
 .?AV?$DescribedCreatable@VCylinderHandleAdornment@RBX@@VHandleAdornment@2@@RBX@@
 .?AV?$DescribedCreatable@VCylinderMesh@RBX@@VBevelMesh@2@@RBX@@
 .?AV?$DescribedCreatable@VCylindricalConstraint@Constraints@RBX@@VSlidingBallConstraint@23@@RBX@@
+.?AV?$DescribedCreatable@VDataModelChangeLogService@RBX@@VServiceInstance@2@@RBX@@
 .?AV?$DescribedCreatable@VDataStoreGetOptions@RBX@@VInstance@2@@RBX@@
 .?AV?$DescribedCreatable@VDataStoreIncrementOptions@RBX@@VInstance@2@@RBX@@
 .?AV?$DescribedCreatable@VDataStoreOptions@RBX@@VInstance@2@@RBX@@
@@ -4488,6 +4518,10 @@
 .?AV?$DescribedCreatable@VMotor@RBX@@VJointInstance@2@@RBX@@
 .?AV?$DescribedCreatable@VMotorFeature@RBX@@VFeature@2@@RBX@@
 .?AV?$DescribedCreatable@VMouseService@RBX@@VServiceInstance@2@@RBX@@
+.?AV?$DescribedCreatable@VNavigationGenerator@RBX@@VInstance@2@@RBX@@
+.?AV?$DescribedCreatable@VNavigationLink@RBX@@VInstance@2@@RBX@@
+.?AV?$DescribedCreatable@VNavigationModifier@RBX@@VInstance@2@@RBX@@
+.?AV?$DescribedCreatable@VNavigationServiceV2@RBX@@VServiceInstance@2@@RBX@@
 .?AV?$DescribedCreatable@VNegateOperation@RBX@@VPartOperation@2@@RBX@@
 .?AV?$DescribedCreatable@VNetworkSettings@RBX@@VItem@GlobalAdvancedSettingsNs@2@@RBX@@
 .?AV?$DescribedCreatable@VNoCollisionConstraint@Constraints@RBX@@VInstance@3@@RBX@@
@@ -4807,6 +4841,7 @@
 .?AV?$EmbeddedArena@$0EA@$00X@RSL@@
 .?AV?$EmbeddedArena@$0EA@$03X@RSL@@
 .?AV?$EmbeddedArena@$0EA@$07X@RSL@@
+.?AV?$EmbeddedArena@$0EAA@$07X@RSL@@
 .?AV?$EmbeddedArena@$0EOAA@$07X@RSL@@
 .?AV?$EmbeddedArena@$0FA@$07X@RSL@@
 .?AV?$EmbeddedArena@$0FAA@$07X@RSL@@
@@ -5334,6 +5369,7 @@
 .?AV?$EnumDesc@W4TestCaseStatus@RBX@@@Reflection@RBX@@
 .?AV?$EnumDesc@W4TestRunStatus@RBX@@@Reflection@RBX@@
 .?AV?$EnumDesc@W4TextChannelDisplayMode@RBX@@@Reflection@RBX@@
+.?AV?$EnumDesc@W4TextChatCommandMatchMode@RBX@@@Reflection@RBX@@
 .?AV?$EnumDesc@W4TextChatMessageStatus@RBX@@@Reflection@RBX@@
 .?AV?$EnumDesc@W4TextDirection@Text@RBX@@@Reflection@RBX@@
 .?AV?$EnumDesc@W4TextFilterContext@TextFilterContextEnum@Enums@RBX@@@Reflection@RBX@@
@@ -5373,6 +5409,7 @@
 .?AV?$EnumDesc@W4UIDragSpeedAxisMapping@Enums@RBX@@@Reflection@RBX@@
 .?AV?$EnumDesc@W4UIFlexAlignment@Enums@RBX@@@Reflection@RBX@@
 .?AV?$EnumDesc@W4UIFlexMode@Enums@RBX@@@Reflection@RBX@@
+.?AV?$EnumDesc@W4UIInteractionMode@Enums@RBX@@@Reflection@RBX@@
 .?AV?$EnumDesc@W4UiMessageType@UiMessageTypeEnum@Enums@RBX@@@Reflection@RBX@@
 .?AV?$EnumDesc@W4UpdateState@Studio@RBX@@@Reflection@RBX@@
 .?AV?$EnumDesc@W4UploadCaptureResult@Enums@RBX@@@Reflection@RBX@@
@@ -5425,6 +5462,7 @@
 .?AV?$EnumDesc@W4WhenUserFirstPlayed@Enums@RBX@@@Reflection@RBX@@
 .?AV?$EnumDesc@W4WhisperChatPrivacyMode@Enums@RBX@@@Reflection@RBX@@
 .?AV?$EnumDesc@W4WindSoundProfile@Soundscape@RBX@@@Reflection@RBX@@
+.?AV?$EnumDesc@W4WindowFullscreenMethod@WindowProtocol@RBX@@@Reflection@RBX@@
 .?AV?$EnumDesc@W4WindowState@WindowProtocol@RBX@@@Reflection@RBX@@
 .?AV?$EnumDesc@W4WrapLayerAutoSkin@RBX@@@Reflection@RBX@@
 .?AV?$EnumDesc@W4WrapLayerDebugMode@RBX@@@Reflection@RBX@@
@@ -5464,6 +5502,7 @@
 .?AV?$EnumPropDescriptor@VAudioListener@Soundscape@RBX@@W4SimulationMode@Enums@3@@Reflection@RBX@@
 .?AV?$EnumPropDescriptor@VAudioPitchShifter@Soundscape@RBX@@W4AudioWindowSize@23@@Reflection@RBX@@
 .?AV?$EnumPropDescriptor@VAudioPlayer@Soundscape@RBX@@W4AssetRepresentation@3@@Reflection@RBX@@
+.?AV?$EnumPropDescriptor@VAudioRecorder@Soundscape@RBX@@W4AudioChannelLayout@Enums@3@@Reflection@RBX@@
 .?AV?$EnumPropDescriptor@VAudioSearchParams@RBX@@W4AudioSortType@2@@Reflection@RBX@@
 .?AV?$EnumPropDescriptor@VAudioSearchParams@RBX@@W4AudioSubType@2@@Reflection@RBX@@
 .?AV?$EnumPropDescriptor@VAudioStreamReader@Soundscape@RBX@@W4AudioChannelLayout@Enums@3@@Reflection@RBX@@
@@ -5717,6 +5756,7 @@
 .?AV?$EnumPropDescriptor@VStarterGuiService@RBX@@W4RolloutState@Enums@2@@Reflection@RBX@@
 .?AV?$EnumPropDescriptor@VStarterGuiService@RBX@@W4RtlTextSupport@Enums@2@@Reflection@RBX@@
 .?AV?$EnumPropDescriptor@VStarterGuiService@RBX@@W4ScreenOrientation@ScreenOrientationEnum@Enums@2@@Reflection@RBX@@
+.?AV?$EnumPropDescriptor@VStarterGuiService@RBX@@W4UIInteractionMode@Enums@2@@Reflection@RBX@@
 .?AV?$EnumPropDescriptor@VStarterGuiService@RBX@@W4VirtualCursorMode@Enums@2@@Reflection@RBX@@
 .?AV?$EnumPropDescriptor@VStarterPlayerService@RBX@@W4CameraMode@CameraModeEnum@Enums@2@@Reflection@RBX@@
 .?AV?$EnumPropDescriptor@VStarterPlayerService@RBX@@W4CharacterControlMode@Enums@2@@Reflection@RBX@@
@@ -5753,6 +5793,7 @@
 .?AV?$EnumPropDescriptor@VTextBox@RBX@@W4TextTruncate@TextTruncateEnum@Enums@2@@Reflection@RBX@@
 .?AV?$EnumPropDescriptor@VTextBox@RBX@@W4XAlignment@TextXAlignmentEnum@Enums@2@@Reflection@RBX@@
 .?AV?$EnumPropDescriptor@VTextBox@RBX@@W4YAlignment@TextYAlignmentEnum@Enums@2@@Reflection@RBX@@
+.?AV?$EnumPropDescriptor@VTextChatCommand@RBX@@W4TextChatCommandMatchMode@2@@Reflection@RBX@@
 .?AV?$EnumPropDescriptor@VTextChatMessage@RBX@@W4TextChatMessageStatus@2@@Reflection@RBX@@
 .?AV?$EnumPropDescriptor@VTextChatService@RBX@@W4ChatVersion@Enums@2@@Reflection@RBX@@
 .?AV?$EnumPropDescriptor@VTextChatService@RBX@@W4RolloutState@Enums@2@@Reflection@RBX@@
@@ -5839,7 +5880,6 @@
 .?AV?$EnumPropDescriptor@VWorkspace@RBX@@W4PredictiveStreamingMode@Enums@2@@Reflection@RBX@@
 .?AV?$EnumPropDescriptor@VWorkspace@RBX@@W4RejectCharacterDeletions@2@@Reflection@RBX@@
 .?AV?$EnumPropDescriptor@VWorkspace@RBX@@W4RenderingCacheOptimizationMode@Enums@2@@Reflection@RBX@@
-.?AV?$EnumPropDescriptor@VWorkspace@RBX@@W4ReplicateInstanceDestroySetting@Enums@2@@Reflection@RBX@@
 .?AV?$EnumPropDescriptor@VWorkspace@RBX@@W4ReplicationMode@Enums@2@@Reflection@RBX@@
 .?AV?$EnumPropDescriptor@VWorkspace@RBX@@W4RolloutState@Enums@2@@Reflection@RBX@@
 .?AV?$EnumPropDescriptor@VWorkspace@RBX@@W4SandboxedInstanceMode@Enums@2@@Reflection@RBX@@
@@ -6050,6 +6090,7 @@
 .?AV?$EventDesc@VExperienceService@RBX@@$$A6AXV?$shared_ptr@$$CBVValueTable@Reflection@RBX@@@std@@@ZV?$signal@$$A6AXV?$shared_ptr@$$CBVValueTable@Reflection@RBX@@@std@@@Z@rbx@@PEQ12@V56@@Reflection@RBX@@
 .?AV?$EventDesc@VExperienceStateCaptureService@RBX@@$$A6AXV?$shared_ptr@VInstance@RBX@@@std@@@ZV?$signal@$$A6AXV?$shared_ptr@VInstance@RBX@@@std@@@Z@rbx@@PEQ12@V56@@Reflection@RBX@@
 .?AV?$EventDesc@VExperienceStateRecordingService@ExperienceStateCapture@RBX@@$$A6AXM_J@ZV?$signal@$$A6AXM_J@Z@rbx@@PEQ123@V45@@Reflection@RBX@@
+.?AV?$EventDesc@VExperienceStateRecordingService@ExperienceStateCapture@RBX@@$$A6AXVRect2D@3@VVector2@3@1110M@ZV?$signal@$$A6AXVRect2D@RBX@@VVector2@2@1110M@Z@rbx@@PEQ123@V67@@Reflection@RBX@@
 .?AV?$EventDesc@VExplosion@RBX@@$$A6AXV?$shared_ptr@VBasePart@RBX@@@std@@M@ZV?$signal@$$A6AXV?$shared_ptr@VBasePart@RBX@@@std@@M@Z@rbx@@PEQ12@V56@@Reflection@RBX@@
 .?AV?$EventDesc@VFaceAnimatorService@RBX@@$$A6AXW4TrackerError@2@@ZV?$signal@$$A6AXW4TrackerError@RBX@@@Z@rbx@@PEQ12@V45@@Reflection@RBX@@
 .?AV?$EventDesc@VFaceAnimatorService@RBX@@$$A6AXW4TrackerPromptEvent@2@@ZV?$signal@$$A6AXW4TrackerPromptEvent@RBX@@@Z@rbx@@PEQ12@V45@@Reflection@RBX@@
@@ -6241,6 +6282,7 @@
 .?AV?$EventDesc@VPlayer@RBX@@$$A6AXV?$shared_ptr@VModelInstance@RBX@@@std@@@ZV?$remote_signal@$$A6AXV?$shared_ptr@VModelInstance@RBX@@@std@@@Z@rbx@@PEQ12@V56@@Reflection@RBX@@
 .?AV?$EventDesc@VPlayer@RBX@@$$A6AXV?$shared_ptr@VModelInstance@RBX@@@std@@@ZV?$signal@$$A6AXV?$shared_ptr@VModelInstance@RBX@@@std@@@Z@rbx@@PEQ12@V56@@Reflection@RBX@@
 .?AV?$EventDesc@VPlayer@RBX@@$$A6AXV?$shared_ptr@VPlayer@RBX@@@std@@W4FriendService_FriendStatus@2@@ZV?$signal@$$A6AXV?$shared_ptr@VPlayer@RBX@@@std@@W4FriendService_FriendStatus@RBX@@@Z@rbx@@PEQ12@V67@@Reflection@RBX@@
+.?AV?$EventDesc@VPlayer@RBX@@$$A6AXVCoordinateFrame@2@@ZV?$remote_signal@$$A6AXVCoordinateFrame@RBX@@@Z@rbx@@PEQ12@V45@@Reflection@RBX@@
 .?AV?$EventDesc@VPlayer@RBX@@$$A6AXVReplicationPV@2@@ZV?$remote_signal@$$A6AXVReplicationPV@RBX@@@Z@rbx@@PEQ12@V45@@Reflection@RBX@@
 .?AV?$EventDesc@VPlayer@RBX@@$$A6AXW4AssetType@2@_J@ZV?$remote_signal@$$A6AXW4AssetType@RBX@@_J@Z@rbx@@PEQ12@V45@@Reflection@RBX@@
 .?AV?$EventDesc@VPlayer@RBX@@$$A6AXW4PlayerDeviceTrustLevel@Enums@2@@ZV?$remote_signal@$$A6AXW4PlayerDeviceTrustLevel@Enums@RBX@@@Z@rbx@@PEQ12@V56@@Reflection@RBX@@
@@ -6781,6 +6823,8 @@
 .?AV?$GetImpl@P8PluginProp@RBX@@EBAPEAVMultipleDocumentInterfaceInstance@2@XZ@?$PropDescriptor@VPlugin@RBX@@PEAVMultipleDocumentInterfaceInstance@2@@Reflection@RBX@@
 .?AV?$GetImpl@P8PluginProp@RBX@@EBA_NXZ@?$PropDescriptor@VPlugin@RBX@@_N@Reflection@RBX@@
 .?AV?$GetImpl@P8ProceduralModelProp@RBX@@EBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ@?$PropDescriptor@VProceduralModel@RBX@@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Reflection@RBX@@
+.?AV?$GetImpl@P8QueueMessageProp@RBX@@EBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ@?$PropDescriptor@VQueueMessage@RBX@@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Reflection@RBX@@
+.?AV?$GetImpl@P8QueueMessageProp@RBX@@EBA_JXZ@?$PropDescriptor@VQueueMessage@RBX@@_J@Reflection@RBX@@
 .?AV?$GetImpl@P8RTAnimationTrackerProp@RealTimeAnimation@RBX@@EBA?AW4TrackerMode@3@XZ@?$PropDescriptor@VRTAnimationTracker@RealTimeAnimation@RBX@@W4TrackerMode@3@@Reflection@RBX@@
 .?AV?$GetImpl@P8RealtimeMediaProp@RBX@@EBA_NXZ@?$PropDescriptor@VRealtimeMedia@RBX@@_N@Reflection@RBX@@
 .?AV?$GetImpl@P8RodConstraintProp@Constraints@RBX@@EBAMXZ@?$PropDescriptor@VRodConstraint@Constraints@RBX@@M@Reflection@RBX@@
@@ -7046,6 +7090,7 @@
 .?AV?$GetSetImpl@P8AudioPlayerProp@Soundscape@RBX@@EBAMXZP8123@EAAXM@Z@?$PropDescriptor@VAudioPlayer@Soundscape@RBX@@M@Reflection@RBX@@
 .?AV?$GetSetImpl@P8AudioPlayerProp@Soundscape@RBX@@EBANXZP8123@EAAXN@Z@?$PropDescriptor@VAudioPlayer@Soundscape@RBX@@N@Reflection@RBX@@
 .?AV?$GetSetImpl@P8AudioPlayerProp@Soundscape@RBX@@EBA_NXZP8123@EAAX_N@Z@?$PropDescriptor@VAudioPlayer@Soundscape@RBX@@_N@Reflection@RBX@@
+.?AV?$GetSetImpl@P8AudioRecorderProp@Soundscape@RBX@@EBA?AW4AudioChannelLayout@Enums@3@XZP8123@EAAXW4453@@Z@?$PropDescriptor@VAudioRecorder@Soundscape@RBX@@W4AudioChannelLayout@Enums@3@@Reflection@RBX@@
 .?AV?$GetSetImpl@P8AudioRecorderProp@Soundscape@RBX@@EBA_NXZP8123@EAAX_N@Z@?$PropDescriptor@VAudioRecorder@Soundscape@RBX@@_N@Reflection@RBX@@
 .?AV?$GetSetImpl@P8AudioReverbProp@Soundscape@RBX@@EBAMXZP8123@EAAXM@Z@?$PropDescriptor@VAudioReverb@Soundscape@RBX@@M@Reflection@RBX@@
 .?AV?$GetSetImpl@P8AudioReverbProp@Soundscape@RBX@@EBA_NXZP8123@EAAX_N@Z@?$PropDescriptor@VAudioReverb@Soundscape@RBX@@_N@Reflection@RBX@@
@@ -7305,6 +7350,7 @@
 .?AV?$GetSetImpl@P8CoreGuiProp@RBX@@EBAPEAVGuiObject@2@XZP812@EAAXPEAV32@@Z@?$PropDescriptor@VCoreGuiService@RBX@@PEAVGuiObject@2@@Reflection@RBX@@
 .?AV?$GetSetImpl@P8CustomEventProp@RBX@@EBAMXZP812@EAAXM@Z@?$PropDescriptor@VCustomEvent@RBX@@M@Reflection@RBX@@
 .?AV?$GetSetImpl@P8CustomEventReceiverProp@RBX@@EBAPEAVInstance@2@XZP812@EAAXPEAV32@@Z@?$PropDescriptor@VCustomEventReceiver@RBX@@PEAVInstance@2@@Reflection@RBX@@
+.?AV?$GetSetImpl@P8CustomFaceControlsProp@RBX@@EBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZP812@EAAXV34@@Z@?$PropDescriptor@VCustomFaceControls@RBX@@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Reflection@RBX@@
 .?AV?$GetSetImpl@P8CylinderHandleAdornmentProp@RBX@@EBA?AW4AdornShading@Enums@2@XZP812@EAAXW4342@@Z@?$PropDescriptor@VCylinderHandleAdornment@RBX@@W4AdornShading@Enums@2@@Reflection@RBX@@
 .?AV?$GetSetImpl@P8CylinderHandleAdornmentProp@RBX@@EBAMXZP812@EAAXM@Z@?$PropDescriptor@VCylinderHandleAdornment@RBX@@M@Reflection@RBX@@
 .?AV?$GetSetImpl@P8CylinderHandleAdornmentProp@RBX@@EBA_NXZP812@EAAX_N@Z@?$PropDescriptor@VCylinderHandleAdornment@RBX@@_N@Reflection@RBX@@
@@ -7670,11 +7716,11 @@
 .?AV?$GetSetImpl@P8MaterialVariantProp@RBX@@EBAAEBVPhysicalProperties@2@XZP812@EAAXV32@@Z@?$PropDescriptor@VMaterialVariant@RBX@@VPhysicalProperties@2@@Reflection@RBX@@
 .?AV?$GetSetImpl@P8MaterialVariantProp@RBX@@EBAHXZP812@EAAXH@Z@?$PropDescriptor@VMaterialVariant@RBX@@H@Reflection@RBX@@
 .?AV?$GetSetImpl@P8MaterialVariantProp@RBX@@EBAMXZP812@EAAXM@Z@?$PropDescriptor@VMaterialVariant@RBX@@M@Reflection@RBX@@
-.?AV?$GetSetImpl@P8MeshPartProp@RBX@@EBA?AVBinaryString@2@XZP812@EAAXV32@@Z@?$PropDescriptor@VMeshPart@RBX@@VBinaryString@2@@Reflection@RBX@@
 .?AV?$GetSetImpl@P8MeshPartProp@RBX@@EBA?AVContentId@2@XZP812@EAAXV32@@Z@?$PropDescriptor@VMeshPart@RBX@@VContentId@2@@Reflection@RBX@@
 .?AV?$GetSetImpl@P8MeshPartProp@RBX@@EBA?AVNetAssetRef@Network@2@XZP812@EAAXV342@@Z@?$NetAssetPropDescriptor@VMeshPart@RBX@@VSolidMeshHolder@2@@Reflection@RBX@@
 .?AV?$GetSetImpl@P8MeshPartProp@RBX@@EBA?AVVector3@2@XZP812@EAAXV32@@Z@?$PropDescriptor@VMeshPart@RBX@@VVector3@2@@Reflection@RBX@@
 .?AV?$GetSetImpl@P8MeshPartProp@RBX@@EBA?AW4RenderFidelity@2@XZP812@EAAXW432@@Z@?$PropDescriptor@VMeshPart@RBX@@W4RenderFidelity@2@@Reflection@RBX@@
+.?AV?$GetSetImpl@P8MeshPartProp@RBX@@EBAAEBVBinaryString@2@XZP812@EAAXAEBV32@@Z@?$PropDescriptor@VMeshPart@RBX@@VBinaryString@2@@Reflection@RBX@@
 .?AV?$GetSetImpl@P8MeshPartProp@RBX@@EBAAEBVContent@2@XZP812@EAAXV32@@Z@?$PropDescriptor@VMeshPart@RBX@@VContent@2@@Reflection@RBX@@
 .?AV?$GetSetImpl@P8MeshPartProp@RBX@@EBAAEBVVector3@2@XZP812@EAAXAEBV32@@Z@?$PropDescriptor@VMeshPart@RBX@@VVector3@2@@Reflection@RBX@@
 .?AV?$GetSetImpl@P8MeshPartProp@RBX@@EBAHXZP812@EAAXH@Z@?$PropDescriptor@VMeshPart@RBX@@H@Reflection@RBX@@
@@ -7762,6 +7808,8 @@
 .?AV?$GetSetImpl@P8ParticleEmitterProp@RBX@@EBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZP812@EAAXV34@@Z@?$PropDescriptor@VCustomParticleEmitter@RBX@@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Reflection@RBX@@
 .?AV?$GetSetImpl@P8ParticleEmitterProp@RBX@@EBA?AVContent@2@XZP812@EAAXV32@@Z@?$PropDescriptor@VCustomParticleEmitter@RBX@@VContent@2@@Reflection@RBX@@
 .?AV?$GetSetImpl@P8ParticleEmitterProp@RBX@@EBA?AVContentId@2@XZP812@EAAXV32@@Z@?$PropDescriptor@VCustomParticleEmitter@RBX@@VContentId@2@@Reflection@RBX@@
+.?AV?$GetSetImpl@P8ParticleEmitterProp@RBX@@EBA?AVNumberRange@2@XZP812@EAAXV32@@Z@?$PropDescriptor@VCustomParticleEmitter@RBX@@VNumberRange@2@@Reflection@RBX@@
+.?AV?$GetSetImpl@P8ParticleEmitterProp@RBX@@EBA?AVNumberSequence@2@XZP812@EAAXV32@@Z@?$PropDescriptor@VCustomParticleEmitter@RBX@@VNumberSequence@2@@Reflection@RBX@@
 .?AV?$GetSetImpl@P8ParticleEmitterProp@RBX@@EBA?AVVector2@2@XZP812@EAAXAEBV32@@Z@?$PropDescriptor@VCustomParticleEmitter@RBX@@VVector2@2@@Reflection@RBX@@
 .?AV?$GetSetImpl@P8ParticleEmitterProp@RBX@@EBA?AW4NormalId@2@XZP812@EAAXW432@@Z@?$PropDescriptor@VCustomParticleEmitter@RBX@@W4NormalId@2@@Reflection@RBX@@
 .?AV?$GetSetImpl@P8ParticleEmitterProp@RBX@@EBA?AW4ParticleEmitterShape@2@XZP812@EAAXW432@@Z@?$PropDescriptor@VCustomParticleEmitter@RBX@@W4ParticleEmitterShape@2@@Reflection@RBX@@
@@ -8024,6 +8072,7 @@
 .?AV?$GetSetImpl@P8StarterGuiProp@RBX@@EBA?AW4RolloutState@Enums@2@XZP812@EAAXW4342@@Z@?$PropDescriptor@VStarterGuiService@RBX@@W4RolloutState@Enums@2@@Reflection@RBX@@
 .?AV?$GetSetImpl@P8StarterGuiProp@RBX@@EBA?AW4RtlTextSupport@Enums@2@XZP812@EAAXW4342@@Z@?$PropDescriptor@VStarterGuiService@RBX@@W4RtlTextSupport@Enums@2@@Reflection@RBX@@
 .?AV?$GetSetImpl@P8StarterGuiProp@RBX@@EBA?AW4ScreenOrientation@ScreenOrientationEnum@Enums@2@XZP812@EAAXW43452@@Z@?$PropDescriptor@VStarterGuiService@RBX@@W4ScreenOrientation@ScreenOrientationEnum@Enums@2@@Reflection@RBX@@
+.?AV?$GetSetImpl@P8StarterGuiProp@RBX@@EBA?AW4UIInteractionMode@Enums@2@XZP812@EAAXW4342@@Z@?$PropDescriptor@VStarterGuiService@RBX@@W4UIInteractionMode@Enums@2@@Reflection@RBX@@
 .?AV?$GetSetImpl@P8StarterGuiProp@RBX@@EBA?AW4VirtualCursorMode@Enums@2@XZP812@EAAXW4342@@Z@?$PropDescriptor@VStarterGuiService@RBX@@W4VirtualCursorMode@Enums@2@@Reflection@RBX@@
 .?AV?$GetSetImpl@P8StarterGuiProp@RBX@@EBAPEAVStyleSheet@Styling@2@XZP812@EAAXPEAV342@@Z@?$PropDescriptor@VStarterGuiService@RBX@@PEAVStyleSheet@Styling@2@@Reflection@RBX@@
 .?AV?$GetSetImpl@P8StarterGuiProp@RBX@@EBA_NXZP812@EAAX_N@Z@?$PropDescriptor@VStarterGuiService@RBX@@_N@Reflection@RBX@@
@@ -8147,6 +8196,7 @@
 .?AV?$GetSetImpl@P8TextChannelWindowProp@RBX@@EBAPEAVTextChannel@2@XZP812@EAAXPEAV32@@Z@?$PropDescriptor@VTextChannelWindow@RBX@@PEAVTextChannel@2@@Reflection@RBX@@
 .?AV?$GetSetImpl@P8TextChannelWindowProp@RBX@@EBA_NXZP812@EAAX_N@Z@?$PropDescriptor@VTextChannelWindow@RBX@@_N@Reflection@RBX@@
 .?AV?$GetSetImpl@P8TextChatCommandProp@RBX@@EBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZP812@EAAXV34@@Z@?$PropDescriptor@VTextChatCommand@RBX@@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Reflection@RBX@@
+.?AV?$GetSetImpl@P8TextChatCommandProp@RBX@@EBA?AW4TextChatCommandMatchMode@2@XZP812@EAAXW432@@Z@?$PropDescriptor@VTextChatCommand@RBX@@W4TextChatCommandMatchMode@2@@Reflection@RBX@@
 .?AV?$GetSetImpl@P8TextChatCommandProp@RBX@@EBA_NXZP812@EAAX_N@Z@?$PropDescriptor@VTextChatCommand@RBX@@_N@Reflection@RBX@@
 .?AV?$GetSetImpl@P8TextChatMessageProp@RBX@@EBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZP812@EAAXV34@@Z@?$PropDescriptor@VTextChatMessage@RBX@@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Reflection@RBX@@
 .?AV?$GetSetImpl@P8TextChatMessageProp@RBX@@EBA?AVDateTime@2@XZP812@EAAXV32@@Z@?$PropDescriptor@VTextChatMessage@RBX@@VDateTime@2@@Reflection@RBX@@
@@ -8395,7 +8445,6 @@
 .?AV?$GetSetImpl@P8WorkspaceProp@RBX@@EBA?AW4PredictiveStreamingMode@Enums@2@XZP812@EAAXW4342@@Z@?$PropDescriptor@VWorkspace@RBX@@W4PredictiveStreamingMode@Enums@2@@Reflection@RBX@@
 .?AV?$GetSetImpl@P8WorkspaceProp@RBX@@EBA?AW4RejectCharacterDeletions@2@XZP812@EAAXW432@@Z@?$PropDescriptor@VWorkspace@RBX@@W4RejectCharacterDeletions@2@@Reflection@RBX@@
 .?AV?$GetSetImpl@P8WorkspaceProp@RBX@@EBA?AW4RenderingCacheOptimizationMode@Enums@2@XZP812@EAAXW4342@@Z@?$PropDescriptor@VWorkspace@RBX@@W4RenderingCacheOptimizationMode@Enums@2@@Reflection@RBX@@
-.?AV?$GetSetImpl@P8WorkspaceProp@RBX@@EBA?AW4ReplicateInstanceDestroySetting@Enums@2@XZP812@EAAXW4342@@Z@?$PropDescriptor@VWorkspace@RBX@@W4ReplicateInstanceDestroySetting@Enums@2@@Reflection@RBX@@
 .?AV?$GetSetImpl@P8WorkspaceProp@RBX@@EBA?AW4ReplicationMode@Enums@2@XZP812@EAAXW4342@@Z@?$PropDescriptor@VWorkspace@RBX@@W4ReplicationMode@Enums@2@@Reflection@RBX@@
 .?AV?$GetSetImpl@P8WorkspaceProp@RBX@@EBA?AW4RolloutState@Enums@2@XZP812@EAAXW4342@@Z@?$PropDescriptor@VWorkspace@RBX@@W4RolloutState@Enums@2@@Reflection@RBX@@
 .?AV?$GetSetImpl@P8WorkspaceProp@RBX@@EBA?AW4SandboxedInstanceMode@Enums@2@XZP812@EAAXW4342@@Z@?$PropDescriptor@VWorkspace@RBX@@W4SandboxedInstanceMode@Enums@2@@Reflection@RBX@@
@@ -8875,6 +8924,7 @@
 .?AV?$NonCreatableCreator@VPluginToolbarButton@RBX@@@RBX@@
 .?AV?$NonCreatableCreator@VPoseBase@RBX@@@RBX@@
 .?AV?$NonCreatableCreator@VProcessInstancePhysicsService@RBX@@@RBX@@
+.?AV?$NonCreatableCreator@VQueueMessage@RBX@@@RBX@@
 .?AV?$NonCreatableCreator@VRemoteDebuggerServer@Scripting@RBX@@@RBX@@
 .?AV?$NonCreatableCreator@VRobloxPluginGuiService@RBX@@@RBX@@
 .?AV?$NonCreatableCreator@VRunService@RBX@@@RBX@@
@@ -9272,6 +9322,7 @@
 .?AV?$PropDescriptor@VControllerPartSensor@RBX@@VVector3@2@@Reflection@RBX@@
 .?AV?$PropDescriptor@VCoreGuiService@RBX@@H@Reflection@RBX@@
 .?AV?$PropDescriptor@VCustomEvent@RBX@@M@Reflection@RBX@@
+.?AV?$PropDescriptor@VCustomFaceControls@RBX@@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Reflection@RBX@@
 .?AV?$PropDescriptor@VCustomParticleEmitter@RBX@@H@Reflection@RBX@@
 .?AV?$PropDescriptor@VCustomParticleEmitter@RBX@@M@Reflection@RBX@@
 .?AV?$PropDescriptor@VCustomParticleEmitter@RBX@@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Reflection@RBX@@
@@ -9742,6 +9793,8 @@
 .?AV?$PropDescriptor@VPyramidHandleAdornment@RBX@@M@Reflection@RBX@@
 .?AV?$PropDescriptor@VPyramidHandleAdornment@RBX@@_N@Reflection@RBX@@
 .?AV?$PropDescriptor@VQWidgetPluginGui@RBX@@_N@Reflection@RBX@@
+.?AV?$PropDescriptor@VQueueMessage@RBX@@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Reflection@RBX@@
+.?AV?$PropDescriptor@VQueueMessage@RBX@@_J@Reflection@RBX@@
 .?AV?$PropDescriptor@VRTAnimationTracker@RealTimeAnimation@RBX@@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Reflection@RBX@@
 .?AV?$PropDescriptor@VRTAnimationTracker@RealTimeAnimation@RBX@@_N@Reflection@RBX@@
 .?AV?$PropDescriptor@VRayValue@RBX@@VRay@2@@Reflection@RBX@@
@@ -10134,11 +10187,11 @@
 .?AV?$RbxWriterT@V?$Writer@V?$GenericStringBuffer@U?$UTF8@D@rapidjson110@@UTrackedAllocator@json@RBX@@@rapidjson110@@U?$UTF8@D@2@U32@UTrackedAllocator@json@RBX@@$0A@@rapidjson110@@V?$GenericStringBuffer@U?$UTF8@D@rapidjson110@@UTrackedAllocator@json@RBX@@@2@@json@RBX@@
 .?AV?$RecursiveParser@VChapterAtomParser@webm@@@webm@@
 .?AV?$RecursiveParser@VSimpleTagParser@webm@@@webm@@
-.?AV?$RefCountedObject@V?$AudioDecoderFactoryT@UAudioDecoderOpus@webrtc@@U?$NotAdvertised@UAudioDecoderMultiChannelOpus@webrtc@@@?A0x810688e0@2@UAudioDecoderG722@2@UAudioDecoderG711@2@U?$NotAdvertised@UAudioDecoderL16@webrtc@@@42@@audio_decoder_factory_template_impl@webrtc@@@webrtc@@
-.?AV?$RefCountedObject@V?$AudioEncoderFactoryT@UAudioEncoderOpus@webrtc@@U?$NotAdvertised@UAudioEncoderMultiChannelOpus@webrtc@@@?A0xab337bd6@2@UAudioEncoderG722@2@UAudioEncoderG711@2@U?$NotAdvertised@UAudioEncoderL16@webrtc@@@42@@audio_encoder_factory_template_impl@webrtc@@@webrtc@@
+.?AV?$RefCountedObject@V?$AudioDecoderFactoryT@UAudioDecoderOpus@webrtc@@U?$NotAdvertised@UAudioDecoderMultiChannelOpus@webrtc@@@?A0x08ce1800@2@UAudioDecoderG722@2@UAudioDecoderG711@2@U?$NotAdvertised@UAudioDecoderL16@webrtc@@@42@@audio_decoder_factory_template_impl@webrtc@@@webrtc@@
+.?AV?$RefCountedObject@V?$AudioEncoderFactoryT@UAudioEncoderOpus@webrtc@@U?$NotAdvertised@UAudioEncoderMultiChannelOpus@webrtc@@@?A0x22fbeb36@2@UAudioEncoderG722@2@UAudioEncoderG711@2@U?$NotAdvertised@UAudioEncoderL16@webrtc@@@42@@audio_encoder_factory_template_impl@webrtc@@@webrtc@@
 .?AV?$RefCountedObject@V?$AudioTrackProxyWithInternal@VAudioTrack@webrtc@@@webrtc@@@webrtc@@
 .?AV?$RefCountedObject@V?$AudioTrackProxyWithInternal@VAudioTrackInterface@webrtc@@@webrtc@@@webrtc@@
-.?AV?$RefCountedObject@V?$DataChannelProxyWithInternal@VDataChannelInterface@webrtc@@@?A0xb34659e8@webrtc@@@webrtc@@
+.?AV?$RefCountedObject@V?$DataChannelProxyWithInternal@VDataChannelInterface@webrtc@@@?A0x2cc715e0@webrtc@@@webrtc@@
 .?AV?$RefCountedObject@V?$DtmfSenderProxyWithInternal@VDtmfSenderInterface@webrtc@@@webrtc@@@webrtc@@
 .?AV?$RefCountedObject@V?$MediaStreamProxyWithInternal@VMediaStreamInterface@webrtc@@@webrtc@@@webrtc@@
 .?AV?$RefCountedObject@V?$PeerConnectionFactoryProxyWithInternal@VPeerConnectionFactoryInterface@webrtc@@@webrtc@@@webrtc@@
@@ -10158,13 +10211,13 @@
 .?AV?$RefCountedObject@VAudioState@internal@webrtc@@@webrtc@@
 .?AV?$RefCountedObject@VAudioTrack@webrtc@@@webrtc@@
 .?AV?$RefCountedObject@VAv1EncoderSpecificSettings@VideoEncoderConfig@webrtc@@@webrtc@@
-.?AV?$RefCountedObject@VBandwidthEstimationId@?A0x9694bdd5@webrtc@@@webrtc@@
+.?AV?$RefCountedObject@VBandwidthEstimationId@?A0x2127a5e7@webrtc@@@webrtc@@
 .?AV?$RefCountedObject@VBandwidthQualityScalerResource@webrtc@@@webrtc@@
-.?AV?$RefCountedObject@VCandidateId@?A0x9694bdd5@webrtc@@@webrtc@@
-.?AV?$RefCountedObject@VCandidatePairId@?A0x9694bdd5@webrtc@@@webrtc@@
+.?AV?$RefCountedObject@VCandidateId@?A0x2127a5e7@webrtc@@@webrtc@@
+.?AV?$RefCountedObject@VCandidatePairId@?A0x2127a5e7@webrtc@@@webrtc@@
 .?AV?$RefCountedObject@VChannelReceiveFrameTransformerDelegate@webrtc@@@webrtc@@
 .?AV?$RefCountedObject@VChannelSendFrameTransformerDelegate@webrtc@@@webrtc@@
-.?AV?$RefCountedObject@VComponentId@?A0x9694bdd5@webrtc@@@webrtc@@
+.?AV?$RefCountedObject@VComponentId@?A0x2127a5e7@webrtc@@@webrtc@@
 .?AV?$RefCountedObject@VCreateDescriptionObserverWrapperWithCreationCallback@webrtc@@@webrtc@@
 .?AV?$RefCountedObject@VCreateSdpAnswerObserver@Voice@RBX@@@webrtc@@
 .?AV?$RefCountedObject@VCreateSdpOfferObserver@Voice@RBX@@@webrtc@@
@@ -10182,7 +10235,7 @@
 .?AV?$RefCountedObject@VFactory@AsyncAudioProcessing@webrtc@@@webrtc@@
 .?AV?$RefCountedObject@VI420Buffer@webrtc@@@webrtc@@
 .?AV?$RefCountedObject@VIceTransportWithPointer@webrtc@@@webrtc@@
-.?AV?$RefCountedObject@VIdWithDirection@?A0x9694bdd5@webrtc@@@webrtc@@
+.?AV?$RefCountedObject@VIdWithDirection@?A0x2127a5e7@webrtc@@@webrtc@@
 .?AV?$RefCountedObject@VImplicitCreateSessionDescriptionObserver@SdpOfferAnswerHandler@webrtc@@@webrtc@@
 .?AV?$RefCountedObject@VLocalAudioSource@webrtc@@@webrtc@@
 .?AV?$RefCountedObject@VMediaStream@webrtc@@@webrtc@@
@@ -10209,6 +10262,7 @@
 .?AV?$RefCountedObject@VSctpDataChannel@webrtc@@@webrtc@@
 .?AV?$RefCountedObject@VSctpTransport@webrtc@@@webrtc@@
 .?AV?$RefCountedObject@VSessionCaptureAudioProcessing@Voice@RBX@@@webrtc@@
+.?AV?$RefCountedObject@VSessionComposedLocalSdpObserver@?A0x2e96d8eb@Voice@RBX@@@webrtc@@
 .?AV?$RefCountedObject@VSessionCreateSdpObserver@?A0x2e96d8eb@Voice@RBX@@@webrtc@@
 .?AV?$RefCountedObject@VSessionSetLocalObserver@?A0x2e96d8eb@Voice@RBX@@@webrtc@@
 .?AV?$RefCountedObject@VSessionSetSdpObserver@?A0x2e96d8eb@Voice@RBX@@@webrtc@@
@@ -10219,8 +10273,8 @@
 .?AV?$RefCountedObject@VSyncCreateSdpObserver@?A0xc602577b@Webrtc@RVideo@RBX@@@webrtc@@
 .?AV?$RefCountedObject@VSyncSetSdpObserver@?A0xc602577b@Webrtc@RVideo@RBX@@@webrtc@@
 .?AV?$RefCountedObject@VSyncStatsObserver@?A0xc602577b@Webrtc@RVideo@RBX@@@webrtc@@
-.?AV?$RefCountedObject@VTypedId@?A0x9694bdd5@webrtc@@@webrtc@@
-.?AV?$RefCountedObject@VTypedIntId@?A0x9694bdd5@webrtc@@@webrtc@@
+.?AV?$RefCountedObject@VTypedId@?A0x2127a5e7@webrtc@@@webrtc@@
+.?AV?$RefCountedObject@VTypedIntId@?A0x2127a5e7@webrtc@@@webrtc@@
 .?AV?$RefCountedObject@VVideoCaptureDS@videocapturemodule@webrtc@@@webrtc@@
 .?AV?$RefCountedObject@VVideoRtpReceiver@webrtc@@@webrtc@@
 .?AV?$RefCountedObject@VVideoRtpSender@webrtc@@@webrtc@@
@@ -10494,6 +10548,7 @@
 .?AV?$RemoteEventDesc@VPlayer@RBX@@$$A6AXV?$shared_ptr@$$CBVValueTable@Reflection@RBX@@@std@@@ZV?$remote_signal@$$A6AXV?$shared_ptr@$$CBVValueTable@Reflection@RBX@@@std@@@Z@rbx@@PEQ12@V56@@Reflection@RBX@@
 .?AV?$RemoteEventDesc@VPlayer@RBX@@$$A6AXV?$shared_ptr@VInstance@RBX@@@std@@H@ZV?$remote_signal@$$A6AXV?$shared_ptr@VInstance@RBX@@@std@@H@Z@rbx@@PEQ12@V56@@Reflection@RBX@@
 .?AV?$RemoteEventDesc@VPlayer@RBX@@$$A6AXV?$shared_ptr@VModelInstance@RBX@@@std@@@ZV?$remote_signal@$$A6AXV?$shared_ptr@VModelInstance@RBX@@@std@@@Z@rbx@@PEQ12@V56@@Reflection@RBX@@
+.?AV?$RemoteEventDesc@VPlayer@RBX@@$$A6AXVCoordinateFrame@2@@ZV?$remote_signal@$$A6AXVCoordinateFrame@RBX@@@Z@rbx@@PEQ12@V45@@Reflection@RBX@@
 .?AV?$RemoteEventDesc@VPlayer@RBX@@$$A6AXVReplicationPV@2@@ZV?$remote_signal@$$A6AXVReplicationPV@RBX@@@Z@rbx@@PEQ12@V45@@Reflection@RBX@@
 .?AV?$RemoteEventDesc@VPlayer@RBX@@$$A6AXW4AssetType@2@_J@ZV?$remote_signal@$$A6AXW4AssetType@RBX@@_J@Z@rbx@@PEQ12@V45@@Reflection@RBX@@
 .?AV?$RemoteEventDesc@VPlayer@RBX@@$$A6AXW4PlayerDeviceTrustLevel@Enums@2@@ZV?$remote_signal@$$A6AXW4PlayerDeviceTrustLevel@Enums@RBX@@@Z@rbx@@PEQ12@V56@@Reflection@RBX@@
@@ -10739,6 +10794,7 @@
 .?AV?$SmallVector@I$0II@@RSL@@
 .?AV?$SmallVector@N$0HP@@RSL@@
 .?AV?$SmallVector@PEAUnghttp3_rcbuf@@$0CA@@RSL@@
+.?AV?$SmallVector@PEAVInstance@RBX@@$0BA@@RSL@@
 .?AV?$SmallVector@PEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@$03@RSL@@
 .?AV?$SmallVector@PEBVBasePart@RBX@@$04@RSL@@
 .?AV?$SmallVector@PEBVBasePart@RBX@@$07@RSL@@
@@ -10756,6 +10812,7 @@
 .?AV?$SmallVector@UCallingManagerStateUpdate@CallingProtocolConstants@Calling@RBX@@$01@RSL@@
 .?AV?$SmallVector@UCoalescedPointerAction@RBX@@$03@RSL@@
 .?AV?$SmallVector@UColorLUTCandidate@Graphics@RBX@@$03@RSL@@
+.?AV?$SmallVector@UCommandMatch@?A0x0d29ca0d@RBX@@$07@RSL@@
 .?AV?$SmallVector@UConnectionEvent@RbxTransport@RBX@@$07@RSL@@
 .?AV?$SmallVector@UContext@PollEventAggregator@Impl@Io@RbxTransport@RBX@@$0BA@@RSL@@
 .?AV?$SmallVector@UDatagramRecvSubscription@H3Connection@Http@RbxTransport@RBX@@$01@RSL@@
@@ -10773,6 +10830,7 @@
 .?AV?$SmallVector@UKeyInfo@RBX@@$0BA@@RSL@@
 .?AV?$SmallVector@ULayeredStackEntry@?A0x484427ac@RBX@@$0BI@@RSL@@
 .?AV?$SmallVector@UMemoryCallback@PendingCallbacks@PerformanceControl@RBX@@$0CA@@RSL@@
+.?AV?$SmallVector@UMetric@CdnRetryStats@RbxCdnClientImpl@AssetProvider@RBX@@$0CA@@RSL@@
 .?AV?$SmallVector@UMouseButtonEvent@InputRing@RBX@@$0BA@@RSL@@
 .?AV?$SmallVector@UMouseMoveEvent@InputRing@RBX@@$0BA@@RSL@@
 .?AV?$SmallVector@UPendingLayeredOverride@?A0x484427ac@RBX@@$08@RSL@@
@@ -10809,6 +10867,7 @@
 .?AV?$SmallVector@VRobloxTelemetryEvent@Telemetry@RBX@@$01@RSL@@
 .?AV?$SmallVector@VStringView@RBX@@$02@RSL@@
 .?AV?$SmallVector@VStringView@RBX@@$03@RSL@@
+.?AV?$SmallVector@VUser@RBX@@$00@RSL@@
 .?AV?$SmallVector@VWeakEngineContextRef@RBX@@$02@RSL@@
 .?AV?$SmallVector@W4AccessoryType@RBX@@$08@RSL@@
 .?AV?$SmallVector@_J$01@RSL@@
@@ -11378,6 +11437,7 @@
 .?AV?$Vector@I@RSL@@
 .?AV?$Vector@N@RSL@@
 .?AV?$Vector@PEAUnghttp3_rcbuf@@@RSL@@
+.?AV?$Vector@PEAVInstance@RBX@@@RSL@@
 .?AV?$Vector@PEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@RSL@@
 .?AV?$Vector@PEBVBasePart@RBX@@@RSL@@
 .?AV?$Vector@PEBVVariant@Reflection@RBX@@@RSL@@
@@ -11394,6 +11454,7 @@
 .?AV?$Vector@UCallingManagerStateUpdate@CallingProtocolConstants@Calling@RBX@@@RSL@@
 .?AV?$Vector@UCoalescedPointerAction@RBX@@@RSL@@
 .?AV?$Vector@UColorLUTCandidate@Graphics@RBX@@@RSL@@
+.?AV?$Vector@UCommandMatch@?A0x0d29ca0d@RBX@@@RSL@@
 .?AV?$Vector@UConnectionEvent@RbxTransport@RBX@@@RSL@@
 .?AV?$Vector@UContext@PollEventAggregator@Impl@Io@RbxTransport@RBX@@@RSL@@
 .?AV?$Vector@UDatagramRecvSubscription@H3Connection@Http@RbxTransport@RBX@@@RSL@@
@@ -11410,6 +11471,7 @@
 .?AV?$Vector@UKeyInfo@RBX@@@RSL@@
 .?AV?$Vector@ULayeredStackEntry@?A0x484427ac@RBX@@@RSL@@
 .?AV?$Vector@UMemoryCallback@PendingCallbacks@PerformanceControl@RBX@@@RSL@@
+.?AV?$Vector@UMetric@CdnRetryStats@RbxCdnClientImpl@AssetProvider@RBX@@@RSL@@
 .?AV?$Vector@UMouseButtonEvent@InputRing@RBX@@@RSL@@
 .?AV?$Vector@UMouseMoveEvent@InputRing@RBX@@@RSL@@
 .?AV?$Vector@UPendingLayeredOverride@?A0x484427ac@RBX@@@RSL@@
@@ -11442,6 +11504,7 @@
 .?AV?$Vector@V?$unique_ptr@VVideoDecoder@Video@RBX@@U?$default_delete@VVideoDecoder@Video@RBX@@@std@@@std@@@RSL@@
 .?AV?$Vector@VRobloxTelemetryEvent@Telemetry@RBX@@@RSL@@
 .?AV?$Vector@VStringView@RBX@@@RSL@@
+.?AV?$Vector@VUser@RBX@@@RSL@@
 .?AV?$Vector@VWeakEngineContextRef@RBX@@@RSL@@
 .?AV?$Vector@W4AccessoryType@RBX@@@RSL@@
 .?AV?$Vector@_J@RSL@@
@@ -11553,7 +11616,6 @@
 .?AV?$_Ebco_base@V?$Allocator@UCachedBitstream@Network@RBX@@@Detail@RSL@@$0A@@std@@
 .?AV?$_Ebco_base@V?$Allocator@UCallbackRec@RBX@@@Detail@RSL@@$0A@@std@@
 .?AV?$_Ebco_base@V?$Allocator@UCallbackState@InferredCrash@RBX@@@Detail@RSL@@$0A@@std@@
-.?AV?$_Ebco_base@V?$Allocator@UCharacterAppearanceAssetInfo@PlayerCharacterLoader@RBX@@@Detail@RSL@@$0A@@std@@
 .?AV?$_Ebco_base@V?$Allocator@UContentMapEntryShard@detail@RBX@@@Detail@RSL@@$0A@@std@@
 .?AV?$_Ebco_base@V?$Allocator@UContentMapPathIndexShard@detail@RBX@@@Detail@RSL@@$0A@@std@@
 .?AV?$_Ebco_base@V?$Allocator@UContentTracker@RBX@@@Detail@RSL@@$0A@@std@@
@@ -11634,7 +11696,9 @@
 .?AV?$_Ebco_base@V?$Allocator@UTimerData@RBX@@@Detail@RSL@@$0A@@std@@
 .?AV?$_Ebco_base@V?$Allocator@UTuple@Reflection@RBX@@@Detail@RSL@@$0A@@std@@
 .?AV?$_Ebco_base@V?$Allocator@UTurbulenceRandomSamples@FluidModels@RBX@@@Detail@RSL@@$0A@@std@@
+.?AV?$_Ebco_base@V?$Allocator@UUniverseRateLimitBypassLifetime@RBX@@@Detail@RSL@@$0A@@std@@
 .?AV?$_Ebco_base@V?$Allocator@UVaasClientFlowTelemetry@RBX@@@Detail@RSL@@$0A@@std@@
+.?AV?$_Ebco_base@V?$Allocator@UValidationJobsState@?A0xf256eae2@RBX@@@Detail@RSL@@$0A@@std@@
 .?AV?$_Ebco_base@V?$Allocator@UValidationTiming@RBX@@@Detail@RSL@@$0A@@std@@
 .?AV?$_Ebco_base@V?$Allocator@UVariantMessageContents@@@Detail@RSL@@$0A@@std@@
 .?AV?$_Ebco_base@V?$Allocator@UViewportFrameTaskPayload@EnvMapPBR@Graphics@RBX@@@Detail@RSL@@$0A@@std@@
@@ -11688,6 +11752,7 @@
 .?AV?$_Ebco_base@V?$Allocator@V?$FutureState@V?$Expected@UAdsEligibility@Ads@RBX@@UAdsEligibilityCheckFailure@23@@RSL@@@RSL@@@Detail@RSL@@$0A@@std@@
 .?AV?$_Ebco_base@V?$Allocator@V?$FutureState@V?$Expected@Umonostate@std@@UInitializeSdkFailureStruct@RBX@@@RSL@@@RSL@@@Detail@RSL@@$0A@@std@@
 .?AV?$_Ebco_base@V?$Allocator@V?$FutureState@V?$Expected@Umonostate@std@@ULoadAdFailureStruct@RBX@@@RSL@@@RSL@@@Detail@RSL@@$0A@@std@@
+.?AV?$_Ebco_base@V?$Allocator@V?$FutureState@V?$Expected@V?$Variant@UFirstPartyVideoAd@Ads@RBX@@UUnfilledFirstPartyAdResponse@23@@RSL@@UFirstPartyAdFailure@Ads@RBX@@@RSL@@@RSL@@@Detail@RSL@@$0A@@std@@
 .?AV?$_Ebco_base@V?$Allocator@V?$FutureState@V?$Expected@V?$Variant@UGmaServeAdResponse@RBX@@UUnfilledServeAdResponse@2@@RSL@@UServeAdFailure@RBX@@@RSL@@@RSL@@@Detail@RSL@@$0A@@std@@
 .?AV?$_Ebco_base@V?$Allocator@V?$FutureState@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@RSL@@@Detail@RSL@@$0A@@std@@
 .?AV?$_Ebco_base@V?$Allocator@V?$FutureState@V?$optional@UConnectBlob@Voice@RBX@@@std@@@RSL@@@Detail@RSL@@$0A@@std@@
@@ -11727,6 +11792,7 @@
 .?AV?$_Ebco_base@V?$Allocator@V?$SmallVector@USubtitleTrack@RVideo@RBX@@$01@RBX@@@Detail@RSL@@$0A@@std@@
 .?AV?$_Ebco_base@V?$Allocator@V?$SphericalHarmonicInterpolator@$02$05@Solver@RBX@@@Detail@RSL@@$0A@@std@@
 .?AV?$_Ebco_base@V?$Allocator@V?$Timer@$0A@@RBX@@@Detail@RSL@@$0A@@std@@
+.?AV?$_Ebco_base@V?$Allocator@V?$Vector@I@RSL@@@Detail@RSL@@$0A@@std@@
 .?AV?$_Ebco_base@V?$Allocator@V?$array@VPhysicalProperties@RBX@@$0CN@@std@@@Detail@RSL@@$0A@@std@@
 .?AV?$_Ebco_base@V?$Allocator@V?$basic_ifstream@DU?$char_traits@D@std@@@std@@@Detail@RSL@@$0A@@std@@
 .?AV?$_Ebco_base@V?$Allocator@V?$basic_istringstream@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Detail@RSL@@$0A@@std@@
@@ -11739,6 +11805,7 @@
 .?AV?$_Ebco_base@V?$Allocator@V?$function@$$A6AXV?$shared_ptr@$$CBUTuple@Reflection@RBX@@@std@@AEBV?$function@$$A6AXV?$shared_ptr@$$CBUTuple@Reflection@RBX@@@std@@@Z@RSL@@AEBV?$function@$$A6AXV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z@4@@Z@RSL@@@Detail@RSL@@$0A@@std@@
 .?AV?$_Ebco_base@V?$Allocator@V?$function@$$A6AXV?$shared_ptr@$$CBVValueTable@Reflection@RBX@@@std@@@Z@RSL@@@Detail@RSL@@$0A@@std@@
 .?AV?$_Ebco_base@V?$Allocator@V?$map@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@VVariant@Reflection@RBX@@U?$less@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@2@V?$allocator@U?$pair@$$CBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@VVariant@Reflection@RBX@@@std@@@2@@std@@@Detail@RSL@@$0A@@std@@
+.?AV?$_Ebco_base@V?$Allocator@V?$optional@VTime@RBX@@@std@@@Detail@RSL@@$0A@@std@@
 .?AV?$_Ebco_base@V?$Allocator@V?$safe_queue@ULoadedTexturePack@SolidTextures@Graphics@RBX@@@rbx@@@Detail@RSL@@$0A@@std@@
 .?AV?$_Ebco_base@V?$Allocator@V?$safe_queue@UTerrainMeshTask@RBX@@@rbx@@@Detail@RSL@@$0A@@std@@
 .?AV?$_Ebco_base@V?$Allocator@V?$signal@$$A6AXAEBUCrossExperienceCallParams@RBX@@@Z@rbx@@@Detail@RSL@@$0A@@std@@
@@ -11769,7 +11836,6 @@
 .?AV?$_Ebco_base@V?$Allocator@V?$vector@IV?$allocator@I@std@@@std@@@Detail@RSL@@$0A@@std@@
 .?AV?$_Ebco_base@V?$Allocator@V?$vector@U?$pair@V?$shared_ptr@VInstance@RBX@@@std@@H@std@@V?$allocator@U?$pair@V?$shared_ptr@VInstance@RBX@@@std@@H@std@@@2@@std@@@Detail@RSL@@$0A@@std@@
 .?AV?$_Ebco_base@V?$Allocator@V?$vector@UDataContainer@detail@CSG3@RBX@@V?$allocator@UDataContainer@detail@CSG3@RBX@@@std@@@std@@@Detail@RSL@@$0A@@std@@
-.?AV?$_Ebco_base@V?$Allocator@V?$vector@UHumanoidDescriptionAsset@RBX@@V?$allocator@UHumanoidDescriptionAsset@RBX@@@std@@@std@@@Detail@RSL@@$0A@@std@@
 .?AV?$_Ebco_base@V?$Allocator@V?$vector@UPreloadContentDetails@RBX@@V?$allocator@UPreloadContentDetails@RBX@@@std@@@std@@@Detail@RSL@@$0A@@std@@
 .?AV?$_Ebco_base@V?$Allocator@V?$vector@UStyleRecord@Styling@RBX@@V?$allocator@UStyleRecord@Styling@RBX@@@std@@@std@@@Detail@RSL@@$0A@@std@@
 .?AV?$_Ebco_base@V?$Allocator@V?$vector@V?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBUHttpTarget@RBX@@URec@BatchAssetApiState@2@@std@@@std@@@std@@@std@@V?$allocator@V?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBUHttpTarget@RBX@@URec@BatchAssetApiState@2@@std@@@std@@@std@@@std@@@2@@std@@@Detail@RSL@@$0A@@std@@
@@ -11835,7 +11901,6 @@
 .?AV?$_Ebco_base@V?$Allocator@VBrowserTrackerIdTask@AppBridge@RBX@@@Detail@RSL@@$0A@@std@@
 .?AV?$_Ebco_base@V?$Allocator@VBtidChangedListener@DeferredInExperienceRbxmIxpExperiment@AppBridge@RBX@@@Detail@RSL@@$0A@@std@@
 .?AV?$_Ebco_base@V?$Allocator@VBufferD3D11@Graphics@RBX@@@Detail@RSL@@$0A@@std@@
-.?AV?$_Ebco_base@V?$Allocator@VBufferGL@Graphics@RBX@@@Detail@RSL@@$0A@@std@@
 .?AV?$_Ebco_base@V?$Allocator@VBufferVulkan@Graphics@RBX@@@Detail@RSL@@$0A@@std@@
 .?AV?$_Ebco_base@V?$Allocator@VByteBuffIo@RVideo@RBX@@@Detail@RSL@@$0A@@std@@
 .?AV?$_Ebco_base@V?$Allocator@VCEvent@RBX@@@Detail@RSL@@$0A@@std@@
@@ -11860,6 +11925,8 @@
 .?AV?$_Ebco_base@V?$Allocator@VCheckAppVersionTask@AppBridge@RBX@@@Detail@RSL@@$0A@@std@@
 .?AV?$_Ebco_base@V?$Allocator@VChunkMeshShape@RBX@@@Detail@RSL@@$0A@@std@@
 .?AV?$_Ebco_base@V?$Allocator@VClearUnusedLuaRefsJob@ScriptContextFacets@RBX@@@Detail@RSL@@$0A@@std@@
+.?AV?$_Ebco_base@V?$Allocator@VClientIxpLatencyExperiment@Network@RBX@@@Detail@RSL@@$0A@@std@@
+.?AV?$_Ebco_base@V?$Allocator@VClientIxpLatencyListener@?A0xba24cd8c@Network@RBX@@@Detail@RSL@@$0A@@std@@
 .?AV?$_Ebco_base@V?$Allocator@VClientScraperJob@TextScraper@RBX@@@Detail@RSL@@$0A@@std@@
 .?AV?$_Ebco_base@V?$Allocator@VClippingDsp@Soundscape@RBX@@@Detail@RSL@@$0A@@std@@
 .?AV?$_Ebco_base@V?$Allocator@VCollectionMessageSlot@RBX@@@Detail@RSL@@$0A@@std@@
@@ -11936,6 +12003,7 @@
 .?AV?$_Ebco_base@V?$Allocator@VFaceAnimatorServiceImpl@RBX@@@Detail@RSL@@$0A@@std@@
 .?AV?$_Ebco_base@V?$Allocator@VFilePickerBlobResource@RBX@@@Detail@RSL@@$0A@@std@@
 .?AV?$_Ebco_base@V?$Allocator@VFireEventJob@Relay@EventBroadcast@RBX@@@Detail@RSL@@$0A@@std@@
+.?AV?$_Ebco_base@V?$Allocator@VFirstPartyInterstitialAdManager@Ads@RBX@@@Detail@RSL@@$0A@@std@@
 .?AV?$_Ebco_base@V?$Allocator@VFixedHandler@RBX@@@Detail@RSL@@$0A@@std@@
 .?AV?$_Ebco_base@V?$Allocator@VFloatCurveStorage@RBX@@@Detail@RSL@@$0A@@std@@
 .?AV?$_Ebco_base@V?$Allocator@VFlushBatch@LocalStorage@RBX@@@Detail@RSL@@$0A@@std@@
@@ -11948,7 +12016,6 @@
 .?AV?$_Ebco_base@V?$Allocator@VFontFamily@Text@RBX@@@Detail@RSL@@$0A@@std@@
 .?AV?$_Ebco_base@V?$Allocator@VFontProvider@Text@RBX@@@Detail@RSL@@$0A@@std@@
 .?AV?$_Ebco_base@V?$Allocator@VFramebufferD3D11@Graphics@RBX@@@Detail@RSL@@$0A@@std@@
-.?AV?$_Ebco_base@V?$Allocator@VFramebufferGL@Graphics@RBX@@@Detail@RSL@@$0A@@std@@
 .?AV?$_Ebco_base@V?$Allocator@VFramebufferVulkan@Graphics@RBX@@@Detail@RSL@@$0A@@std@@
 .?AV?$_Ebco_base@V?$Allocator@VGImage@RBX@@@Detail@RSL@@$0A@@std@@
 .?AV?$_Ebco_base@V?$Allocator@VGateDsp@Soundscape@RBX@@@Detail@RSL@@$0A@@std@@
@@ -11960,7 +12027,6 @@
 .?AV?$_Ebco_base@V?$Allocator@VGenericTelemetryEnabledJob@RBX@@@Detail@RSL@@$0A@@std@@
 .?AV?$_Ebco_base@V?$Allocator@VGeometricDragResponder@RBX@@@Detail@RSL@@$0A@@std@@
 .?AV?$_Ebco_base@V?$Allocator@VGeometryD3D11@Graphics@RBX@@@Detail@RSL@@$0A@@std@@
-.?AV?$_Ebco_base@V?$Allocator@VGeometryGL@Graphics@RBX@@@Detail@RSL@@$0A@@std@@
 .?AV?$_Ebco_base@V?$Allocator@VGeometryVulkan@Graphics@RBX@@@Detail@RSL@@$0A@@std@@
 .?AV?$_Ebco_base@V?$Allocator@VGfxGui@RBX@@@Detail@RSL@@$0A@@std@@
 .?AV?$_Ebco_base@V?$Allocator@VGuiRoot@RBX@@@Detail@RSL@@$0A@@std@@
@@ -11991,6 +12057,7 @@
 .?AV?$_Ebco_base@V?$Allocator@VIntHandler@RBX@@@Detail@RSL@@$0A@@std@@
 .?AV?$_Ebco_base@V?$Allocator@VIntegratedAeroForceModel@Solver@RBX@@@Detail@RSL@@$0A@@std@@
 .?AV?$_Ebco_base@V?$Allocator@VInterpolatedAeroForceModel@Solver@RBX@@@Detail@RSL@@$0A@@std@@
+.?AV?$_Ebco_base@V?$Allocator@VInterstitialAdVideoPreloadState@Ads@RBX@@@Detail@RSL@@$0A@@std@@
 .?AV?$_Ebco_base@V?$Allocator@VIxpChangedListener@Client@Network@RBX@@@Detail@RSL@@$0A@@std@@
 .?AV?$_Ebco_base@V?$Allocator@VIxpFlagLinkedUserChangedListener@IxpFlagLinkedExperimentRegister@AppBridge@RBX@@@Detail@RSL@@$0A@@std@@
 .?AV?$_Ebco_base@V?$Allocator@VIxpUserChangedListener@IxpExperimentRegister@AppBridge@RBX@@@Detail@RSL@@$0A@@std@@
@@ -12102,9 +12169,7 @@
 .?AV?$_Ebco_base@V?$Allocator@VScriptStats@RBX@@@Detail@RSL@@$0A@@std@@
 .?AV?$_Ebco_base@V?$Allocator@VServerScraperJob@TextScraper@RBX@@@Detail@RSL@@$0A@@std@@
 .?AV?$_Ebco_base@V?$Allocator@VShaderD3D11@Graphics@RBX@@@Detail@RSL@@$0A@@std@@
-.?AV?$_Ebco_base@V?$Allocator@VShaderGL@Graphics@RBX@@@Detail@RSL@@$0A@@std@@
 .?AV?$_Ebco_base@V?$Allocator@VShaderProgramD3D11@Graphics@RBX@@@Detail@RSL@@$0A@@std@@
-.?AV?$_Ebco_base@V?$Allocator@VShaderProgramGL@Graphics@RBX@@@Detail@RSL@@$0A@@std@@
 .?AV?$_Ebco_base@V?$Allocator@VShaderProgramVulkan@Graphics@RBX@@@Detail@RSL@@$0A@@std@@
 .?AV?$_Ebco_base@V?$Allocator@VShaderVulkan@Graphics@RBX@@@Detail@RSL@@$0A@@std@@
 .?AV?$_Ebco_base@V?$Allocator@VSharedFmodRecording@Soundscape@RBX@@@Detail@RSL@@$0A@@std@@
@@ -12144,7 +12209,6 @@
 .?AV?$_Ebco_base@V?$Allocator@VTextDisplay@RBX@@@Detail@RSL@@$0A@@std@@
 .?AV?$_Ebco_base@V?$Allocator@VTextScraper@RBX@@@Detail@RSL@@$0A@@std@@
 .?AV?$_Ebco_base@V?$Allocator@VTextureD3D11@Graphics@RBX@@@Detail@RSL@@$0A@@std@@
-.?AV?$_Ebco_base@V?$Allocator@VTextureGL@Graphics@RBX@@@Detail@RSL@@$0A@@std@@
 .?AV?$_Ebco_base@V?$Allocator@VTextureProxy@Graphics@RBX@@@Detail@RSL@@$0A@@std@@
 .?AV?$_Ebco_base@V?$Allocator@VTextureVulkan@Graphics@RBX@@@Detail@RSL@@$0A@@std@@
 .?AV?$_Ebco_base@V?$Allocator@VTimeCurve@RBX@@@Detail@RSL@@$0A@@std@@
@@ -12173,7 +12237,6 @@
 .?AV?$_Ebco_base@V?$Allocator@VVariant@Reflection@RBX@@@Detail@RSL@@$0A@@std@@
 .?AV?$_Ebco_base@V?$Allocator@VVersionHistoryCommitCoordinator@RBX@@@Detail@RSL@@$0A@@std@@
 .?AV?$_Ebco_base@V?$Allocator@VVertexLayoutD3D11@Graphics@RBX@@@Detail@RSL@@$0A@@std@@
-.?AV?$_Ebco_base@V?$Allocator@VVertexLayoutGL@Graphics@RBX@@@Detail@RSL@@$0A@@std@@
 .?AV?$_Ebco_base@V?$Allocator@VVertexLayoutVulkan@Graphics@RBX@@@Detail@RSL@@$0A@@std@@
 .?AV?$_Ebco_base@V?$Allocator@VVideoAnalytics@RVideo@RBX@@@Detail@RSL@@$0A@@std@@
 .?AV?$_Ebco_base@V?$Allocator@VVideoInputProcessor@RealTimeAnimation@RBX@@@Detail@RSL@@$0A@@std@@
@@ -12204,6 +12267,7 @@
 .?AV?$_Ebco_base@V?$Allocator@VWinSurfaceAppLifecycleListener@RBX@@@Detail@RSL@@$0A@@std@@
 .?AV?$_Ebco_base@V?$Allocator@VWorldSubSet@RBX@@@Detail@RSL@@$0A@@std@@
 .?AV?$_Ebco_base@V?$Allocator@VWrapLayeredDeformerImpl@RBX@@@Detail@RSL@@$0A@@std@@
+.?AV?$_Ebco_base@V?$Allocator@VWriter@json@RBX@@@Detail@RSL@@$0A@@std@@
 .?AV?$_Ebco_base@V?$Allocator@VYieldFunctionState@Reflection@RBX@@@Detail@RSL@@$0A@@std@@
 .?AV?$_Ebco_base@V?$Allocator@Vconnection@signals@rbx@@@Detail@RSL@@$0A@@std@@
 .?AV?$_Ebco_base@V?$Allocator@VdtNavMeshQuery@@@Detail@RSL@@$0A@@std@@
@@ -12361,7 +12425,6 @@
 .?AV?$_Ref_count@V?$vector@MV?$allocator@M@std@@@std@@@std@@
 .?AV?$_Ref_count@V?$vector@UPlayerNameRequest@Players@RBX@@V?$allocator@UPlayerNameRequest@Players@RBX@@@std@@@std@@@std@@
 .?AV?$_Ref_count@V?$vector@UUserIdRequest@Players@RBX@@V?$allocator@UUserIdRequest@Players@RBX@@@std@@@std@@@std@@
-.?AV?$_Ref_count@V?$vector@V?$shared_ptr@V?$vector@V?$shared_ptr@VInstance@RBX@@@std@@V?$allocator@V?$shared_ptr@VInstance@RBX@@@std@@@2@@std@@@std@@V?$allocator@V?$shared_ptr@V?$vector@V?$shared_ptr@VInstance@RBX@@@std@@V?$allocator@V?$shared_ptr@VInstance@RBX@@@std@@@2@@std@@@std@@@2@@std@@@std@@
 .?AV?$_Ref_count@V?$vector@V?$shared_ptr@VInstance@RBX@@@std@@V?$allocator@V?$shared_ptr@VInstance@RBX@@@std@@@2@@std@@@std@@
 .?AV?$_Ref_count@V?$vector@V?$shared_ptr@VPlayer@RBX@@@std@@V?$allocator@V?$shared_ptr@VPlayer@RBX@@@std@@@2@@std@@@std@@
 .?AV?$_Ref_count@V?$vector@V?$shared_ptr@VTeam@RBX@@@std@@V?$allocator@V?$shared_ptr@VTeam@RBX@@@std@@@2@@std@@@std@@
@@ -12388,7 +12451,6 @@
 .?AV?$_Ref_count@VConcurrentRakPeer@Network@RBX@@@std@@
 .?AV?$_Ref_count@VConnectivityProtocol@RBX@@@std@@
 .?AV?$_Ref_count@VContactsProtocol@RBX@@@std@@
-.?AV?$_Ref_count@VContextGL@Graphics@RBX@@@std@@
 .?AV?$_Ref_count@VCookieProtocol@RBX@@@std@@
 .?AV?$_Ref_count@VCookieProtocolCore@RBX@@@std@@
 .?AV?$_Ref_count@VCrossExperienceContextualizer@RBX@@@std@@
@@ -12406,7 +12468,6 @@
 .?AV?$_Ref_count@VDevice@Graphics@RBX@@@std@@
 .?AV?$_Ref_count@VDownloadBandwidthTracker@RBX@@@std@@
 .?AV?$_Ref_count@VDownloadBuffer@TextureD3D11@Graphics@RBX@@@std@@
-.?AV?$_Ref_count@VDownloadBuffer@TextureGL@Graphics@RBX@@@std@@
 .?AV?$_Ref_count@VDownloadBuffer@TextureVulkan@Graphics@RBX@@@std@@
 .?AV?$_Ref_count@VDummyArbiter@DeserializePacketsJob@Network@RBX@@@std@@
 .?AV?$_Ref_count@VEmptySingleDataModelLifeCycleListener@@@std@@
@@ -12419,7 +12480,6 @@
 .?AV?$_Ref_count@VFloatCurveStorage@RBX@@@std@@
 .?AV?$_Ref_count@VFontData@RBX@@@std@@
 .?AV?$_Ref_count@VFramebufferD3D11@Graphics@RBX@@@std@@
-.?AV?$_Ref_count@VFramebufferGL@Graphics@RBX@@@std@@
 .?AV?$_Ref_count@VFramebufferVulkan@Graphics@RBX@@@std@@
 .?AV?$_Ref_count@VFutureTextureProxy@Graphics@RBX@@@std@@
 .?AV?$_Ref_count@VGamePerfMonitor@RBX@@@std@@
@@ -12530,6 +12590,7 @@
 .?AV?$_Ref_count@_N@std@@
 .?AV?$_Ref_count_obj2@$$CBUEventRecord@?A0x36d497d1@WrapPropertySetTelemetryDebug@RBX@@@std@@
 .?AV?$_Ref_count_obj2@$$CBUImpl@Manifold@manifold@@@std@@
+.?AV?$_Ref_count_obj2@$$CBULuaAppPreloadReferents@?6??submitLuaAppPreload@SingleSurfaceAppImpl@@QEAAXXZ@@std@@
 .?AV?$_Ref_count_obj2@$$CBUPipelineOutputs@lm@@@std@@
 .?AV?$_Ref_count_obj2@$$CBUPluginDragImpl@RBX@@@std@@
 .?AV?$_Ref_count_obj2@$$CBUResponseWithTelemetry@?$ITransportLayer@VDocument@json@RBX@@V123@V123@V123@@RBX@@@std@@
@@ -12628,6 +12689,7 @@
 .?AV?$_Ref_count_obj2@UAsyncPhysicsDataFunctor@RBX@@@std@@
 .?AV?$_Ref_count_obj2@UAsyncRequest@RBX@@@std@@
 .?AV?$_Ref_count_obj2@UAsyncRunState@LuaAsyncFunctionList@RBX@@@std@@
+.?AV?$_Ref_count_obj2@UAudioCaptureInfo@Soundscape@RBX@@@std@@
 .?AV?$_Ref_count_obj2@UAudioMetadataRequest@RBX@@@std@@
 .?AV?$_Ref_count_obj2@UAvatarMeshBundle@WrapContentProvider@RBX@@@std@@
 .?AV?$_Ref_count_obj2@UAwaitAllJoin@?A0x337711b8@RBX@@@std@@
@@ -12642,7 +12704,6 @@
 .?AV?$_Ref_count_obj2@UCachedBitstream@Network@RBX@@@std@@
 .?AV?$_Ref_count_obj2@UCallbackRec@RBX@@@std@@
 .?AV?$_Ref_count_obj2@UCancelSlot@PregameLoadingScreen@RBX@@@std@@
-.?AV?$_Ref_count_obj2@UCharacterAppearanceAssetInfo@PlayerCharacterLoader@RBX@@@std@@
 .?AV?$_Ref_count_obj2@UCharacterLoadingContext@RBX@@@std@@
 .?AV?$_Ref_count_obj2@UChunkVoxelDataBoxes@Graphics@RBX@@@std@@
 .?AV?$_Ref_count_obj2@UCommitPayload@?1??commit@ProjectMutationCoordinator@RBX@@QEAA_NAEAVProjectService@4@UContentMapDelta@4@@Z@@std@@
@@ -12684,7 +12745,7 @@
 .?AV?$_Ref_count_obj2@UFilterChain@Styling@RBX@@@std@@
 .?AV?$_Ref_count_obj2@UFlowDef@FlowConfig@Analytics@RBX@@@std@@
 .?AV?$_Ref_count_obj2@UFontFaceRequest@?A0x0b5e0abe@DefinitiveText@RBX@@@std@@
-.?AV?$_Ref_count_obj2@UFrame@?DC@??step@TaskSchedulerImpl@RBX@@AEAA_NXZ@@std@@
+.?AV?$_Ref_count_obj2@UFrame@?CI@??step@TaskSchedulerImpl@RBX@@AEAA_NXZ@@std@@
 .?AV?$_Ref_count_obj2@UFriendsList@FriendService@RBX@@@std@@
 .?AV?$_Ref_count_obj2@UFromMmapImpl@RBX@@@std@@
 .?AV?$_Ref_count_obj2@UGeneratorExecution@ProceduralBehaviorSchedulerService@RBX@@@std@@
@@ -12703,6 +12764,7 @@
 .?AV?$_Ref_count_obj2@UInProgressPublish@RBX@@@std@@
 .?AV?$_Ref_count_obj2@UInitCancellationToken@VideoCaptureEngine@RVideo@RBX@@@std@@
 .?AV?$_Ref_count_obj2@UInterleavedImageViewU8@loomai@lm@@@std@@
+.?AV?$_Ref_count_obj2@UInterstitialAdCompletion@RBX@@@std@@
 .?AV?$_Ref_count_obj2@UJob@TextureCompositor@Graphics@RBX@@@std@@
 .?AV?$_Ref_count_obj2@UJoinGameData@GameJoinUtil@RBX@@@std@@
 .?AV?$_Ref_count_obj2@UJoinGameState@GameJoinUtil@RBX@@@std@@
@@ -12720,6 +12782,7 @@
 .?AV?$_Ref_count_obj2@UMemAllocDescriptor@Soundscape@RBX@@@std@@
 .?AV?$_Ref_count_obj2@UMemoryProfiling@Memory@RBX@@@std@@
 .?AV?$_Ref_count_obj2@UMeshResource@Graphics@RBX@@@std@@
+.?AV?$_Ref_count_obj2@UMicPermissionAnswer@?A0x0a73f000@Calling@Voice@RBX@@@std@@
 .?AV?$_Ref_count_obj2@UModelBundle@MLR@RBX@@@std@@
 .?AV?$_Ref_count_obj2@UModelRequest@RBX@@@std@@
 .?AV?$_Ref_count_obj2@UModelUploadBatchState@RBX@@@std@@
@@ -12756,6 +12819,7 @@
 .?AV?$_Ref_count_obj2@URequest@SlimTextureArrayCache@Graphics@RBX@@@std@@
 .?AV?$_Ref_count_obj2@UResolutionBatchState@metadata@?A0x3d1a0943@@@std@@
 .?AV?$_Ref_count_obj2@UResponseWithTelemetry@?$ITransportLayer@VDocument@json@RBX@@V123@V123@V123@@RBX@@@std@@
+.?AV?$_Ref_count_obj2@URtcIoIpRateLimitState@Impl@RbxTransport@RBX@@@std@@
 .?AV?$_Ref_count_obj2@URvPlaylist@RVideo@RBX@@@std@@
 .?AV?$_Ref_count_obj2@UScreenTimeImplStatReporter@RBX@@@std@@
 .?AV?$_Ref_count_obj2@UServerSchemaInfo@Network@RBX@@@std@@
@@ -12801,6 +12865,7 @@
 .?AV?$_Ref_count_obj2@UTuple@Reflection@RBX@@@std@@
 .?AV?$_Ref_count_obj2@UUploadState@?1??uploadToS3@PostUploader@PostFormat@RBX@@CAXUCreatePostResponse@45@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@V?$function@$$A6AXV?$vector@UCompletedUpload@PostFormat@RBX@@V?$allocator@UCompletedUpload@PostFormat@RBX@@@std@@@std@@@Z@RSL@@V?$function@$$A6AXV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z@RSL@@@Z@@std@@
 .?AV?$_Ref_count_obj2@UVaasClientFlowTelemetry@RBX@@@std@@
+.?AV?$_Ref_count_obj2@UValidationJobsState@?A0xf256eae2@RBX@@@std@@
 .?AV?$_Ref_count_obj2@UValidationTiming@RBX@@@std@@
 .?AV?$_Ref_count_obj2@UVariantMessageContents@@@std@@
 .?AV?$_Ref_count_obj2@UVideoSendState@TestService@RBX@@@std@@
@@ -12880,6 +12945,7 @@
 .?AV?$_Ref_count_obj2@V?$Promise@UVariablesResponseBody@DAP@Scripting@RBX@@@RSL@@@std@@
 .?AV?$_Ref_count_obj2@V?$Promise@UWrapperHttpBuf@RBX@@@RSL@@@std@@
 .?AV?$_Ref_count_obj2@V?$Promise@V?$Expected@UAdsEligibility@Ads@RBX@@UAdsEligibilityCheckFailure@23@@RSL@@@RSL@@@std@@
+.?AV?$_Ref_count_obj2@V?$Promise@V?$Expected@V?$Variant@UFirstPartyVideoAd@Ads@RBX@@UUnfilledFirstPartyAdResponse@23@@RSL@@UFirstPartyAdFailure@Ads@RBX@@@RSL@@@RSL@@@std@@
 .?AV?$_Ref_count_obj2@V?$Promise@V?$Expected@V?$Variant@UGmaServeAdResponse@RBX@@UUnfilledServeAdResponse@2@@RSL@@UServeAdFailure@RBX@@@RSL@@@RSL@@@std@@
 .?AV?$_Ref_count_obj2@V?$Promise@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@RSL@@@std@@
 .?AV?$_Ref_count_obj2@V?$Promise@V?$optional@UConnectBlob@Voice@RBX@@@std@@@RSL@@@std@@
@@ -12922,7 +12988,9 @@
 .?AV?$_Ref_count_obj2@V?$function@$$A6AXV?$shared_ptr@$$CBUTuple@Reflection@RBX@@@std@@AEBV?$function@$$A6AXV?$shared_ptr@$$CBUTuple@Reflection@RBX@@@std@@@Z@RSL@@AEBV?$function@$$A6AXV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z@4@@Z@RSL@@@std@@
 .?AV?$_Ref_count_obj2@V?$function@$$A6AXV?$shared_ptr@$$CBV?$vector@VVariant@Reflection@RBX@@V?$allocator@VVariant@Reflection@RBX@@@std@@@std@@@std@@@Z@RSL@@@std@@
 .?AV?$_Ref_count_obj2@V?$function@$$A6AXV?$shared_ptr@$$CBVValueTable@Reflection@RBX@@@std@@@Z@RSL@@@std@@
+.?AV?$_Ref_count_obj2@V?$function@$$A6AXW4CallAction@Calling@RBX@@@Z@RSL@@@std@@
 .?AV?$_Ref_count_obj2@V?$map@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@VVariant@Reflection@RBX@@U?$less@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@2@V?$allocator@U?$pair@$$CBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@VVariant@Reflection@RBX@@@std@@@2@@std@@@std@@
+.?AV?$_Ref_count_obj2@V?$optional@VTime@RBX@@@std@@@std@@
 .?AV?$_Ref_count_obj2@V?$safe_queue@ULoadedTexturePack@SolidTextures@Graphics@RBX@@@rbx@@@std@@
 .?AV?$_Ref_count_obj2@V?$safe_queue@USmoothClusterGrassTask@Graphics@RBX@@@rbx@@@std@@
 .?AV?$_Ref_count_obj2@V?$safe_queue@USmoothClusterUpdateTask@Graphics@RBX@@@rbx@@@std@@
@@ -12963,7 +13031,6 @@
 .?AV?$_Ref_count_obj2@V?$vector@U?$pair@JV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@std@@V?$allocator@U?$pair@JV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@std@@@2@@std@@@std@@
 .?AV?$_Ref_count_obj2@V?$vector@U?$pair@V?$shared_ptr@VInstance@RBX@@@std@@H@std@@V?$allocator@U?$pair@V?$shared_ptr@VInstance@RBX@@@std@@H@std@@@2@@std@@@std@@
 .?AV?$_Ref_count_obj2@V?$vector@UDataContainer@detail@CSG3@RBX@@V?$allocator@UDataContainer@detail@CSG3@RBX@@@std@@@std@@@std@@
-.?AV?$_Ref_count_obj2@V?$vector@UHumanoidDescriptionAsset@RBX@@V?$allocator@UHumanoidDescriptionAsset@RBX@@@std@@@std@@@std@@
 .?AV?$_Ref_count_obj2@V?$vector@UPreloadContentDetails@RBX@@V?$allocator@UPreloadContentDetails@RBX@@@std@@@std@@@std@@
 .?AV?$_Ref_count_obj2@V?$vector@UStyleRecord@Styling@RBX@@V?$allocator@UStyleRecord@Styling@RBX@@@std@@@std@@@std@@
 .?AV?$_Ref_count_obj2@V?$vector@V?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBUHttpTarget@RBX@@URec@BatchAssetApiState@2@@std@@@std@@@std@@@std@@V?$allocator@V?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBUHttpTarget@RBX@@URec@BatchAssetApiState@2@@std@@@std@@@std@@@std@@@2@@std@@@std@@
@@ -13063,7 +13130,6 @@
 .?AV?$_Ref_count_obj2@VBrowserTrackerIdTask@AppBridge@RBX@@@std@@
 .?AV?$_Ref_count_obj2@VBtidChangedListener@DeferredInExperienceRbxmIxpExperiment@AppBridge@RBX@@@std@@
 .?AV?$_Ref_count_obj2@VBufferD3D11@Graphics@RBX@@@std@@
-.?AV?$_Ref_count_obj2@VBufferGL@Graphics@RBX@@@std@@
 .?AV?$_Ref_count_obj2@VBufferVulkan@Graphics@RBX@@@std@@
 .?AV?$_Ref_count_obj2@VBugReporterCore@BugReporterProtocolV2@RBX@@@std@@
 .?AV?$_Ref_count_obj2@VByteBuffIo@RVideo@RBX@@@std@@
@@ -13087,6 +13153,7 @@
 .?AV?$_Ref_count_obj2@VCachedRecordV2@DataStore2@RBX@@@std@@
 .?AV?$_Ref_count_obj2@VCall@Calling@RBX@@@std@@
 .?AV?$_Ref_count_obj2@VCallManager@RBX@@@std@@
+.?AV?$_Ref_count_obj2@VCallRuntimeAdapter@RBX@@@std@@
 .?AV?$_Ref_count_obj2@VCallState@RBX@@@std@@
 .?AV?$_Ref_count_obj2@VCallToastManager@RBX@@@std@@
 .?AV?$_Ref_count_obj2@VCallbackAudioNode@Soundscape@RBX@@@std@@
@@ -13102,6 +13169,8 @@
 .?AV?$_Ref_count_obj2@VCheckAppVersionTask@AppBridge@RBX@@@std@@
 .?AV?$_Ref_count_obj2@VChunkMeshShape@RBX@@@std@@
 .?AV?$_Ref_count_obj2@VClearUnusedLuaRefsJob@ScriptContextFacets@RBX@@@std@@
+.?AV?$_Ref_count_obj2@VClientIxpLatencyExperiment@Network@RBX@@@std@@
+.?AV?$_Ref_count_obj2@VClientIxpLatencyListener@?A0xba24cd8c@Network@RBX@@@std@@
 .?AV?$_Ref_count_obj2@VClientQoSContext@Security@RBX@@@std@@
 .?AV?$_Ref_count_obj2@VClientScraperJob@TextScraper@RBX@@@std@@
 .?AV?$_Ref_count_obj2@VClientSessionMapFieldContainer@RBX@@@std@@
@@ -13225,7 +13294,6 @@
 .?AV?$_Ref_count_obj2@VFrameCounterDsp@Soundscape@RBX@@@std@@
 .?AV?$_Ref_count_obj2@VFrameFilter@RBX@@@std@@
 .?AV?$_Ref_count_obj2@VFramebufferD3D11@Graphics@RBX@@@std@@
-.?AV?$_Ref_count_obj2@VFramebufferGL@Graphics@RBX@@@std@@
 .?AV?$_Ref_count_obj2@VFramebufferVulkan@Graphics@RBX@@@std@@
 .?AV?$_Ref_count_obj2@VFrameworkInputPaneHandler@OnScreenKeyboard@RBX@@@std@@
 .?AV?$_Ref_count_obj2@VFriendsCallingExperienceController@RBX@@@std@@
@@ -13246,7 +13314,6 @@
 .?AV?$_Ref_count_obj2@VGenericTelemetryEnabledJob@RBX@@@std@@
 .?AV?$_Ref_count_obj2@VGeometricDragResponder@RBX@@@std@@
 .?AV?$_Ref_count_obj2@VGeometryD3D11@Graphics@RBX@@@std@@
-.?AV?$_Ref_count_obj2@VGeometryGL@Graphics@RBX@@@std@@
 .?AV?$_Ref_count_obj2@VGeometryVulkan@Graphics@RBX@@@std@@
 .?AV?$_Ref_count_obj2@VGfxGui@RBX@@@std@@
 .?AV?$_Ref_count_obj2@VGongServiceJob@RBX@@@std@@
@@ -13297,6 +13364,7 @@
 .?AV?$_Ref_count_obj2@VIntHandler@RBX@@@std@@
 .?AV?$_Ref_count_obj2@VIntegratedAeroForceModel@Solver@RBX@@@std@@
 .?AV?$_Ref_count_obj2@VInterpolatedAeroForceModel@Solver@RBX@@@std@@
+.?AV?$_Ref_count_obj2@VInterstitialAdExperienceController@RBX@@@std@@
 .?AV?$_Ref_count_obj2@VIxpChangedListener@Client@Network@RBX@@@std@@
 .?AV?$_Ref_count_obj2@VIxpFlagLinkedUserChangedListener@IxpFlagLinkedExperimentRegister@AppBridge@RBX@@@std@@
 .?AV?$_Ref_count_obj2@VIxpUserChangedListener@IxpExperimentRegister@AppBridge@RBX@@@std@@
@@ -13328,9 +13396,9 @@
 .?AV?$_Ref_count_obj2@VLoggingProtocolCore@RBX@@@std@@
 .?AV?$_Ref_count_obj2@VLoomTrackerEngine@RealTimeAnimation@RBX@@@std@@
 .?AV?$_Ref_count_obj2@VLuaAsyncFunctionList@RBX@@@std@@
-.?AV?$_Ref_count_obj2@VLuauBufferCage@1RBX@@@std@@
 .?AV?$_Ref_count_obj2@VLuauExpression@RBX@@@std@@
 .?AV?$_Ref_count_obj2@VLuauHeapMemoryReportProcess@ScriptContextFacets@RBX@@@std@@
+.?AV?$_Ref_count_obj2@VLuauMemoryCage@1RBX@@@std@@
 .?AV?$_Ref_count_obj2@VLuauRootObjectHeapProcess@ScriptContextFacets@RBX@@@std@@
 .?AV?$_Ref_count_obj2@VLuauUniqueReferenceReportProcess@ScriptContextFacets@RBX@@@std@@
 .?AV?$_Ref_count_obj2@VManagedTexture@Graphics@RBX@@@std@@
@@ -13508,6 +13576,7 @@
 .?AV?$_Ref_count_obj2@VRobloxTelemetryEvent@Telemetry@RBX@@@std@@
 .?AV?$_Ref_count_obj2@VRobloxTelemetryEventCollector@Profiler@RBX@@@std@@
 .?AV?$_Ref_count_obj2@VRobloxTelemetryStat@Telemetry@RBX@@@std@@
+.?AV?$_Ref_count_obj2@VRomarkAudioDevice@Voice@RBX@@@std@@
 .?AV?$_Ref_count_obj2@VRtMessagingTransportNone@details@RBX@@@std@@
 .?AV?$_Ref_count_obj2@VRunner@LMS@RBX@@@std@@
 .?AV?$_Ref_count_obj2@VRuntimeContentHandle@RBX@@@std@@
@@ -13541,11 +13610,10 @@
 .?AV?$_Ref_count_obj2@VServerScraperJob@TextScraper@RBX@@@std@@
 .?AV?$_Ref_count_obj2@VSessionManagerForAssetReadLogger@?7??start@StartupController@AppBridge@RBX@@QEAAXAEBVIPlatformInfo@45@AEBV?$function@$$A6AXW4Stage@StartupController@AppBridge@RBX@@@Z@RSL@@@Z@@std@@
 .?AV?$_Ref_count_obj2@VShaderD3D11@Graphics@RBX@@@std@@
-.?AV?$_Ref_count_obj2@VShaderGL@Graphics@RBX@@@std@@
 .?AV?$_Ref_count_obj2@VShaderProgramD3D11@Graphics@RBX@@@std@@
-.?AV?$_Ref_count_obj2@VShaderProgramGL@Graphics@RBX@@@std@@
 .?AV?$_Ref_count_obj2@VShaderProgramVulkan@Graphics@RBX@@@std@@
 .?AV?$_Ref_count_obj2@VShaderVulkan@Graphics@RBX@@@std@@
+.?AV?$_Ref_count_obj2@VShadowComparison@detail@ScopedUserRouting@RBX@@@std@@
 .?AV?$_Ref_count_obj2@VSharedFmodRecording@Soundscape@RBX@@@std@@
 .?AV?$_Ref_count_obj2@VSharedMutex@RSL@@@std@@
 .?AV?$_Ref_count_obj2@VSharedStringIStreamIo@RVideo@RBX@@@std@@
@@ -13619,7 +13687,6 @@
 .?AV?$_Ref_count_obj2@VTextScraper@RBX@@@std@@
 .?AV?$_Ref_count_obj2@VTextureCompositorJob@Graphics@RBX@@@std@@
 .?AV?$_Ref_count_obj2@VTextureD3D11@Graphics@RBX@@@std@@
-.?AV?$_Ref_count_obj2@VTextureGL@Graphics@RBX@@@std@@
 .?AV?$_Ref_count_obj2@VTextureProxy@Graphics@RBX@@@std@@
 .?AV?$_Ref_count_obj2@VTextureVulkan@Graphics@RBX@@@std@@
 .?AV?$_Ref_count_obj2@VThreadsafePool@RBX@@@std@@
@@ -13658,7 +13725,6 @@
 .?AV?$_Ref_count_obj2@VVariant@Reflection@RBX@@@std@@
 .?AV?$_Ref_count_obj2@VVersionHistoryCommitCoordinator@RBX@@@std@@
 .?AV?$_Ref_count_obj2@VVertexLayoutD3D11@Graphics@RBX@@@std@@
-.?AV?$_Ref_count_obj2@VVertexLayoutGL@Graphics@RBX@@@std@@
 .?AV?$_Ref_count_obj2@VVertexLayoutVulkan@Graphics@RBX@@@std@@
 .?AV?$_Ref_count_obj2@VVideoAnalytics@RVideo@RBX@@@std@@
 .?AV?$_Ref_count_obj2@VVideoCaptureEngine@RVideo@RBX@@@std@@
@@ -13712,6 +13778,7 @@
 .?AV?$_Ref_count_obj2@VWorldSubSet@RBX@@@std@@
 .?AV?$_Ref_count_obj2@VWrapLayeredDeformerImpl@RBX@@@std@@
 .?AV?$_Ref_count_obj2@VWriteOnlyBuffer@RBX@@@std@@
+.?AV?$_Ref_count_obj2@VWriter@json@RBX@@@std@@
 .?AV?$_Ref_count_obj2@VYieldFunctionState@Reflection@RBX@@@std@@
 .?AV?$_Ref_count_obj2@Vconnection@signals@rbx@@@std@@
 .?AV?$_Ref_count_obj2@VdtNavMeshQuery@@@std@@
@@ -13788,7 +13855,6 @@
 .?AV?$_Ref_count_obj_alloc3@UCachedBitstream@Network@RBX@@V?$Allocator@UCachedBitstream@Network@RBX@@@Detail@RSL@@@std@@
 .?AV?$_Ref_count_obj_alloc3@UCallbackRec@RBX@@V?$Allocator@UCallbackRec@RBX@@@Detail@RSL@@@std@@
 .?AV?$_Ref_count_obj_alloc3@UCallbackState@InferredCrash@RBX@@V?$Allocator@UCallbackState@InferredCrash@RBX@@@Detail@RSL@@@std@@
-.?AV?$_Ref_count_obj_alloc3@UCharacterAppearanceAssetInfo@PlayerCharacterLoader@RBX@@V?$Allocator@UCharacterAppearanceAssetInfo@PlayerCharacterLoader@RBX@@@Detail@RSL@@@std@@
 .?AV?$_Ref_count_obj_alloc3@UContentMapEntryShard@detail@RBX@@V?$Allocator@UContentMapEntryShard@detail@RBX@@@Detail@RSL@@@std@@
 .?AV?$_Ref_count_obj_alloc3@UContentMapPathIndexShard@detail@RBX@@V?$Allocator@UContentMapPathIndexShard@detail@RBX@@@Detail@RSL@@@std@@
 .?AV?$_Ref_count_obj_alloc3@UContentTracker@RBX@@V?$Allocator@UContentTracker@RBX@@@Detail@RSL@@@std@@
@@ -13870,7 +13936,9 @@
 .?AV?$_Ref_count_obj_alloc3@UTimerData@RBX@@V?$Allocator@UTimerData@RBX@@@Detail@RSL@@@std@@
 .?AV?$_Ref_count_obj_alloc3@UTuple@Reflection@RBX@@V?$Allocator@UTuple@Reflection@RBX@@@Detail@RSL@@@std@@
 .?AV?$_Ref_count_obj_alloc3@UTurbulenceRandomSamples@FluidModels@RBX@@V?$Allocator@UTurbulenceRandomSamples@FluidModels@RBX@@@Detail@RSL@@@std@@
+.?AV?$_Ref_count_obj_alloc3@UUniverseRateLimitBypassLifetime@RBX@@V?$Allocator@UUniverseRateLimitBypassLifetime@RBX@@@Detail@RSL@@@std@@
 .?AV?$_Ref_count_obj_alloc3@UVaasClientFlowTelemetry@RBX@@V?$Allocator@UVaasClientFlowTelemetry@RBX@@@Detail@RSL@@@std@@
+.?AV?$_Ref_count_obj_alloc3@UValidationJobsState@?A0xf256eae2@RBX@@V?$Allocator@UValidationJobsState@?A0xf256eae2@RBX@@@Detail@RSL@@@std@@
 .?AV?$_Ref_count_obj_alloc3@UValidationTiming@RBX@@V?$Allocator@UValidationTiming@RBX@@@Detail@RSL@@@std@@
 .?AV?$_Ref_count_obj_alloc3@UVariantMessageContents@@V?$Allocator@UVariantMessageContents@@@Detail@RSL@@@std@@
 .?AV?$_Ref_count_obj_alloc3@UViewportFrameTaskPayload@EnvMapPBR@Graphics@RBX@@V?$Allocator@UViewportFrameTaskPayload@EnvMapPBR@Graphics@RBX@@@Detail@RSL@@@std@@
@@ -13927,6 +13995,7 @@
 .?AV?$_Ref_count_obj_alloc3@V?$FutureState@V?$Expected@UAdsEligibility@Ads@RBX@@UAdsEligibilityCheckFailure@23@@RSL@@@RSL@@V?$Allocator@V?$FutureState@V?$Expected@UAdsEligibility@Ads@RBX@@UAdsEligibilityCheckFailure@23@@RSL@@@RSL@@@Detail@2@@std@@
 .?AV?$_Ref_count_obj_alloc3@V?$FutureState@V?$Expected@Umonostate@std@@UInitializeSdkFailureStruct@RBX@@@RSL@@@RSL@@V?$Allocator@V?$FutureState@V?$Expected@Umonostate@std@@UInitializeSdkFailureStruct@RBX@@@RSL@@@RSL@@@Detail@2@@std@@
 .?AV?$_Ref_count_obj_alloc3@V?$FutureState@V?$Expected@Umonostate@std@@ULoadAdFailureStruct@RBX@@@RSL@@@RSL@@V?$Allocator@V?$FutureState@V?$Expected@Umonostate@std@@ULoadAdFailureStruct@RBX@@@RSL@@@RSL@@@Detail@2@@std@@
+.?AV?$_Ref_count_obj_alloc3@V?$FutureState@V?$Expected@V?$Variant@UFirstPartyVideoAd@Ads@RBX@@UUnfilledFirstPartyAdResponse@23@@RSL@@UFirstPartyAdFailure@Ads@RBX@@@RSL@@@RSL@@V?$Allocator@V?$FutureState@V?$Expected@V?$Variant@UFirstPartyVideoAd@Ads@RBX@@UUnfilledFirstPartyAdResponse@23@@RSL@@UFirstPartyAdFailure@Ads@RBX@@@RSL@@@RSL@@@Detail@2@@std@@
 .?AV?$_Ref_count_obj_alloc3@V?$FutureState@V?$Expected@V?$Variant@UGmaServeAdResponse@RBX@@UUnfilledServeAdResponse@2@@RSL@@UServeAdFailure@RBX@@@RSL@@@RSL@@V?$Allocator@V?$FutureState@V?$Expected@V?$Variant@UGmaServeAdResponse@RBX@@UUnfilledServeAdResponse@2@@RSL@@UServeAdFailure@RBX@@@RSL@@@RSL@@@Detail@2@@std@@
 .?AV?$_Ref_count_obj_alloc3@V?$FutureState@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@RSL@@V?$Allocator@V?$FutureState@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@RSL@@@Detail@2@@std@@
 .?AV?$_Ref_count_obj_alloc3@V?$FutureState@V?$optional@UConnectBlob@Voice@RBX@@@std@@@RSL@@V?$Allocator@V?$FutureState@V?$optional@UConnectBlob@Voice@RBX@@@std@@@RSL@@@Detail@2@@std@@
@@ -13967,6 +14036,7 @@
 .?AV?$_Ref_count_obj_alloc3@V?$SmallVector@USubtitleTrack@RVideo@RBX@@$01@RBX@@V?$Allocator@V?$SmallVector@USubtitleTrack@RVideo@RBX@@$01@RBX@@@Detail@RSL@@@std@@
 .?AV?$_Ref_count_obj_alloc3@V?$SphericalHarmonicInterpolator@$02$05@Solver@RBX@@V?$Allocator@V?$SphericalHarmonicInterpolator@$02$05@Solver@RBX@@@Detail@RSL@@@std@@
 .?AV?$_Ref_count_obj_alloc3@V?$Timer@$0A@@RBX@@V?$Allocator@V?$Timer@$0A@@RBX@@@Detail@RSL@@@std@@
+.?AV?$_Ref_count_obj_alloc3@V?$Vector@I@RSL@@V?$Allocator@V?$Vector@I@RSL@@@Detail@2@@std@@
 .?AV?$_Ref_count_obj_alloc3@V?$array@VPhysicalProperties@RBX@@$0CN@@std@@V?$Allocator@V?$array@VPhysicalProperties@RBX@@$0CN@@std@@@Detail@RSL@@@std@@
 .?AV?$_Ref_count_obj_alloc3@V?$basic_ifstream@DU?$char_traits@D@std@@@std@@V?$Allocator@V?$basic_ifstream@DU?$char_traits@D@std@@@std@@@Detail@RSL@@@std@@
 .?AV?$_Ref_count_obj_alloc3@V?$basic_istringstream@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@V?$Allocator@V?$basic_istringstream@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Detail@RSL@@@std@@
@@ -13979,6 +14049,7 @@
 .?AV?$_Ref_count_obj_alloc3@V?$function@$$A6AXV?$shared_ptr@$$CBUTuple@Reflection@RBX@@@std@@AEBV?$function@$$A6AXV?$shared_ptr@$$CBUTuple@Reflection@RBX@@@std@@@Z@RSL@@AEBV?$function@$$A6AXV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z@4@@Z@RSL@@V?$Allocator@V?$function@$$A6AXV?$shared_ptr@$$CBUTuple@Reflection@RBX@@@std@@AEBV?$function@$$A6AXV?$shared_ptr@$$CBUTuple@Reflection@RBX@@@std@@@Z@RSL@@AEBV?$function@$$A6AXV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z@4@@Z@RSL@@@Detail@2@@std@@
 .?AV?$_Ref_count_obj_alloc3@V?$function@$$A6AXV?$shared_ptr@$$CBVValueTable@Reflection@RBX@@@std@@@Z@RSL@@V?$Allocator@V?$function@$$A6AXV?$shared_ptr@$$CBVValueTable@Reflection@RBX@@@std@@@Z@RSL@@@Detail@2@@std@@
 .?AV?$_Ref_count_obj_alloc3@V?$map@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@VVariant@Reflection@RBX@@U?$less@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@2@V?$allocator@U?$pair@$$CBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@VVariant@Reflection@RBX@@@std@@@2@@std@@V?$Allocator@V?$map@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@VVariant@Reflection@RBX@@U?$less@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@2@V?$allocator@U?$pair@$$CBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@VVariant@Reflection@RBX@@@std@@@2@@std@@@Detail@RSL@@@std@@
+.?AV?$_Ref_count_obj_alloc3@V?$optional@VTime@RBX@@@std@@V?$Allocator@V?$optional@VTime@RBX@@@std@@@Detail@RSL@@@std@@
 .?AV?$_Ref_count_obj_alloc3@V?$safe_queue@ULoadedTexturePack@SolidTextures@Graphics@RBX@@@rbx@@V?$Allocator@V?$safe_queue@ULoadedTexturePack@SolidTextures@Graphics@RBX@@@rbx@@@Detail@RSL@@@std@@
 .?AV?$_Ref_count_obj_alloc3@V?$safe_queue@UTerrainMeshTask@RBX@@@rbx@@V?$Allocator@V?$safe_queue@UTerrainMeshTask@RBX@@@rbx@@@Detail@RSL@@@std@@
 .?AV?$_Ref_count_obj_alloc3@V?$signal@$$A6AXAEBUCrossExperienceCallParams@RBX@@@Z@rbx@@V?$Allocator@V?$signal@$$A6AXAEBUCrossExperienceCallParams@RBX@@@Z@rbx@@@Detail@RSL@@@std@@
@@ -14009,7 +14080,6 @@
 .?AV?$_Ref_count_obj_alloc3@V?$vector@IV?$allocator@I@std@@@std@@V?$Allocator@V?$vector@IV?$allocator@I@std@@@std@@@Detail@RSL@@@std@@
 .?AV?$_Ref_count_obj_alloc3@V?$vector@U?$pair@V?$shared_ptr@VInstance@RBX@@@std@@H@std@@V?$allocator@U?$pair@V?$shared_ptr@VInstance@RBX@@@std@@H@std@@@2@@std@@V?$Allocator@V?$vector@U?$pair@V?$shared_ptr@VInstance@RBX@@@std@@H@std@@V?$allocator@U?$pair@V?$shared_ptr@VInstance@RBX@@@std@@H@std@@@2@@std@@@Detail@RSL@@@std@@
 .?AV?$_Ref_count_obj_alloc3@V?$vector@UDataContainer@detail@CSG3@RBX@@V?$allocator@UDataContainer@detail@CSG3@RBX@@@std@@@std@@V?$Allocator@V?$vector@UDataContainer@detail@CSG3@RBX@@V?$allocator@UDataContainer@detail@CSG3@RBX@@@std@@@std@@@Detail@RSL@@@std@@
-.?AV?$_Ref_count_obj_alloc3@V?$vector@UHumanoidDescriptionAsset@RBX@@V?$allocator@UHumanoidDescriptionAsset@RBX@@@std@@@std@@V?$Allocator@V?$vector@UHumanoidDescriptionAsset@RBX@@V?$allocator@UHumanoidDescriptionAsset@RBX@@@std@@@std@@@Detail@RSL@@@std@@
 .?AV?$_Ref_count_obj_alloc3@V?$vector@UPreloadContentDetails@RBX@@V?$allocator@UPreloadContentDetails@RBX@@@std@@@std@@V?$Allocator@V?$vector@UPreloadContentDetails@RBX@@V?$allocator@UPreloadContentDetails@RBX@@@std@@@std@@@Detail@RSL@@@std@@
 .?AV?$_Ref_count_obj_alloc3@V?$vector@UStyleRecord@Styling@RBX@@V?$allocator@UStyleRecord@Styling@RBX@@@std@@@std@@V?$Allocator@V?$vector@UStyleRecord@Styling@RBX@@V?$allocator@UStyleRecord@Styling@RBX@@@std@@@std@@@Detail@RSL@@@std@@
 .?AV?$_Ref_count_obj_alloc3@V?$vector@V?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBUHttpTarget@RBX@@URec@BatchAssetApiState@2@@std@@@std@@@std@@@std@@V?$allocator@V?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBUHttpTarget@RBX@@URec@BatchAssetApiState@2@@std@@@std@@@std@@@std@@@2@@std@@V?$Allocator@V?$vector@V?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBUHttpTarget@RBX@@URec@BatchAssetApiState@2@@std@@@std@@@std@@@std@@V?$allocator@V?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBUHttpTarget@RBX@@URec@BatchAssetApiState@2@@std@@@std@@@std@@@std@@@2@@std@@@Detail@RSL@@@std@@
@@ -14078,7 +14148,6 @@
 .?AV?$_Ref_count_obj_alloc3@VBrowserTrackerIdTask@AppBridge@RBX@@V?$Allocator@VBrowserTrackerIdTask@AppBridge@RBX@@@Detail@RSL@@@std@@
 .?AV?$_Ref_count_obj_alloc3@VBtidChangedListener@DeferredInExperienceRbxmIxpExperiment@AppBridge@RBX@@V?$Allocator@VBtidChangedListener@DeferredInExperienceRbxmIxpExperiment@AppBridge@RBX@@@Detail@RSL@@@std@@
 .?AV?$_Ref_count_obj_alloc3@VBufferD3D11@Graphics@RBX@@V?$Allocator@VBufferD3D11@Graphics@RBX@@@Detail@RSL@@@std@@
-.?AV?$_Ref_count_obj_alloc3@VBufferGL@Graphics@RBX@@V?$Allocator@VBufferGL@Graphics@RBX@@@Detail@RSL@@@std@@
 .?AV?$_Ref_count_obj_alloc3@VBufferVulkan@Graphics@RBX@@V?$Allocator@VBufferVulkan@Graphics@RBX@@@Detail@RSL@@@std@@
 .?AV?$_Ref_count_obj_alloc3@VByteBuffIo@RVideo@RBX@@V?$Allocator@VByteBuffIo@RVideo@RBX@@@Detail@RSL@@@std@@
 .?AV?$_Ref_count_obj_alloc3@VCEvent@RBX@@V?$Allocator@VCEvent@RBX@@@Detail@RSL@@@std@@
@@ -14103,6 +14172,8 @@
 .?AV?$_Ref_count_obj_alloc3@VCheckAppVersionTask@AppBridge@RBX@@V?$Allocator@VCheckAppVersionTask@AppBridge@RBX@@@Detail@RSL@@@std@@
 .?AV?$_Ref_count_obj_alloc3@VChunkMeshShape@RBX@@V?$Allocator@VChunkMeshShape@RBX@@@Detail@RSL@@@std@@
 .?AV?$_Ref_count_obj_alloc3@VClearUnusedLuaRefsJob@ScriptContextFacets@RBX@@V?$Allocator@VClearUnusedLuaRefsJob@ScriptContextFacets@RBX@@@Detail@RSL@@@std@@
+.?AV?$_Ref_count_obj_alloc3@VClientIxpLatencyExperiment@Network@RBX@@V?$Allocator@VClientIxpLatencyExperiment@Network@RBX@@@Detail@RSL@@@std@@
+.?AV?$_Ref_count_obj_alloc3@VClientIxpLatencyListener@?A0xba24cd8c@Network@RBX@@V?$Allocator@VClientIxpLatencyListener@?A0xba24cd8c@Network@RBX@@@Detail@RSL@@@std@@
 .?AV?$_Ref_count_obj_alloc3@VClientScraperJob@TextScraper@RBX@@V?$Allocator@VClientScraperJob@TextScraper@RBX@@@Detail@RSL@@@std@@
 .?AV?$_Ref_count_obj_alloc3@VClippingDsp@Soundscape@RBX@@V?$Allocator@VClippingDsp@Soundscape@RBX@@@Detail@RSL@@@std@@
 .?AV?$_Ref_count_obj_alloc3@VCollectionMessageSlot@RBX@@V?$Allocator@VCollectionMessageSlot@RBX@@@Detail@RSL@@@std@@
@@ -14180,6 +14251,7 @@
 .?AV?$_Ref_count_obj_alloc3@VFaceAnimatorServiceImpl@RBX@@V?$Allocator@VFaceAnimatorServiceImpl@RBX@@@Detail@RSL@@@std@@
 .?AV?$_Ref_count_obj_alloc3@VFilePickerBlobResource@RBX@@V?$Allocator@VFilePickerBlobResource@RBX@@@Detail@RSL@@@std@@
 .?AV?$_Ref_count_obj_alloc3@VFireEventJob@Relay@EventBroadcast@RBX@@V?$Allocator@VFireEventJob@Relay@EventBroadcast@RBX@@@Detail@RSL@@@std@@
+.?AV?$_Ref_count_obj_alloc3@VFirstPartyInterstitialAdManager@Ads@RBX@@V?$Allocator@VFirstPartyInterstitialAdManager@Ads@RBX@@@Detail@RSL@@@std@@
 .?AV?$_Ref_count_obj_alloc3@VFixedHandler@RBX@@V?$Allocator@VFixedHandler@RBX@@@Detail@RSL@@@std@@
 .?AV?$_Ref_count_obj_alloc3@VFloatCurveStorage@RBX@@V?$Allocator@VFloatCurveStorage@RBX@@@Detail@RSL@@@std@@
 .?AV?$_Ref_count_obj_alloc3@VFlushBatch@LocalStorage@RBX@@V?$Allocator@VFlushBatch@LocalStorage@RBX@@@Detail@RSL@@@std@@
@@ -14192,7 +14264,6 @@
 .?AV?$_Ref_count_obj_alloc3@VFontFamily@Text@RBX@@V?$Allocator@VFontFamily@Text@RBX@@@Detail@RSL@@@std@@
 .?AV?$_Ref_count_obj_alloc3@VFontProvider@Text@RBX@@V?$Allocator@VFontProvider@Text@RBX@@@Detail@RSL@@@std@@
 .?AV?$_Ref_count_obj_alloc3@VFramebufferD3D11@Graphics@RBX@@V?$Allocator@VFramebufferD3D11@Graphics@RBX@@@Detail@RSL@@@std@@
-.?AV?$_Ref_count_obj_alloc3@VFramebufferGL@Graphics@RBX@@V?$Allocator@VFramebufferGL@Graphics@RBX@@@Detail@RSL@@@std@@
 .?AV?$_Ref_count_obj_alloc3@VFramebufferVulkan@Graphics@RBX@@V?$Allocator@VFramebufferVulkan@Graphics@RBX@@@Detail@RSL@@@std@@
 .?AV?$_Ref_count_obj_alloc3@VGImage@RBX@@V?$Allocator@VGImage@RBX@@@Detail@RSL@@@std@@
 .?AV?$_Ref_count_obj_alloc3@VGateDsp@Soundscape@RBX@@V?$Allocator@VGateDsp@Soundscape@RBX@@@Detail@RSL@@@std@@
@@ -14204,7 +14275,6 @@
 .?AV?$_Ref_count_obj_alloc3@VGenericTelemetryEnabledJob@RBX@@V?$Allocator@VGenericTelemetryEnabledJob@RBX@@@Detail@RSL@@@std@@
 .?AV?$_Ref_count_obj_alloc3@VGeometricDragResponder@RBX@@V?$Allocator@VGeometricDragResponder@RBX@@@Detail@RSL@@@std@@
 .?AV?$_Ref_count_obj_alloc3@VGeometryD3D11@Graphics@RBX@@V?$Allocator@VGeometryD3D11@Graphics@RBX@@@Detail@RSL@@@std@@
-.?AV?$_Ref_count_obj_alloc3@VGeometryGL@Graphics@RBX@@V?$Allocator@VGeometryGL@Graphics@RBX@@@Detail@RSL@@@std@@
 .?AV?$_Ref_count_obj_alloc3@VGeometryVulkan@Graphics@RBX@@V?$Allocator@VGeometryVulkan@Graphics@RBX@@@Detail@RSL@@@std@@
 .?AV?$_Ref_count_obj_alloc3@VGfxGui@RBX@@V?$Allocator@VGfxGui@RBX@@@Detail@RSL@@@std@@
 .?AV?$_Ref_count_obj_alloc3@VGuiRoot@RBX@@V?$Allocator@VGuiRoot@RBX@@@Detail@RSL@@@std@@
@@ -14235,6 +14305,7 @@
 .?AV?$_Ref_count_obj_alloc3@VIntHandler@RBX@@V?$Allocator@VIntHandler@RBX@@@Detail@RSL@@@std@@
 .?AV?$_Ref_count_obj_alloc3@VIntegratedAeroForceModel@Solver@RBX@@V?$Allocator@VIntegratedAeroForceModel@Solver@RBX@@@Detail@RSL@@@std@@
 .?AV?$_Ref_count_obj_alloc3@VInterpolatedAeroForceModel@Solver@RBX@@V?$Allocator@VInterpolatedAeroForceModel@Solver@RBX@@@Detail@RSL@@@std@@
+.?AV?$_Ref_count_obj_alloc3@VInterstitialAdVideoPreloadState@Ads@RBX@@V?$Allocator@VInterstitialAdVideoPreloadState@Ads@RBX@@@Detail@RSL@@@std@@
 .?AV?$_Ref_count_obj_alloc3@VIxpChangedListener@Client@Network@RBX@@V?$Allocator@VIxpChangedListener@Client@Network@RBX@@@Detail@RSL@@@std@@
 .?AV?$_Ref_count_obj_alloc3@VIxpFlagLinkedUserChangedListener@IxpFlagLinkedExperimentRegister@AppBridge@RBX@@V?$Allocator@VIxpFlagLinkedUserChangedListener@IxpFlagLinkedExperimentRegister@AppBridge@RBX@@@Detail@RSL@@@std@@
 .?AV?$_Ref_count_obj_alloc3@VIxpUserChangedListener@IxpExperimentRegister@AppBridge@RBX@@V?$Allocator@VIxpUserChangedListener@IxpExperimentRegister@AppBridge@RBX@@@Detail@RSL@@@std@@
@@ -14359,9 +14430,7 @@
 .?AV?$_Ref_count_obj_alloc3@VServerScraperJob@TextScraper@RBX@@V?$Allocator@VServerScraperJob@TextScraper@RBX@@@Detail@RSL@@@std@@
 .?AV?$_Ref_count_obj_alloc3@VServiceCall@?1??FlushRecentPlayers@MultiplayerActivityService@multiplayer_activity@services@xbox@@QEAAJ$$QEAV?$AsyncContext@V?$Result@X@services@xbox@@@56@@Z@U?$Allocator@VServiceCall@?1??FlushRecentPlayers@MultiplayerActivityService@multiplayer_activity@services@xbox@@QEAAJ$$QEAV?$AsyncContext@V?$Result@X@services@xbox@@@56@@Z@@56@@std@@
 .?AV?$_Ref_count_obj_alloc3@VShaderD3D11@Graphics@RBX@@V?$Allocator@VShaderD3D11@Graphics@RBX@@@Detail@RSL@@@std@@
-.?AV?$_Ref_count_obj_alloc3@VShaderGL@Graphics@RBX@@V?$Allocator@VShaderGL@Graphics@RBX@@@Detail@RSL@@@std@@
 .?AV?$_Ref_count_obj_alloc3@VShaderProgramD3D11@Graphics@RBX@@V?$Allocator@VShaderProgramD3D11@Graphics@RBX@@@Detail@RSL@@@std@@
-.?AV?$_Ref_count_obj_alloc3@VShaderProgramGL@Graphics@RBX@@V?$Allocator@VShaderProgramGL@Graphics@RBX@@@Detail@RSL@@@std@@
 .?AV?$_Ref_count_obj_alloc3@VShaderProgramVulkan@Graphics@RBX@@V?$Allocator@VShaderProgramVulkan@Graphics@RBX@@@Detail@RSL@@@std@@
 .?AV?$_Ref_count_obj_alloc3@VShaderVulkan@Graphics@RBX@@V?$Allocator@VShaderVulkan@Graphics@RBX@@@Detail@RSL@@@std@@
 .?AV?$_Ref_count_obj_alloc3@VSharedFmodRecording@Soundscape@RBX@@V?$Allocator@VSharedFmodRecording@Soundscape@RBX@@@Detail@RSL@@@std@@
@@ -14404,7 +14473,6 @@
 .?AV?$_Ref_count_obj_alloc3@VTextDisplay@RBX@@V?$Allocator@VTextDisplay@RBX@@@Detail@RSL@@@std@@
 .?AV?$_Ref_count_obj_alloc3@VTextScraper@RBX@@V?$Allocator@VTextScraper@RBX@@@Detail@RSL@@@std@@
 .?AV?$_Ref_count_obj_alloc3@VTextureD3D11@Graphics@RBX@@V?$Allocator@VTextureD3D11@Graphics@RBX@@@Detail@RSL@@@std@@
-.?AV?$_Ref_count_obj_alloc3@VTextureGL@Graphics@RBX@@V?$Allocator@VTextureGL@Graphics@RBX@@@Detail@RSL@@@std@@
 .?AV?$_Ref_count_obj_alloc3@VTextureProxy@Graphics@RBX@@V?$Allocator@VTextureProxy@Graphics@RBX@@@Detail@RSL@@@std@@
 .?AV?$_Ref_count_obj_alloc3@VTextureVulkan@Graphics@RBX@@V?$Allocator@VTextureVulkan@Graphics@RBX@@@Detail@RSL@@@std@@
 .?AV?$_Ref_count_obj_alloc3@VTimeCurve@RBX@@V?$Allocator@VTimeCurve@RBX@@@Detail@RSL@@@std@@
@@ -14436,7 +14504,6 @@
 .?AV?$_Ref_count_obj_alloc3@VVariant@Reflection@RBX@@V?$Allocator@VVariant@Reflection@RBX@@@Detail@RSL@@@std@@
 .?AV?$_Ref_count_obj_alloc3@VVersionHistoryCommitCoordinator@RBX@@V?$Allocator@VVersionHistoryCommitCoordinator@RBX@@@Detail@RSL@@@std@@
 .?AV?$_Ref_count_obj_alloc3@VVertexLayoutD3D11@Graphics@RBX@@V?$Allocator@VVertexLayoutD3D11@Graphics@RBX@@@Detail@RSL@@@std@@
-.?AV?$_Ref_count_obj_alloc3@VVertexLayoutGL@Graphics@RBX@@V?$Allocator@VVertexLayoutGL@Graphics@RBX@@@Detail@RSL@@@std@@
 .?AV?$_Ref_count_obj_alloc3@VVertexLayoutVulkan@Graphics@RBX@@V?$Allocator@VVertexLayoutVulkan@Graphics@RBX@@@Detail@RSL@@@std@@
 .?AV?$_Ref_count_obj_alloc3@VVideoAnalytics@RVideo@RBX@@V?$Allocator@VVideoAnalytics@RVideo@RBX@@@Detail@RSL@@@std@@
 .?AV?$_Ref_count_obj_alloc3@VVideoInputProcessor@RealTimeAnimation@RBX@@V?$Allocator@VVideoInputProcessor@RealTimeAnimation@RBX@@@Detail@RSL@@@std@@
@@ -14468,6 +14535,7 @@
 .?AV?$_Ref_count_obj_alloc3@VWinSurfaceAppLifecycleListener@RBX@@V?$Allocator@VWinSurfaceAppLifecycleListener@RBX@@@Detail@RSL@@@std@@
 .?AV?$_Ref_count_obj_alloc3@VWorldSubSet@RBX@@V?$Allocator@VWorldSubSet@RBX@@@Detail@RSL@@@std@@
 .?AV?$_Ref_count_obj_alloc3@VWrapLayeredDeformerImpl@RBX@@V?$Allocator@VWrapLayeredDeformerImpl@RBX@@@Detail@RSL@@@std@@
+.?AV?$_Ref_count_obj_alloc3@VWriter@json@RBX@@V?$Allocator@VWriter@json@RBX@@@Detail@RSL@@@std@@
 .?AV?$_Ref_count_obj_alloc3@VXboxLiveContextSettings@services@xbox@@U?$Allocator@VXboxLiveContextSettings@services@xbox@@@23@@std@@
 .?AV?$_Ref_count_obj_alloc3@VYieldFunctionState@Reflection@RBX@@V?$Allocator@VYieldFunctionState@Reflection@RBX@@@Detail@RSL@@@std@@
 .?AV?$_Ref_count_obj_alloc3@Vconnection@signals@rbx@@V?$Allocator@Vconnection@signals@rbx@@@Detail@RSL@@@std@@
@@ -14800,6 +14868,7 @@
 .?AV?$enable_shared_from_this@VISlimController@Graphics@RBX@@@std@@
 .?AV?$enable_shared_from_this@VImmersiveBrandedAdsClientImpl@Ads@RBX@@@std@@
 .?AV?$enable_shared_from_this@VImmersiveBrandedAdsServerImpl@Ads@RBX@@@std@@
+.?AV?$enable_shared_from_this@VInterstitialAdExperienceController@RBX@@@std@@
 .?AV?$enable_shared_from_this@VJob@TaskScheduler@RBX@@@std@@
 .?AV?$enable_shared_from_this@VLayoutNode@RBX@@@std@@
 .?AV?$enable_shared_from_this@VListLayoutModifier@RBX@@@std@@
@@ -14853,6 +14922,7 @@
 .?AV?$interface_implementation@VRecorderSignal@lm@@VIRecorderSignalMutable@loomai@2@@loomai@lm@@
 .?AV?$intrusive_ptr_target@UStyledProperties@Reflection@RBX@@@rbx@@
 .?AV?$iterator_buffer@PEADDVfixed_buffer_traits@detail@v8@fmt@@@detail@v8@fmt@@
+.?AV?$iterator_buffer@V?$back_insert_iterator@V?$SmallString@$0BAA@@RBX@@@std@@DUbuffer_traits@detail@v8@fmt@@@detail@v8@fmt@@
 .?AV?$iterator_buffer@V?$back_insert_iterator@V?$SmallString@$0CA@@RBX@@@std@@DUbuffer_traits@detail@v8@fmt@@@detail@v8@fmt@@
 .?AV?$iterator_buffer@V?$back_insert_iterator@V?$SmallString@$0EA@@RBX@@@std@@DUbuffer_traits@detail@v8@fmt@@@detail@v8@fmt@@
 .?AV?$iterator_buffer@V?$back_insert_iterator@V?$SmallString@$0IA@@RBX@@@std@@DUbuffer_traits@detail@v8@fmt@@@detail@v8@fmt@@
@@ -14938,6 +15008,7 @@
 .?AV?$vector@IV?$Allocator@I@Detail@RSL@@@std@@
 .?AV?$vector@NV?$Allocator@N@Detail@RSL@@@std@@
 .?AV?$vector@PEAUnghttp3_rcbuf@@V?$Allocator@PEAUnghttp3_rcbuf@@@Detail@RSL@@@std@@
+.?AV?$vector@PEAVInstance@RBX@@V?$Allocator@PEAVInstance@RBX@@@Detail@RSL@@@std@@
 .?AV?$vector@PEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@V?$Allocator@PEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Detail@RSL@@@std@@
 .?AV?$vector@PEBVBasePart@RBX@@V?$Allocator@PEBVBasePart@RBX@@@Detail@RSL@@@std@@
 .?AV?$vector@PEBVVariant@Reflection@RBX@@V?$Allocator@PEBVVariant@Reflection@RBX@@@Detail@RSL@@@std@@
@@ -14954,6 +15025,7 @@
 .?AV?$vector@UCallingManagerStateUpdate@CallingProtocolConstants@Calling@RBX@@V?$Allocator@UCallingManagerStateUpdate@CallingProtocolConstants@Calling@RBX@@@Detail@RSL@@@std@@
 .?AV?$vector@UCoalescedPointerAction@RBX@@V?$Allocator@UCoalescedPointerAction@RBX@@@Detail@RSL@@@std@@
 .?AV?$vector@UColorLUTCandidate@Graphics@RBX@@V?$Allocator@UColorLUTCandidate@Graphics@RBX@@@Detail@RSL@@@std@@
+.?AV?$vector@UCommandMatch@?A0x0d29ca0d@RBX@@V?$Allocator@UCommandMatch@?A0x0d29ca0d@RBX@@@Detail@RSL@@@std@@
 .?AV?$vector@UConnectionEvent@RbxTransport@RBX@@V?$Allocator@UConnectionEvent@RbxTransport@RBX@@@Detail@RSL@@@std@@
 .?AV?$vector@UContext@PollEventAggregator@Impl@Io@RbxTransport@RBX@@V?$Allocator@UContext@PollEventAggregator@Impl@Io@RbxTransport@RBX@@@Detail@RSL@@@std@@
 .?AV?$vector@UDatagramRecvSubscription@H3Connection@Http@RbxTransport@RBX@@V?$Allocator@UDatagramRecvSubscription@H3Connection@Http@RbxTransport@RBX@@@Detail@RSL@@@std@@
@@ -14970,6 +15042,7 @@
 .?AV?$vector@UKeyInfo@RBX@@V?$Allocator@UKeyInfo@RBX@@@Detail@RSL@@@std@@
 .?AV?$vector@ULayeredStackEntry@?A0x484427ac@RBX@@V?$Allocator@ULayeredStackEntry@?A0x484427ac@RBX@@@Detail@RSL@@@std@@
 .?AV?$vector@UMemoryCallback@PendingCallbacks@PerformanceControl@RBX@@V?$Allocator@UMemoryCallback@PendingCallbacks@PerformanceControl@RBX@@@Detail@RSL@@@std@@
+.?AV?$vector@UMetric@CdnRetryStats@RbxCdnClientImpl@AssetProvider@RBX@@V?$Allocator@UMetric@CdnRetryStats@RbxCdnClientImpl@AssetProvider@RBX@@@Detail@RSL@@@std@@
 .?AV?$vector@UMouseButtonEvent@InputRing@RBX@@V?$Allocator@UMouseButtonEvent@InputRing@RBX@@@Detail@RSL@@@std@@
 .?AV?$vector@UMouseMoveEvent@InputRing@RBX@@V?$Allocator@UMouseMoveEvent@InputRing@RBX@@@Detail@RSL@@@std@@
 .?AV?$vector@UPendingLayeredOverride@?A0x484427ac@RBX@@V?$Allocator@UPendingLayeredOverride@?A0x484427ac@RBX@@@Detail@RSL@@@std@@
@@ -15002,6 +15075,7 @@
 .?AV?$vector@V?$unique_ptr@VVideoDecoder@Video@RBX@@U?$default_delete@VVideoDecoder@Video@RBX@@@std@@@std@@V?$Allocator@V?$unique_ptr@VVideoDecoder@Video@RBX@@U?$default_delete@VVideoDecoder@Video@RBX@@@std@@@std@@@Detail@RSL@@@std@@
 .?AV?$vector@VRobloxTelemetryEvent@Telemetry@RBX@@V?$Allocator@VRobloxTelemetryEvent@Telemetry@RBX@@@Detail@RSL@@@std@@
 .?AV?$vector@VStringView@RBX@@V?$Allocator@VStringView@RBX@@@Detail@RSL@@@std@@
+.?AV?$vector@VUser@RBX@@V?$Allocator@VUser@RBX@@@Detail@RSL@@@std@@
 .?AV?$vector@VWeakEngineContextRef@RBX@@V?$Allocator@VWeakEngineContextRef@RBX@@@Detail@RSL@@@std@@
 .?AV?$vector@W4AccessoryType@RBX@@V?$Allocator@W4AccessoryType@RBX@@@Detail@RSL@@@std@@
 .?AV?$vector@_JV?$Allocator@_J@Detail@RSL@@@std@@
@@ -15213,6 +15287,7 @@
 .?AVActor@RBX@@
 .?AVActor@v1@adaptiveconfigservice@2roblox@@
 .?AVActorProp@RBX@@
+.?AVActuator@PerformanceControl@RBX@@
 .?AVAdContentLoader@Ads@RBX@@
 .?AVAdDataInterface@Ads@RBX@@
 .?AVAdGui@Ads@RBX@@
@@ -15228,7 +15303,7 @@
 .?AVAdService@Ads@RBX@@
 .?AVAdServiceProp@Ads@RBX@@
 .?AVAdaptationConstraint@webrtc@@
-.?AVAdapterMode@?A0xde08e43e@webrtc@@
+.?AVAdapterMode@?A0xfcd8089e@webrtc@@
 .?AVAdapterResource@BroadcastResourceListener@webrtc@@
 .?AVAddAnimationNode@RBX@@
 .?AVAdorn@RBX@@
@@ -15515,7 +15590,7 @@
 .?AVAudioChorus@Soundscape@RBX@@
 .?AVAudioChorusProp@Soundscape@RBX@@
 .?AVAudioCodingModule@webrtc@@
-.?AVAudioCodingModuleImpl@?A0xf7e6105f@webrtc@@
+.?AVAudioCodingModuleImpl@?A0xec5d10c6@webrtc@@
 .?AVAudioCollisionFilter@Soundscape@RBX@@
 .?AVAudioCompressor@Soundscape@RBX@@
 .?AVAudioCompressorProp@Soundscape@RBX@@
@@ -15560,7 +15635,7 @@
 .?AVAudioEmitterProp@Soundscape@RBX@@
 .?AVAudioEncoder@Video@RBX@@
 .?AVAudioEncoder@webrtc@@
-.?AVAudioEncoderCng@?A0x42b18f73@webrtc@@
+.?AVAudioEncoderCng@?A0x0fad9fc2@webrtc@@
 .?AVAudioEncoderCopyRed@webrtc@@
 .?AVAudioEncoderFactory@webrtc@@
 .?AVAudioEncoderG722Impl@webrtc@@
@@ -15709,6 +15784,7 @@
 .?AVAvatarSettingsProp@RBX@@
 .?AVAvatarTextureInfo@AvatarTextureTracker@AvatarMemoryTracking@RBX@@
 .?AVAvgCounter@webrtc@@
+.?AVAwaitMicPermissionOperation@Voice@RBX@@
 .?AVBNetTracker@lm@@
 .?AVBackendReplicatedStorage@RBX@@
 .?AVBackendReplicatedStorageProp@RBX@@
@@ -15732,7 +15808,7 @@
 .?AVBallSocketConstraintProp@Constraints@RBX@@
 .?AVBanHistoryPages@RBX@@
 .?AVBanHistoryPagesProp@RBX@@
-.?AVBandwidthEstimationId@?A0x9694bdd5@webrtc@@
+.?AVBandwidthEstimationId@?A0x2127a5e7@webrtc@@
 .?AVBandwidthQualityScaler@webrtc@@
 .?AVBandwidthQualityScalerResource@webrtc@@
 .?AVBandwidthQualityScalerUsageHandlerInterface@webrtc@@
@@ -15764,7 +15840,7 @@
 .?AVBaseWrapProp@RBX@@
 .?AVBasicAsyncDnsResolverFactory@webrtc@@
 .?AVBasicIceController@webrtc@@
-.?AVBasicIceControllerFactory@?A0xb16ce5d5@webrtc@@
+.?AVBasicIceControllerFactory@?A0xc29b9670@webrtc@@
 .?AVBasicNetworkManager@webrtc@@
 .?AVBasicPacketSocketFactory@webrtc@@
 .?AVBasicPortAllocator@webrtc@@
@@ -15842,7 +15918,7 @@
 .?AVBlockMeshProp@RBX@@
 .?AVBlockMoreParser@webm@@
 .?AVBlockProcessor@webrtc@@
-.?AVBlockProcessorImpl@?A0xd498d367@webrtc@@
+.?AVBlockProcessorImpl@?A0xcf23d3fe@webrtc@@
 .?AVBloomEffect@RBX@@
 .?AVBloomEffectProp@RBX@@
 .?AVBlurEffect@RBX@@
@@ -15877,7 +15953,6 @@
 .?AVBoolValueProp@RBX@@
 .?AVBoostWorkerThreadTaskFactory@AssetProvider@RBX@@
 .?AVBoxEmitterShapeSampler@Graphics@RBX@@
-.?AVBoxFilter@nv@@
 .?AVBoxHandleAdornment@RBX@@
 .?AVBoxHandleAdornmentProp@RBX@@
 .?AVBrickColorValue@RBX@@
@@ -15909,7 +15984,6 @@
 .?AVBufferD3D11CreateBufferError@Graphics@RBX@@
 .?AVBufferD3D11CreateShaderResourceViewError@Graphics@RBX@@
 .?AVBufferD3D11CreateUnorderedAccessViewError@Graphics@RBX@@
-.?AVBufferGL@Graphics@RBX@@
 .?AVBufferLevelFilter@webrtc@@
 .?AVBufferVulkan@Graphics@RBX@@
 .?AVBufferedReadAdapter@webrtc@@
@@ -15919,8 +15993,8 @@
 .?AVBugReporterServiceProp@RBX@@
 .?AVBuilder@?1??CustomAudioProcessing@webrtc@@YA?AV?$unique_ptr@VAudioProcessingBuilderInterface@webrtc@@U?$default_delete@VAudioProcessingBuilderInterface@webrtc@@@std@@@std@@V?$scoped_refptr@VAudioProcessing@webrtc@@@2@@Z@
 .?AVBuiltinAudioProcessingBuilder@webrtc@@
-.?AVBuiltinVideoBitrateAllocatorFactory@?A0x07cc7f2e@webrtc@@
-.?AVBuiltinVideoEncoderFactory@?A0x7d7595ec@webrtc@@
+.?AVBuiltinVideoBitrateAllocatorFactory@?A0x4ad06f9f@webrtc@@
+.?AVBuiltinVideoEncoderFactory@?A0xf4bd050c@webrtc@@
 .?AVBulletCDResultCompressed@ConvexDecomp@RBX@@
 .?AVBulletCellContact@Collision@RBX@@
 .?AVBulletContact@Collision@RBX@@
@@ -16006,6 +16080,7 @@
 .?AVCallingManagerObserver@CallingCore@RBX@@
 .?AVCallingService@RBX@@
 .?AVCallingServiceProp@RBX@@
+.?AVCallingSignalingChannelObserver@WebRTCSession@Voice@RBX@@
 .?AVCamera@RBX@@
 .?AVCameraCapture@RBX@@
 .?AVCameraCoordinateFrame@v1@engine@contentsafety@roblox@@
@@ -16013,8 +16088,8 @@
 .?AVCameraStats@v1@engine@contentsafety@roblox@@
 .?AVCameraSubject@RBX@@
 .?AVCandidate@grpc@@
-.?AVCandidateId@?A0x9694bdd5@webrtc@@
-.?AVCandidatePairId@?A0x9694bdd5@webrtc@@
+.?AVCandidateId@?A0x2127a5e7@webrtc@@
+.?AVCandidatePairId@?A0x2127a5e7@webrtc@@
 .?AVCandidatePairInterface@webrtc@@
 .?AVCanvasGroup@RBX@@
 .?AVCanvasGroupProp@RBX@@
@@ -16037,6 +16112,7 @@
 .?AVCatalogPagesProp@RBX@@
 .?AVCausalConvolution@@
 .?AVCausalConvolutionDepthWise@@
+.?AVCdnAssetsActuator@PerformanceControl@RBX@@
 .?AVCdnOnlyAssetApiState@AssetProvider@RBX@@
 .?AVCdnOnlyAssetCacheState@AssetProvider@RBX@@
 .?AVCdnOnlyAssetFailureState@AssetProvider@RBX@@
@@ -16057,17 +16133,17 @@
 .?AVChannelI@FMOD@@
 .?AVChannelInterface@webrtc@@
 .?AVChannelReal@FMOD@@
-.?AVChannelReceive@?A0x326f4290@voe@webrtc@@
+.?AVChannelReceive@?A0x3c2b4bee@voe@webrtc@@
 .?AVChannelReceiveFrameTransformerDelegate@webrtc@@
 .?AVChannelReceiveInterface@voe@webrtc@@
 .?AVChannelSelectorDsp@Soundscape@RBX@@
 .?AVChannelSelectorSoundEffect@Soundscape@RBX@@
 .?AVChannelSelectorSoundEffectProp@Soundscape@RBX@@
-.?AVChannelSend@?A0x8a1821de@voe@webrtc@@
+.?AVChannelSend@?A0x4cc2bc39@voe@webrtc@@
 .?AVChannelSendFrameTransformerDelegate@webrtc@@
 .?AVChannelSendInterface@voe@webrtc@@
 .?AVChannelSoftware@FMOD@@
-.?AVChannelStatsGatherer@?A0xe2bd0444@webrtc@@
+.?AVChannelStatsGatherer@?A0x15214f62@webrtc@@
 .?AVChannelStream@FMOD@@
 .?AVChannelTabsConfiguration@RBX@@
 .?AVChannelTabsConfigurationProp@RBX@@
@@ -16123,6 +16199,7 @@
 .?AVClientICETrickleInitializeState@Voice@RBX@@
 .?AVClientICETrickleOperation@Voice@RBX@@
 .?AVClientInfo@v1beta1@calling@rtcbackend@roblox@@
+.?AVClientIxpLatencyListener@?A0xba24cd8c@Network@RBX@@
 .?AVClientJoinInitializeState@Voice@RBX@@
 .?AVClientJoinOperation@Voice@RBX@@
 .?AVClientJoinPlaySoloState@Voice@RBX@@
@@ -16231,8 +16308,8 @@
 .?AVClip_x86@ncnn@@
 .?AVClip_x86_avx@ncnn@@
 .?AVClippingDsp@Soundscape@RBX@@
-.?AVClippingEventPredictor@?A0xee8abc8b@webrtc@@
-.?AVClippingPeakPredictor@?A0xee8abc8b@webrtc@@
+.?AVClippingEventPredictor@?A0x40fb55eb@webrtc@@
+.?AVClippingPeakPredictor@?A0x40fb55eb@webrtc@@
 .?AVClippingPredictor@webrtc@@
 .?AVClock@webrtc@@
 .?AVCloneTool@RBX@@
@@ -16257,7 +16334,7 @@
 .?AVCluster_Template@v1@adaptiveconfigservice@2roblox@@
 .?AVCodec@Video@RBX@@
 .?AVCodecLookupHelper@webrtc@@
-.?AVCodecLookupHelperForPeerConnection@?A0x11965226@webrtc@@
+.?AVCodecLookupHelperForPeerConnection@?A0xd74ccfc1@webrtc@@
 .?AVCollectICECandidatesState@Voice@RBX@@
 .?AVCollection@RBX@@
 .?AVCollectionInterface@RBX@@
@@ -16283,7 +16360,7 @@
 .?AVCompareRevisionsRequest_VarsEntry_DoNotUse@v1@adaptiveconfigservice@2roblox@@
 .?AVCompareRevisionsResponse@v1@adaptiveconfigservice@2roblox@@
 .?AVCompatibilityOptions@event@@
-.?AVComponentId@?A0x9694bdd5@webrtc@@
+.?AVComponentId@?A0x2127a5e7@webrtc@@
 .?AVCompositeMediaEngine@webrtc@@
 .?AVCompositeValueCurve@RBX@@
 .?AVCompositeValueCurveProp@RBX@@
@@ -16313,6 +16390,7 @@
 .?AVConfigurationProp@RBX@@
 .?AVConfigureServerService@RBX@@
 .?AVConfigureServerServiceProp@RBX@@
+.?AVCongestionAwareCdnPolicy@PerformanceControl@RBX@@
 .?AVCongestionControlFeedback@rtcp@webrtc@@
 .?AVCongestionControlFeedbackGenerator@webrtc@@
 .?AVConnectAwaitBootstrapAnswerState@Voice@RBX@@
@@ -16388,8 +16466,6 @@
 .?AVContext@dcsctp@@
 .?AVContextActionService@RBX@@
 .?AVContextActionServiceProp@RBX@@
-.?AVContextGL@Graphics@RBX@@
-.?AVContextGLWin32@Graphics@RBX@@
 .?AVControlNetStream@System@RbxTransport@RBX@@
 .?AVControlState@RBX@@
 .?AVControlStateProp@RBX@@
@@ -16539,6 +16615,8 @@
 .?AVCustomEventProp@RBX@@
 .?AVCustomEventReceiver@RBX@@
 .?AVCustomEventReceiverProp@RBX@@
+.?AVCustomFaceControls@RBX@@
+.?AVCustomFaceControlsProp@RBX@@
 .?AVCustomHttpPattern@api@google@@
 .?AVCustomLog@RBX@@
 .?AVCustomLogProp@RBX@@
@@ -16608,6 +16686,8 @@
 .?AVDataContextFile@GPRX@@
 .?AVDataContextMemChunks@GPRX@@
 .?AVDataModel@RBX@@
+.?AVDataModelChangeLogService@RBX@@
+.?AVDataModelChangeLogServiceProp@RBX@@
 .?AVDataModelDiff@RBX@@
 .?AVDataModelDiffProp@RBX@@
 .?AVDataModelEmptySerialize@RBX@@
@@ -16809,7 +16889,6 @@
 .?AVDeviceBattery@v1@rtc_signaling@roblox@@
 .?AVDeviceContext@Graphics@RBX@@
 .?AVDeviceContextD3D11@Graphics@RBX@@
-.?AVDeviceContextGL@Graphics@RBX@@
 .?AVDeviceContextVulkan@Graphics@RBX@@
 .?AVDeviceD3D11@Graphics@RBX@@
 .?AVDeviceD3D11Error@Graphics@RBX@@
@@ -16819,7 +16898,6 @@
 .?AVDeviceDisplayService@RBX@@
 .?AVDeviceDisplayServiceProp@RBX@@
 .?AVDeviceError@Graphics@RBX@@
-.?AVDeviceGL@Graphics@RBX@@
 .?AVDeviceIdService@RBX@@
 .?AVDeviceIdServiceProp@RBX@@
 .?AVDeviceInfo@VideoCaptureModule@webrtc@@
@@ -16867,7 +16945,6 @@
 .?AVDownMix@FMOD@@
 .?AVDownloadBandwidthTracker@RBX@@
 .?AVDownloadBuffer@TextureD3D11@Graphics@RBX@@
-.?AVDownloadBuffer@TextureGL@Graphics@RBX@@
 .?AVDownloadBuffer@TextureVulkan@Graphics@RBX@@
 .?AVDownmixConverter@webrtc@@
 .?AVDragDetector@RBX@@
@@ -16908,7 +16985,7 @@
 .?AVEchoCanceller3@webrtc@@
 .?AVEchoControl@webrtc@@
 .?AVEchoRemover@webrtc@@
-.?AVEchoRemoverImpl@?A0x29a0d0fd@webrtc@@
+.?AVEchoRemoverImpl@?A0x9753b83f@webrtc@@
 .?AVEchoSoundEffect@Soundscape@RBX@@
 .?AVEchoSoundEffectProp@Soundscape@RBX@@
 .?AVEdgeEdgePair_NEW@Collision@RBX@@
@@ -16932,8 +17009,9 @@
 .?AVEmitter@Graphics@RBX@@
 .?AVEmitterAudioNode@Soundscape@RBX@@
 .?AVEmitterShapeSampler@Graphics@RBX@@
+.?AVEmptyGameDataClient@Voice@RBX@@
 .?AVEmptyIntelligence@Pathing@Soundscape@RBX@@
-.?AVEmptyRtpPacketizer@?A0x3ab65107@webrtc@@
+.?AVEmptyRtpPacketizer@?A0x9f55417c@webrtc@@
 .?AVEmptyScene@Pathing@Soundscape@RBX@@
 .?AVEmptySingleDataModelLifeCycleListener@@
 .?AVEncodeUsageResource@webrtc@@
@@ -17009,7 +17087,7 @@
 .?AVEnumDescriptorProto@protobuf@google@@
 .?AVEnumDescriptorProto_EnumReservedRange@protobuf@google@@
 .?AVEnumOptions@protobuf@google@@
-.?AVEnumPins@?A0xa1705f55@videocapturemodule@webrtc@@
+.?AVEnumPins@?A0x1bd5bd00@videocapturemodule@webrtc@@
 .?AVEnumPropertyDescriptor@Reflection@RBX@@
 .?AVEnumValue@protobuf@google@@
 .?AVEnumValueDescriptorProto@protobuf@google@@
@@ -17170,9 +17248,6 @@
 .?AVFileCache@RbxStorage@RBX@@
 .?AVFileDescriptorProto@protobuf@google@@
 .?AVFileDescriptorSet@protobuf@google@@
-.?AVFileHeader@Etc@@
-.?AVFileHeader_Ktx@Etc@@
-.?AVFileHeader_Pkm@Etc@@
 .?AVFileIOWriteAll@?A0x0d2d8029@crashpad@@
 .?AVFileManagerService@RBX@@
 .?AVFileManagerServiceProp@RBX@@
@@ -17196,7 +17271,6 @@
 .?AVFileWriter@crashpad@@
 .?AVFileWriterInterface@crashpad@@
 .?AVFillTool@RBX@@
-.?AVFilter@nv@@
 .?AVFilterActiveSingleColliders@RBX@@
 .?AVFilterDescendantsList@RBX@@
 .?AVFilterDescendantsListLegacy@RBX@@
@@ -17278,13 +17352,13 @@
 .?AVForwardTsnChunk@dcsctp@@
 .?AVForwardTsnSupportedParameter@dcsctp@@
 .?AVFrame@RBX@@
-.?AVFrameCadenceAdapterImpl@?A0xde08e43e@webrtc@@
+.?AVFrameCadenceAdapterImpl@?A0xfcd8089e@webrtc@@
 .?AVFrameCadenceAdapterInterface@webrtc@@
 .?AVFrameCountObserver@webrtc@@
 .?AVFrameCounterDsp@Soundscape@RBX@@
 .?AVFrameDecodeScheduler@webrtc@@
-.?AVFrameDumpingDecoder@?A0x72741987@webrtc@@
-.?AVFrameDumpingEncoder@?A0x4b1a3db0@webrtc@@
+.?AVFrameDumpingDecoder@?A0x50a4f527@webrtc@@
+.?AVFrameDumpingEncoder@?A0x69cad110@webrtc@@
 .?AVFrameInstrumentationEvaluation@webrtc@@
 .?AVFrameInstrumentationEvaluationImpl@webrtc@@
 .?AVFrameInstrumentationGenerator@webrtc@@
@@ -17296,7 +17370,6 @@
 .?AVFrameTransformerHost@webrtc@@
 .?AVFramebuffer@Graphics@RBX@@
 .?AVFramebufferD3D11@Graphics@RBX@@
-.?AVFramebufferGL@Graphics@RBX@@
 .?AVFramebufferVulkan@Graphics@RBX@@
 .?AVFramesCallback@RVideo@RBX@@
 .?AVFramesCallback@Video@RBX@@
@@ -17385,7 +17458,6 @@
 .?AVGeometricDragResponder@RBX@@
 .?AVGeometry@Graphics@RBX@@
 .?AVGeometryD3D11@Graphics@RBX@@
-.?AVGeometryGL@Graphics@RBX@@
 .?AVGeometryGenerator@Graphics@RBX@@
 .?AVGeometryGeneratorBase@Graphics@RBX@@
 .?AVGeometryProp@RBX@@
@@ -17703,7 +17775,6 @@
 .?AVGetSet@?$TypedPropertyDescriptor@W4RenderQualitySetting@SavedQualitySettingEnum@Enums@RBX@@@Reflection@RBX@@
 .?AVGetSet@?$TypedPropertyDescriptor@W4RenderingCacheOptimizationMode@Enums@RBX@@@Reflection@RBX@@
 .?AVGetSet@?$TypedPropertyDescriptor@W4RenderingTestComparisonMethod@RBX@@@Reflection@RBX@@
-.?AVGetSet@?$TypedPropertyDescriptor@W4ReplicateInstanceDestroySetting@Enums@RBX@@@Reflection@RBX@@
 .?AVGetSet@?$TypedPropertyDescriptor@W4ReplicationMode@Enums@RBX@@@Reflection@RBX@@
 .?AVGetSet@?$TypedPropertyDescriptor@W4ReservedHighlightId@Enums@RBX@@@Reflection@RBX@@
 .?AVGetSet@?$TypedPropertyDescriptor@W4ReturnKeyType@ReturnKeyTypeEnum@Enums@RBX@@@Reflection@RBX@@
@@ -17746,6 +17817,7 @@
 .?AVGetSet@?$TypedPropertyDescriptor@W4TestCaseStatus@RBX@@@Reflection@RBX@@
 .?AVGetSet@?$TypedPropertyDescriptor@W4TestRunStatus@RBX@@@Reflection@RBX@@
 .?AVGetSet@?$TypedPropertyDescriptor@W4TextChannelDisplayMode@RBX@@@Reflection@RBX@@
+.?AVGetSet@?$TypedPropertyDescriptor@W4TextChatCommandMatchMode@RBX@@@Reflection@RBX@@
 .?AVGetSet@?$TypedPropertyDescriptor@W4TextChatMessageStatus@RBX@@@Reflection@RBX@@
 .?AVGetSet@?$TypedPropertyDescriptor@W4TextDirection@Text@RBX@@@Reflection@RBX@@
 .?AVGetSet@?$TypedPropertyDescriptor@W4TextInputType@TextInputTypeEnum@Enums@RBX@@@Reflection@RBX@@
@@ -17774,6 +17846,7 @@
 .?AVGetSet@?$TypedPropertyDescriptor@W4UIDragSpeedAxisMapping@Enums@RBX@@@Reflection@RBX@@
 .?AVGetSet@?$TypedPropertyDescriptor@W4UIFlexAlignment@Enums@RBX@@@Reflection@RBX@@
 .?AVGetSet@?$TypedPropertyDescriptor@W4UIFlexMode@Enums@RBX@@@Reflection@RBX@@
+.?AVGetSet@?$TypedPropertyDescriptor@W4UIInteractionMode@Enums@RBX@@@Reflection@RBX@@
 .?AVGetSet@?$TypedPropertyDescriptor@W4UsageContext@RBX@@@Reflection@RBX@@
 .?AVGetSet@?$TypedPropertyDescriptor@W4UserCFrame@UserCFrameEnum@Enums@RBX@@@Reflection@RBX@@
 .?AVGetSet@?$TypedPropertyDescriptor@W4UserIdMode@RBX@@@Reflection@RBX@@
@@ -18228,6 +18301,7 @@
 .?AVIPerformanceTelemetry@RBX@@
 .?AVIPhysicsTrackerJob@detail@DataModelChangeTracking@RBX@@
 .?AVIPinShortcutCore@RBX@@
+.?AVIPipelineSubscriber@RBX@@
 .?AVIPipelined@RBX@@
 .?AVIPitchShiftImpl@Soundscape@RBX@@
 .?AVIPlatformCloudStorage@RBX@@
@@ -18392,7 +18466,7 @@
 .?AVIdGenerator@trace@sdk@v1@opentelemetry@@
 .?AVIdParser@webm@@
 .?AVIdSerializer@Network@RBX@@
-.?AVIdWithDirection@?A0x9694bdd5@webrtc@@
+.?AVIdWithDirection@?A0x2127a5e7@webrtc@@
 .?AVIgnoreAudioNonCollidable@Soundscape@RBX@@
 .?AVIkControl@RBX@@
 .?AVImage@Gdiplus@@
@@ -18440,6 +18514,7 @@
 .?AVInputContext@RBX@@
 .?AVInputContextProp@RBX@@
 .?AVInputFormat@Video@RBX@@
+.?AVInputLatencyTelemetry@RBX@@
 .?AVInputObject@RBX@@
 .?AVInputObjectProp@RBX@@
 .?AVInputReplayService@RBX@@
@@ -18510,6 +18585,7 @@
 .?AVInterpolatedAeroForceModel@Solver@RBX@@
 .?AVIntersectOperation@RBX@@
 .?AVIntersectOperationProp@RBX@@
+.?AVInterstitialAdExperienceController@RBX@@
 .?AVInvalidMandatoryParameterCause@dcsctp@@
 .?AVInvalidStreamIdentifierCause@dcsctp@@
 .?AVInventoryPages@RBX@@
@@ -18550,7 +18626,6 @@
 .?AVJumping@HUMAN@RBX@@
 .?AVKVStore@GPRX@@
 .?AVKafkaOptions@core@eventstream@@
-.?AVKaiserFilter@nv@@
 .?AVKdTreeAttributesEncoder@draco@@
 .?AVKernel@RBX@@
 .?AVKernelJoint@RBX@@
@@ -18595,6 +18670,7 @@
 .?AVLayoutTableMajor@RBX@@
 .?AVLeaveAwaitAckState@Voice@RBX@@
 .?AVLeaveOperation@Voice@RBX@@
+.?AVLeaveReleaseFactoryState@Voice@RBX@@
 .?AVLeaveSendByeByeState@Voice@RBX@@
 .?AVLeaveTeardownState@Voice@RBX@@
 .?AVLegacyAdorn@RBX@@
@@ -18626,7 +18702,7 @@
 .?AVLibuvTcpSocket@Impl@Io@RbxTransport@RBX@@
 .?AVLibuvTimer@Impl@Io@RbxTransport@RBX@@
 .?AVLibuvUdpSocket@Impl@Io@RbxTransport@RBX@@
-.?AVLibvpxFacade@?A0xee9d697e@webrtc@@
+.?AVLibvpxFacade@?A0xc3c87419@webrtc@@
 .?AVLibvpxInterface@webrtc@@
 .?AVLibvpxVp8Decoder@webrtc@@
 .?AVLibvpxVp8Encoder@webrtc@@
@@ -18788,7 +18864,7 @@
 .?AVMechanicalJoint@RBX@@
 .?AVMechanism@RBX@@
 .?AVMechanismInterpolationParallelManager@RBX@@
-.?AVMediaBufferImpl@?A0x24238122@webrtc@@
+.?AVMediaBufferImpl@?A0xadeb11c2@webrtc@@
 .?AVMediaChannelNetworkInterface@webrtc@@
 .?AVMediaChannelUtil@webrtc@@
 .?AVMediaClock@Video@RBX@@
@@ -18796,7 +18872,7 @@
 .?AVMediaContentDescription@webrtc@@
 .?AVMediaEngineInterface@webrtc@@
 .?AVMediaFactory@webrtc@@
-.?AVMediaFactoryImpl@?A0xbfc379df@webrtc@@
+.?AVMediaFactoryImpl@?A0x2d35ab7f@webrtc@@
 .?AVMediaFoundationCodec@RVideoInternal@RBX@@
 .?AVMediaFoundationHardwareVideoEncoder@Deprecated@RVideoInternal@RBX@@
 .?AVMediaFoundationHardwareVideoEncoder@RVideoInternal@RBX@@
@@ -18820,7 +18896,7 @@
 .?AVMediaStreamInterface@webrtc@@
 .?AVMediaStreamObserver@webrtc@@
 .?AVMediaStreamTrackInterface@webrtc@@
-.?AVMediaTypesEnum@?A0xa1705f55@videocapturemodule@webrtc@@
+.?AVMediaTypesEnum@?A0x1bd5bd00@videocapturemodule@webrtc@@
 .?AVMegaClusterInstance@RBX@@
 .?AVMegaReplicator@Network@RBX@@
 .?AVMemCache@RbxStorage@RBX@@
@@ -18894,6 +18970,8 @@
 .?AVMethodDescriptorProto@protobuf@google@@
 .?AVMethodOptions@protobuf@google@@
 .?AVMfccAudioProcessor@lm@@
+.?AVMicPermissionAwaitAnswerState@Voice@RBX@@
+.?AVMicPermissionRequestState@Voice@RBX@@
 .?AVMicroProfilerService@RBX@@
 .?AVMicroProfilerServiceProp@RBX@@
 .?AVMidPhaseCollection@Collision@RBX@@
@@ -18941,7 +19019,7 @@
 .?AVMomentsServiceProp@RBX@@
 .?AVMonoMixDsp@Soundscape@RBX@@
 .?AVMonoVad@VoiceActivityDetectorWrapper@webrtc@@
-.?AVMonoVadImpl@?A0xaad574b7@webrtc@@
+.?AVMonoVadImpl@?A0x52ada6c5@webrtc@@
 .?AVMonotonicArena@RSL@@
 .?AVMotor6D@RBX@@
 .?AVMotor6DJoint@RBX@@
@@ -18991,7 +19069,15 @@
 .?AVNativeAppPlatformQoSEmergencyHandler@RBX@@
 .?AVNavigationContext@RBX@@
 .?AVNavigationContext@Require@Luau@@
+.?AVNavigationGenerator@RBX@@
+.?AVNavigationGeneratorProp@RBX@@
+.?AVNavigationLink@RBX@@
+.?AVNavigationLinkProp@RBX@@
+.?AVNavigationModifier@RBX@@
+.?AVNavigationModifierProp@RBX@@
 .?AVNavigationService@RBX@@
+.?AVNavigationServiceProp@RBX@@
+.?AVNavigationServiceV2@RBX@@
 .?AVNearendDetector@webrtc@@
 .?AVNegateOperation@RBX@@
 .?AVNegateOperationProp@RBX@@
@@ -19014,6 +19100,7 @@
 .?AVNetworkDisconnectCleanupJob@Network@RBX@@
 .?AVNetworkEmulationFactory@Impl@Io@RbxTransport@RBX@@
 .?AVNetworkEmulationUdpSocket@Impl@Io@RbxTransport@RBX@@
+.?AVNetworkGovernorPolicy@PerformanceControl@RBX@@
 .?AVNetworkInterface@Network@RBX@@
 .?AVNetworkJoinProcessorJob@Network@RBX@@
 .?AVNetworkLinkRtcpObserver@webrtc@@
@@ -19041,7 +19128,7 @@
 .?AVNoDeDupeWorkflowCollection@AssetProvider@RBX@@
 .?AVNoUserDataCause@dcsctp@@
 .?AVNoise@RBX@@
-.?AVNoiseFloorEstimator@?A0xe515f3c0@webrtc@@
+.?AVNoiseFloorEstimator@?A0x057c3141@webrtc@@
 .?AVNoiseLevelEstimator@webrtc@@
 .?AVNoiseProp@RBX@@
 .?AVNonBlockingFmodSoundLoader@Soundscape@RBX@@
@@ -19163,7 +19250,7 @@
 .?AVOutputRateCalculator@webrtc@@
 .?AVOutputSoftware@FMOD@@
 .?AVOverAnimationNode@RBX@@
-.?AVOverdoseInjector@?A0x8b900f40@webrtc@@
+.?AVOverdoseInjector@?A0x2d5faf54@webrtc@@
 .?AVOveruseFrameDetector@webrtc@@
 .?AVOveruseFrameDetectorObserverInterface@webrtc@@
 .?AVOwner@core@eventstream@@
@@ -19254,7 +19341,7 @@
 .?AVPartyEmulatorService@RBX@@
 .?AVPartyEmulatorServiceProp@RBX@@
 .?AVPassThroughProcessor@GPRX@@
-.?AVPassthroughAdapterMode@?A0xde08e43e@webrtc@@
+.?AVPassthroughAdapterMode@?A0xfcd8089e@webrtc@@
 .?AVPassthroughAudioDecoderFactory@?A0xc602577b@Webrtc@RVideo@RBX@@
 .?AVPassthroughAudioEncoderFactory@?A0xc602577b@Webrtc@RVideo@RBX@@
 .?AVPassthroughAudioSource@?A0xc602577b@Webrtc@RVideo@RBX@@
@@ -19552,7 +19639,7 @@
 .?AVProximityPromptService@RBX@@
 .?AVProximityPromptServiceProp@RBX@@
 .?AVProxyConnection@webrtc@@
-.?AVProxySink@?A0xc6ea8c8d@webrtc@@
+.?AVProxySink@?A0x005f9e8b@webrtc@@
 .?AVProxySink@RtpStreamReceiverController@webrtc@@
 .?AVPseudoStyleQueryState@RBX@@
 .?AVPsfb@rtcp@webrtc@@
@@ -19577,6 +19664,8 @@
 .?AVQuantize_x86_avx@ncnn@@
 .?AVQueryShape@StreamingSpatialQuery@RBX@@
 .?AVQueryShapeIterator@StreamingSpatialQuery@RBX@@
+.?AVQueueMessage@RBX@@
+.?AVQueueMessageProp@RBX@@
 .?AVQueueService@RBX@@
 .?AVQueueServiceProp@RBX@@
 .?AVQuicBaseConnection@Detail@Protocol@RbxTransport@RBX@@
@@ -19724,7 +19813,6 @@
 .?AVReduction_final@ncnn@@
 .?AVRef@v1@adaptiveconfigservice@2roblox@@
 .?AVRefCountInterface@webrtc@@
-.?AVRefCounted@nv@@
 .?AVRefCountedBase@webrtc@@
 .?AVRefPropertyDescriptor@Reflection@RBX@@
 .?AVReferencePropertyChangedItem@Replicator@Network@RBX@@
@@ -19749,7 +19837,7 @@
 .?AVRemoteDebuggerServerProp@Scripting@RBX@@
 .?AVRemoteEstimate@rtcp@webrtc@@
 .?AVRemoteEstimateSerializer@rtcp@webrtc@@
-.?AVRemoteEstimateSerializerImpl@?A0x56e71be3@rtcp@webrtc@@
+.?AVRemoteEstimateSerializerImpl@?A0xb68ed962@rtcp@webrtc@@
 .?AVRemoteEvent@RBX@@
 .?AVRemoteEventProp@RBX@@
 .?AVRemoteFunction@RBX@@
@@ -19757,9 +19845,9 @@
 .?AVRemoteLogsCapability@TeamTestCoordinator@RBX@@
 .?AVRemoteLogsProvider@TeamTestCoordinator@RBX@@
 .?AVRenderDelayBuffer@webrtc@@
-.?AVRenderDelayBufferImpl@?A0x52541e90@webrtc@@
+.?AVRenderDelayBufferImpl@?A0x1f480e21@webrtc@@
 .?AVRenderDelayController@webrtc@@
-.?AVRenderDelayControllerImpl@?A0x4d06bb62@webrtc@@
+.?AVRenderDelayControllerImpl@?A0x1af4519d@webrtc@@
 .?AVRenderEntity@Graphics@RBX@@
 .?AVRenderJob@SurfaceController@@
 .?AVRenderNode@Graphics@RBX@@
@@ -19873,7 +19961,6 @@
 .?AVRobloxEtcMultithreadedRunner@PBRSynth@@
 .?AVRobloxInputDispatchJob@RBX@@
 .?AVRobloxInputListener@@
-.?AVRobloxNVTTMultithreadedRunner@PBRSynth@@
 .?AVRobloxPluginGuiService@RBX@@
 .?AVRobloxPluginGuiServiceProp@RBX@@
 .?AVRobloxReplicatedStorage@RBX@@
@@ -19991,7 +20078,7 @@
 .?AVRtpOptions@v1@rtc_signaling@roblox@@
 .?AVRtpPacketPacer@webrtc@@
 .?AVRtpPacketSender@webrtc@@
-.?AVRtpPacketSenderProxy@?A0x8a1821de@voe@webrtc@@
+.?AVRtpPacketSenderProxy@?A0x4cc2bc39@voe@webrtc@@
 .?AVRtpPacketSinkInterface@webrtc@@
 .?AVRtpPacketizer@webrtc@@
 .?AVRtpPacketizerAv1@webrtc@@
@@ -20087,7 +20174,7 @@
 .?AVSandwichSelector@RVideo@RBX@@
 .?AVSatPolyPolyContact@Collision@RBX@@
 .?AVSaturationProtector@webrtc@@
-.?AVSaturationProtectorImpl@?A0xdec970e0@webrtc@@
+.?AVSaturationProtectorImpl@?A0x62e2efea@webrtc@@
 .?AVScalabilityStructureFullSvc@webrtc@@
 .?AVScalabilityStructureKeySvc@webrtc@@
 .?AVScalabilityStructureL1T2@webrtc@@
@@ -20195,7 +20282,7 @@
 .?AVSeated@HUMAN@RBX@@
 .?AVSection@v1@adaptiveconfigservice@2roblox@@
 .?AVSection_Elem@v1@adaptiveconfigservice@2roblox@@
-.?AVSecureRandomGenerator@?A0x89b234d5@webrtc@@
+.?AVSecureRandomGenerator@?A0x3e012ce7@webrtc@@
 .?AVSecurityChannelJob@Network@RBX@@
 .?AVSeekHeadParser@webm@@
 .?AVSeekParser@webm@@
@@ -20233,8 +20320,8 @@
 .?AVSendOptimizedBatchRequest_SubBatch@v1@experiencesignalsingest@2roblox@@
 .?AVSendOptimizedBatchResponse@v1@experiencesignalsingest@2roblox@@
 .?AVSendPacketObserver@webrtc@@
-.?AVSendProcessingUsage1@?A0x8b900f40@webrtc@@
-.?AVSendProcessingUsage2@?A0x8b900f40@webrtc@@
+.?AVSendProcessingUsage1@?A0x2d5faf54@webrtc@@
+.?AVSendProcessingUsage2@?A0x2d5faf54@webrtc@@
 .?AVSendQueue@dcsctp@@
 .?AVSendStatisticsProxy@webrtc@@
 .?AVSendStatsJob@Replicator@Network@RBX@@
@@ -20300,6 +20387,7 @@
 .?AVSessionCaptureAudioProcessing@Voice@RBX@@
 .?AVSessionCheckService@RBX@@
 .?AVSessionCheckServiceProp@RBX@@
+.?AVSessionComposedLocalSdpObserver@?A0x2e96d8eb@Voice@RBX@@
 .?AVSessionCreateSdpObserver@?A0x2e96d8eb@Voice@RBX@@
 .?AVSessionCrypto@Security@RBX@@
 .?AVSessionDataChannelObserver@WebRTCSession@Voice@RBX@@
@@ -20344,11 +20432,9 @@
 .?AVSfuInfo@v1beta1@calling@rtcbackend@roblox@@
 .?AVShader@Graphics@RBX@@
 .?AVShaderD3D11@Graphics@RBX@@
-.?AVShaderGL@Graphics@RBX@@
 .?AVShaderManager@Graphics@RBX@@
 .?AVShaderProgram@Graphics@RBX@@
 .?AVShaderProgramD3D11@Graphics@RBX@@
-.?AVShaderProgramGL@Graphics@RBX@@
 .?AVShaderProgramVulkan@Graphics@RBX@@
 .?AVShaderVulkan@Graphics@RBX@@
 .?AVShadowCascadeDispatchView@Shadows@Graphics@RBX@@
@@ -20650,9 +20736,9 @@
 .?AVStopWatchReporterProp@RBX@@
 .?AVStorage@Telemetry@RBX@@
 .?AVStorageInterface@RbxStorage@RBX@@
-.?AVStorageNode@?1???$Store@$$CBVFieldTrialsView@webrtc@@@?A0x906e7b0d@webrtc@@YAXV?$unique_ptr@$$CBVFieldTrialsView@webrtc@@U?$default_delete@$$CBVFieldTrialsView@webrtc@@@std@@@std@@AEAV?$scoped_refptr@$$CBVRefCountedBase@webrtc@@@2@@Z@
-.?AVStorageNode@?1???$Store@VRtcEventLog@webrtc@@@?A0x906e7b0d@webrtc@@YAXV?$unique_ptr@VRtcEventLog@webrtc@@U?$default_delete@VRtcEventLog@webrtc@@@std@@@std@@AEAV?$scoped_refptr@$$CBVRefCountedBase@webrtc@@@2@@Z@
-.?AVStorageNode@?1???$Store@VTaskQueueFactory@webrtc@@@?A0x906e7b0d@webrtc@@YAXV?$unique_ptr@VTaskQueueFactory@webrtc@@U?$default_delete@VTaskQueueFactory@webrtc@@@std@@@std@@AEAV?$scoped_refptr@$$CBVRefCountedBase@webrtc@@@2@@Z@
+.?AVStorageNode@?1???$Store@$$CBVFieldTrialsView@webrtc@@@?A0x571c30a9@webrtc@@YAXV?$unique_ptr@$$CBVFieldTrialsView@webrtc@@U?$default_delete@$$CBVFieldTrialsView@webrtc@@@std@@@std@@AEAV?$scoped_refptr@$$CBVRefCountedBase@webrtc@@@2@@Z@
+.?AVStorageNode@?1???$Store@VRtcEventLog@webrtc@@@?A0x571c30a9@webrtc@@YAXV?$unique_ptr@VRtcEventLog@webrtc@@U?$default_delete@VRtcEventLog@webrtc@@@std@@@std@@AEAV?$scoped_refptr@$$CBVRefCountedBase@webrtc@@@2@@Z@
+.?AVStorageNode@?1???$Store@VTaskQueueFactory@webrtc@@@?A0x571c30a9@webrtc@@YAXV?$unique_ptr@VTaskQueueFactory@webrtc@@U?$default_delete@VTaskQueueFactory@webrtc@@@std@@@std@@AEAV?$scoped_refptr@$$CBVRefCountedBase@webrtc@@@2@@Z@
 .?AVStorageStatsReporter@RbxStorage@RBX@@
 .?AVStratusInputInterceptor@RBX@@
 .?AVStream@FMOD@@
@@ -20885,8 +20971,8 @@
 .?AVTaskQueueImpl@RBX@@
 .?AVTaskQueuePacedSender@webrtc@@
 .?AVTaskQueueTimeout@TaskQueueTimeoutFactory@dcsctp@@
-.?AVTaskQueueWin@?A0x00730938@webrtc@@
-.?AVTaskQueueWinFactory@?A0x00730938@webrtc@@
+.?AVTaskQueueWin@?A0xc813eba0@webrtc@@
+.?AVTaskQueueWinFactory@?A0xc813eba0@webrtc@@
 .?AVTaskSchedulerProbe@RBX@@
 .?AVTaskSchedulerProp@RBX@@
 .?AVTaskSchedulerSettings@RBX@@
@@ -21000,7 +21086,6 @@
 .?AVTextureCompositor@Graphics@RBX@@
 .?AVTextureD3D11@Graphics@RBX@@
 .?AVTextureDownloadBuffer@Graphics@RBX@@
-.?AVTextureGL@Graphics@RBX@@
 .?AVTextureProp@RBX@@
 .?AVTextureProxy@Graphics@RBX@@
 .?AVTextureProxyBase@RBX@@
@@ -21118,7 +21203,6 @@
 .?AVTremoloSoundEffect@Soundscape@RBX@@
 .?AVTremoloSoundEffectProp@Soundscape@RBX@@
 .?AVTrendlineEstimator@webrtc@@
-.?AVTriangleFilter@nv@@
 .?AVTriangleMesh@RBX@@
 .?AVTriangleMeshPart@RBX@@
 .?AVTriangleMeshPartProp@RBX@@
@@ -21146,8 +21230,8 @@
 .?AVType@protobuf@google@@
 .?AVTypeHandler@AP4_AtomFactory@@
 .?AVTypeLengthValue@Rupp@RBX@@
-.?AVTypedId@?A0x9694bdd5@webrtc@@
-.?AVTypedIntId@?A0x9694bdd5@webrtc@@
+.?AVTypedId@?A0x2127a5e7@webrtc@@
+.?AVTypedIntId@?A0x2127a5e7@webrtc@@
 .?AVTypedMemItem@Stats@RBX@@
 .?AVTypedPercentItem@Stats@RBX@@
 .?AVTypesetter@RBX@@
@@ -21301,9 +21385,9 @@
 .?AVVCMReceiveCallback@webrtc@@
 .?AVVRService@RBX@@
 .?AVVRServiceProp@RBX@@
-.?AVVSyncEncodeAdapterMode@?A0xde08e43e@webrtc@@
+.?AVVSyncEncodeAdapterMode@?A0xfcd8089e@webrtc@@
 .?AVVad@webrtc@@
-.?AVVadImpl@?A0x22d0970b@webrtc@@
+.?AVVadImpl@?A0xbd51db03@webrtc@@
 .?AVValidateEntryRequest@v1@adaptiveconfigservice@2roblox@@
 .?AVValidateEntryResponse@v1@adaptiveconfigservice@2roblox@@
 .?AVValidationPayload@uts@utpprotocols@@
@@ -21342,7 +21426,6 @@
 .?AVVertexDeformerBase@RBX@@
 .?AVVertexLayout@Graphics@RBX@@
 .?AVVertexLayoutD3D11@Graphics@RBX@@
-.?AVVertexLayoutGL@Graphics@RBX@@
 .?AVVertexLayoutVulkan@Graphics@RBX@@
 .?AVVertexStreamer@Graphics@RBX@@
 .?AVVertexStreamerBase@Graphics@RBX@@
@@ -21373,7 +21456,7 @@
 .?AVVideoCaptureTimerJob@CaptureService@RBX@@
 .?AVVideoCaptureUpdateJob@CaptureService@RBX@@
 .?AVVideoChannelFactoryInterface@webrtc@@
-.?AVVideoChannelStatsGatherer@?A0xe2bd0444@webrtc@@
+.?AVVideoChannelStatsGatherer@?A0x15214f62@webrtc@@
 .?AVVideoChunk@uts@utpprotocols@@
 .?AVVideoClock@RBX@@
 .?AVVideoContentDescription@webrtc@@
@@ -21387,7 +21470,7 @@
 .?AVVideoDisplayProp@RBX@@
 .?AVVideoEncoder@webrtc@@
 .?AVVideoEncoderFactory@webrtc@@
-.?AVVideoEncoderSoftwareFallbackWrapper@?A0x47451539@webrtc@@
+.?AVVideoEncoderSoftwareFallbackWrapper@?A0x0effa9d5@webrtc@@
 .?AVVideoEnd@uts@utpprotocols@@
 .?AVVideoEngineInterface@webrtc@@
 .?AVVideoFecGenerator@webrtc@@
@@ -21486,7 +21569,7 @@
 .?AVVisualizationModeServiceProp@RBX@@
 .?AVVoiceActivityDetectorAdapter@?A0x0103aa8e@RBX@@
 .?AVVoiceChannelFactoryInterface@webrtc@@
-.?AVVoiceChannelStatsGatherer@?A0xe2bd0444@webrtc@@
+.?AVVoiceChannelStatsGatherer@?A0x15214f62@webrtc@@
 .?AVVoiceChatClientGameDataClientImpl@RBX@@
 .?AVVoiceChatInternal@RBX@@
 .?AVVoiceChatInternalProp@RBX@@
@@ -21539,7 +21622,7 @@
 .?AVWebRTCSession@Voice@RBX@@
 .?AVWebRTCStatic@?A0x0103aa8e@RBX@@
 .?AVWebRtcAudioSendStream@WebRtcVoiceSendChannel@webrtc@@
-.?AVWebRtcRecordableEncodedFrame@?A0xf7d3d5e7@internal@webrtc@@
+.?AVWebRtcRecordableEncodedFrame@?A0xd5033947@internal@webrtc@@
 .?AVWebRtcVideoEngine@webrtc@@
 .?AVWebRtcVideoReceiveChannel@webrtc@@
 .?AVWebRtcVideoReceiveStream@WebRtcVideoReceiveChannel@webrtc@@
@@ -21663,7 +21746,7 @@
 .?AVZeroCopyInputStream@io@protobuf@google@@
 .?AVZeroCopyOutputStream@io@protobuf@google@@
 .?AVZeroFieldsBase@internal@protobuf@google@@
-.?AVZeroHertzAdapterMode@?A0xde08e43e@webrtc@@
+.?AVZeroHertzAdapterMode@?A0xfcd8089e@webrtc@@
 .?AV_CancellationTokenRegistration@details@Concurrency@@
 .?AV_DefaultPPLTaskScheduler@details@Concurrency@@
 .?AV_ExceptionPtr_normal@?A0x68cdc296@@
@@ -21905,8 +21988,8 @@
 ?0???0DcSctpTransport@webrtc@@QEAA@AEBVEnvironment@2@PEAVThread@2@PEAVDtlsTransportInternal@2@V?$unique_ptr@VDcSctpSocketFactory@dcsctp@@U?$default_delete@VDcSctpSocketFactory@dcsctp@@@std@@@std@@@Z@
 ?0???0DcSctpTransport@webrtc@@QEAA@AEBVEnvironment@3@PEAVThread@3@PEAVDtlsTransportInternal@3@V?$unique_ptr@VDcSctpSocketFactory@dcsctp@@U?$default_delete@VDcSctpSocketFactory@dcsctp@@@std@@@std@@@Z@VTimeMs@dcsctp@@$$V@std@@
 ?0???0DcSctpTransport@webrtc@@QEAA@AEBVEnvironment@3@PEAVThread@3@PEAVDtlsTransportInternal@3@V?$unique_ptr@VDcSctpSocketFactory@dcsctp@@U?$default_delete@VDcSctpSocketFactory@dcsctp@@@std@@@std@@@Z@XV?$StrongAlias@VTimeoutTag@dcsctp@@_K@3@@std@@
-?0???0NetworkFilter@?A0x47476363@webrtc@@QEAA@V?$function@$$A6A_NPEBVNetwork@webrtc@@@Z@std@@V?$basic_string_view@DU?$char_traits@D@std@@@5@@Z@
-?0???0NetworkFilter@?A0x47476363@webrtc@@QEAA@V?$function@$$A6A_NPEBVNetwork@webrtc@@@Z@std@@V?$basic_string_view@DU?$char_traits@D@std@@@6@@Z@_NPEBVNetwork@4@@std@@
+?0???0NetworkFilter@?A0xfe8cd759@webrtc@@QEAA@V?$function@$$A6A_NPEBVNetwork@webrtc@@@Z@std@@V?$basic_string_view@DU?$char_traits@D@std@@@5@@Z@
+?0???0NetworkFilter@?A0xfe8cd759@webrtc@@QEAA@V?$function@$$A6A_NPEBVNetwork@webrtc@@@Z@std@@V?$basic_string_view@DU?$char_traits@D@std@@@6@@Z@_NPEBVNetwork@4@@std@@
 ?0???0RRSendQueue@dcsctp@@QEAA@V?$basic_string_view@DU?$char_traits@D@std@@@std@@PEAVDcSctpSocketCallbacks@2@_KV?$StrongAlias@VStreamPriorityTag@dcsctp@@G@webrtc@@2AEBUDcSctpOptions@2@@Z@
 ?0???0RRSendQueue@dcsctp@@QEAA@V?$basic_string_view@DU?$char_traits@D@std@@@std@@PEAVDcSctpSocketCallbacks@3@_KV?$StrongAlias@VStreamPriorityTag@dcsctp@@G@webrtc@@2AEBUDcSctpOptions@3@@Z@X$$V@std@@
 ?0???0ReassemblyQueue@dcsctp@@QEAA@V?$basic_string_view@DU?$char_traits@D@std@@@std@@_K_N@Z@
@@ -21983,10 +22066,10 @@
 ?1??GetOrCreateStreamInfo@RRSendQueue@dcsctp@@AEAAAEAVOutgoingStream@34@V?$StrongAlias@VStreamIDTag@dcsctp@@G@webrtc@@@Z@X$$V@std@@
 ?1??GetRemoteEstimateSerializer@rtcp@webrtc@@YAPEBVRemoteEstimateSerializer@23@XZ@
 ?1??GetRemoteEstimateSerializer@rtcp@webrtc@@YAPEBVRemoteEstimateSerializer@34@XZ@PEAVDataRate@4@PEAUNetworkStateEstimate@4@@std@@
-?1??InitFrameTransformerDelegate@ChannelReceive@?A0x326f4290@voe@webrtc@@AEAAXV?$scoped_refptr@VFrameTransformerInterface@webrtc@@@5@@Z@
-?1??InitFrameTransformerDelegate@ChannelReceive@?A0x326f4290@voe@webrtc@@AEAAXV?$scoped_refptr@VFrameTransformerInterface@webrtc@@@6@@Z@XV?$span@$$CBE$0?0@std@@AEBURTPHeader@6@VTimestamp@6@@std@@
-?1??InitFrameTransformerDelegate@ChannelSend@?A0x8a1821de@voe@webrtc@@AEAAXV?$scoped_refptr@VFrameTransformerInterface@webrtc@@@5@@Z@
-?1??InitFrameTransformerDelegate@ChannelSend@?A0x8a1821de@voe@webrtc@@AEAAXV?$scoped_refptr@VFrameTransformerInterface@webrtc@@@6@@Z@HW4AudioFrameType@6@EV?$variant@URtpTimestampWithOffset@webrtc@@URtpTimestampWithoutOffset@2@@std@@V?$span@$$CBE$0?0@std@@_JV?$span@$$CBI$0?0@std@@V?$optional@E@std@@@std@@
+?1??InitFrameTransformerDelegate@ChannelReceive@?A0x3c2b4bee@voe@webrtc@@AEAAXV?$scoped_refptr@VFrameTransformerInterface@webrtc@@@5@@Z@
+?1??InitFrameTransformerDelegate@ChannelReceive@?A0x3c2b4bee@voe@webrtc@@AEAAXV?$scoped_refptr@VFrameTransformerInterface@webrtc@@@6@@Z@XV?$span@$$CBE$0?0@std@@AEBURTPHeader@6@VTimestamp@6@@std@@
+?1??InitFrameTransformerDelegate@ChannelSend@?A0x4cc2bc39@voe@webrtc@@AEAAXV?$scoped_refptr@VFrameTransformerInterface@webrtc@@@5@@Z@
+?1??InitFrameTransformerDelegate@ChannelSend@?A0x4cc2bc39@voe@webrtc@@AEAAXV?$scoped_refptr@VFrameTransformerInterface@webrtc@@@6@@Z@HW4AudioFrameType@6@EV?$variant@URtpTimestampWithOffset@webrtc@@URtpTimestampWithoutOffset@2@@std@@V?$span@$$CBE$0?0@std@@_JV?$span@$$CBI$0?0@std@@V?$optional@E@std@@@std@@
 ?1??MaybeObfuscateAddress@Port@webrtc@@AEAA_NAEBVCandidate@3@_N@Z@
 ?1??MaybeObfuscateAddress@Port@webrtc@@AEAA_NAEBVCandidate@4@_N@Z@XAEBVIPAddress@4@V?$basic_string_view@DU?$char_traits@D@std@@@std@@@std@@
 ?1??OnPortReady@P2PTransportChannel@webrtc@@AEAAXPEAVPortAllocatorSession@3@PEAVPortInterface@3@@Z@

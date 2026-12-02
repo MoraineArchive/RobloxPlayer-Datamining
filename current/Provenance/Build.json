@@ -1,43 +1,43 @@
 {
   "hashes": {
-    "FileManifest.json": "51b294f7da02e55fad67fbcc1e30dc91eddddfbb9cb6bebe3e1512a5b67588ad",
-    "Packages.json": "1e13dc92f1fc8e0977b051c65923096a107cd5eca547fcb3e2c271cf4cb052d1",
-    "metadata.json": "5e3d83afe7be14a8db1c839705820e593ce8cfdfa0de632c3e0338fb38c24956",
-    "version.json": "847e23cebb910280cf3264508eedc917f7d943b0c81073a26c5cd4f6c86743c9"
+    "FileManifest.json": "f53b059702aae46937fb08bd943b736043555de1b0c261d8f3162ad04ac785c7",
+    "Packages.json": "216d1024e8735cd864f6f28b46e59a1a4d17c0cf3ed7f81081cbbea1e9187c68",
+    "metadata.json": "efb9045ff1b65c2b3a5bbf38336fdfbe90dd702fc77ea918f8e47c30b224d9e1",
+    "version.json": "4ed9ffa4cdca63bf9069469a09a0c52b0937703cfe6f7b6d64adf06c22b9291d"
   },
-  "id": "7df3e2e71430da9fb54ba3299aa2bf9c04d1838ea9bb9b5ec20636dfc3866312",
+  "id": "f87ecb02e7483f66362af3e3a4d6d20cbcbae65fab453f69e54e9be83c891fc2",
   "observationMode": "live",
-  "observedAt": "2026-11-17T21:39:23.999Z",
+  "observedAt": "2026-12-02T05:02:15.276Z",
   "provenance": [
     {
       "bytes": 103,
-      "sha256": "2c61ca578aa6f3f39bae26979736f3ecf4b6df0cd5c4e71ae81b48c5410641c5",
+      "sha256": "365d466b9035132ac44e611c52ca010e57256a9f4946f7e3695b60b5c0f47b46",
       "sourceType": "official",
       "sourceUrl": "https://clientsettings.roblox.com/v2/client-version/WindowsPlayer"
     },
     {
-      "buildGuid": "version-2c6fd5e09aaf4cfa",
+      "buildGuid": "version-a6be0dc9d0dd480e",
       "bytes": 1636,
-      "sha256": "b158c96a24d3be4f69c1440f850f4cdc1560493e14f2becdee94d0c381fb5684",
+      "sha256": "d10e04bbfecd3ca66263ec94dd2d4a0ec5d4c714c284338c19b3d3d83205f772",
       "sourceType": "official",
-      "sourceUrl": "https://setup.rbxcdn.com/version-2c6fd5e09aaf4cfa-rbxPkgManifest.txt"
+      "sourceUrl": "https://setup.rbxcdn.com/version-a6be0dc9d0dd480e-rbxPkgManifest.txt"
     },
     {
-      "buildGuid": "version-2c6fd5e09aaf4cfa",
+      "buildGuid": "version-a6be0dc9d0dd480e",
       "bytes": 254603,
-      "sha256": "9d68bc18ca18bfc966cd92a8d617f12a26636d14b250e498a7b4115cd82365d6",
+      "sha256": "3d07361a54a73818281be16450f7b60679b8c63edde045fdc1783b4e8f9898f6",
       "sourceType": "official",
-      "sourceUrl": "https://setup.rbxcdn.com/version-2c6fd5e09aaf4cfa-rbxManifest.txt"
+      "sourceUrl": "https://setup.rbxcdn.com/version-a6be0dc9d0dd480e-rbxManifest.txt"
     }
   ],
-  "sequence": 12,
+  "sequence": 13,
   "status": "available",
   "summary": {
     "engineRevision": 1,
-    "guid": "version-2c6fd5e09aaf4cfa",
+    "guid": "version-a6be0dc9d0dd480e",
     "manifestFiles": 2861,
     "packages": 22,
-    "version": "0.748.0.7481526"
+    "version": "0.749.0.7491426"
   },
   "surface": "Build",
   "target": "WindowsPlayer"
