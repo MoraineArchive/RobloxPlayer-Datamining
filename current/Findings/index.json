@@ -1149,11 +1149,36 @@
             "trial",
             "upsell"
           ]
+        },
+        {
+          "concepts": [
+            "profile",
+            "frames"
+          ],
+          "eventPath": "2026/12/03/05-40-03Z_datasets",
+          "evidencePath": "2026/12/03/05-40-03Z_datasets/changes.json",
+          "family": "LiveSettings",
+          "id": "262f9c271263cd35826126107765d8266ad58858dfa91e4bc9eb35d7e44b2d9e",
+          "key": "FFlagSduiOpenProfileFramesEditorSkipImpression",
+          "kind": "LiveSettings",
+          "observedAt": "2026-12-03T05:40:03.285Z",
+          "operation": "added",
+          "surface": "LiveSettings",
+          "target": "WindowsPlayer",
+          "tokens": [
+            "editor",
+            "frames",
+            "impression",
+            "open",
+            "profile",
+            "sdui",
+            "skip"
+          ]
         }
       ],
       "firstObservedAt": "2026-09-09T18:28:14.150Z",
       "id": "profile-frames",
-      "lastObservedAt": "2026-11-01T01:31:29.108Z",
+      "lastObservedAt": "2026-12-03T05:40:03.285Z",
       "lifecycle": [
         {
           "observedAt": "2026-09-09T20:03:08.940Z",
