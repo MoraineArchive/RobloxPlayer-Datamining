@@ -1,0 +1,59 @@
+{
+  "build": {
+    "engineRevision": 1,
+    "guid": "version-a6be0dc9d0dd480e",
+    "manifestFiles": 2861,
+    "packages": 22,
+    "version": "0.749.0.7491426"
+  },
+  "datasets": {
+    "LiveSettings": {
+      "current": "94a83637f1b39a8c963540eed2556ebb7018cad2d394899b989ae2a1267ec93b",
+      "files": {
+        "added": [],
+        "changed": [
+          "current.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 0
+      },
+      "previous": "4d563b4959e3afeac237bc54b4db4506a4f47bca21c83f052a16c7a2fe6a4ae4",
+      "semantic": {
+        "added": [
+          "FFlagDMCTMemoryTeardownEnabled",
+          "FFlagEnableSubTabOverride"
+        ],
+        "changed": [
+          {
+            "after": "95250fdd0a9284951698cc141b89f7745b0b4370",
+            "before": "d27a54ea43d009776ae02f98200986ad66fba46c",
+            "name": "DFStringFlagRepoGitHashDynamicString"
+          },
+          {
+            "after": "2026-12-03T10:02:55.142Z",
+            "before": "2026-12-03T04:02:24.751Z",
+            "name": "DFStringFlipTimeStampDynamicString"
+          },
+          {
+            "after": "95250fdd0a9284951698cc141b89f7745b0b4370",
+            "before": "d27a54ea43d009776ae02f98200986ad66fba46c",
+            "name": "FStringFlagRepoGitHashFastString"
+          },
+          {
+            "after": "2026-12-03T10:02:55.142Z",
+            "before": "2026-12-03T04:02:24.751Z",
+            "name": "FStringFlipTimeStampFastString"
+          }
+        ],
+        "removed": [
+          "FFlagAppIaHomeCampaignTabNewBadge_IXP",
+          "FFlagDMCTMemoryTeardownEnabled_Staged",
+          "FFlagEnableSubTabOverride_IXP"
+        ],
+        "unchanged": 26442
+      }
+    }
+  },
+  "schemaVersion": 1
+}
