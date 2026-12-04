@@ -1,0 +1,118 @@
+{
+  "build": {
+    "engineRevision": 1,
+    "guid": "version-a6be0dc9d0dd480e",
+    "manifestFiles": 2861,
+    "packages": 22,
+    "version": "0.749.0.7491426"
+  },
+  "datasets": {
+    "FastVariables": {
+      "current": "4737aa865cfd5983b71c62330b359201804b18a419adf89b8bd896a873822651",
+      "files": {
+        "added": [],
+        "changed": [
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 3
+      },
+      "previous": "56675430c648609a0948e2c49e16fa0dd33e389fde9ebcf702e3deb5af439073",
+      "semantic": {
+        "variables": {
+          "added": [],
+          "changed": [],
+          "removed": [],
+          "unchanged": 28
+        }
+      }
+    },
+    "InExperience": {
+      "current": "dbce07e7aeceec92af5f18ac5e04b902c13aea93610bc3dfe1549d6ecf78cad8",
+      "files": {
+        "added": [],
+        "changed": [
+          "instances.json",
+          "latest-asset.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 9
+      },
+      "previous": "418f3d82b10eaab4e33f63c247818a0977dbcf8022e19f0f036ec35d22c43645",
+      "semantic": {
+        "localizations": [],
+        "sources": {
+          "added": [],
+          "changed": [],
+          "removed": [],
+          "unchanged": 0
+        }
+      }
+    },
+    "LiveSettings": {
+      "current": "ff97441c908328196258a71a61a3e5ace73e24248b322b9306223f0f8e83f993",
+      "files": {
+        "added": [],
+        "changed": [
+          "current.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 0
+      },
+      "previous": "4fb176aae501873b4fdd611a716a81ccc1a0c4bba0f2de3d726fbe10c608d972",
+      "semantic": {
+        "added": [],
+        "changed": [
+          {
+            "after": "b68db78f462964ed01041a87f75d6578098f4f5f",
+            "before": "f4c5c6013dfd3b49c6e6fc353ede8c7b97e67f14",
+            "name": "DFStringFlagRepoGitHashDynamicString"
+          },
+          {
+            "after": "2026-12-04T22:56:48.985Z",
+            "before": "2026-12-04T22:37:42.631Z",
+            "name": "DFStringFlipTimeStampDynamicString"
+          },
+          {
+            "after": "b68db78f462964ed01041a87f75d6578098f4f5f",
+            "before": "f4c5c6013dfd3b49c6e6fc353ede8c7b97e67f14",
+            "name": "FStringFlagRepoGitHashFastString"
+          },
+          {
+            "after": "2026-12-04T22:56:48.985Z",
+            "before": "2026-12-04T22:37:42.631Z",
+            "name": "FStringFlipTimeStampFastString"
+          }
+        ],
+        "removed": [],
+        "unchanged": 26544
+      }
+    },
+    "UniversalApp": {
+      "current": "3d1b32b046da4f7b03e77f5f5bf484121c327841509a0af6a35bbb7c091d1607",
+      "files": {
+        "added": [],
+        "changed": [
+          "instances.json",
+          "latest-asset.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 7
+      },
+      "previous": "06db6d37fa1190f58ae8a6d3b1defeb539b9a81cae5386ab728820d61c8739a2",
+      "semantic": {
+        "localizations": [],
+        "sources": {
+          "added": [],
+          "changed": [],
+          "removed": [],
+          "unchanged": 0
+        }
+      }
+    }
+  },
+  "schemaVersion": 1
+}
