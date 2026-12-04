@@ -1,0 +1,225 @@
+{
+  "build": {
+    "engineRevision": 1,
+    "guid": "version-a6be0dc9d0dd480e",
+    "manifestFiles": 2861,
+    "packages": 22,
+    "version": "0.749.0.7491426"
+  },
+  "datasets": {
+    "LiveSettings": {
+      "current": "078a311f08235388cb12f1f35ba6a60d2daaf05fff58cb31d8c268d64c6145b3",
+      "files": {
+        "added": [],
+        "changed": [
+          "current.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 0
+      },
+      "previous": "94a83637f1b39a8c963540eed2556ebb7018cad2d394899b989ae2a1267ec93b",
+      "semantic": {
+        "added": [
+          "DFFlagFileMeshDataGeoGenHardening",
+          "DFFlagHttpSslDistrust112026",
+          "DFFlagRakNetBanOnNetworkMisbehavior",
+          "DFFlagRakNetBannedConnectionTelemetry",
+          "DFFlagRakNetMemorySubScopes",
+          "DFFlagRbxTransportReportFailedConnectReason",
+          "DFFlagRenderSolidAssetReceiveTelemetry",
+          "DFFlagReportLuauDefaultCageAllocFailures",
+          "DFFlagSimCollisionParamsSolverBodyData",
+          "DFFlagSkipSendStatsJobWhenReplicatorDetached",
+          "DFFlagSymbolsCacheFixLibunwind",
+          "DFFlagTextChatCommandChannelScoping",
+          "DFFlagTextChatCommandRecursiveDiscovery",
+          "DFIntPerformanceControlLowPowerRadiusPercent",
+          "DFIntQueueMaxMessageIdStringLength",
+          "DFIntSpawnEffectTelemetryThrottleHP",
+          "DFIntVoiceChatWebRTCDlopenFailureEventThrottleHundredthsPercent2",
+          "FFlagAESConformLimitSpawnEffects",
+          "FFlagAESRenameOutfitV4Enabled",
+          "FFlagAESSaveThumbnailCustomizationUseV4",
+          "FFlagAXSpawnEffectAnalytics",
+          "FFlagAXSpawnEffectPageContext",
+          "FFlagAXSpawnEffectPlayInMs",
+          "FFlagAXSpawnEffectPreview3",
+          "FFlagAXSpawnEffectReplacedByOutfit",
+          "FFlagAXSpawnEffectSaveRoundTrip",
+          "FFlagAXTimeoutAcknowledgementGating",
+          "FFlagAXUseUFRForTimeoutPromptInApp",
+          "FFlagAXUseUFRForTimeoutPromptInExperience",
+          "FFlagAddFromUserToIndexChanged",
+          "FFlagAllowGrayUnsupportedFeatures",
+          "FFlagBustAvatarCacheAfterSubscriptionPurchase2",
+          "FFlagChangeHistoryTextDocumentEditorSource",
+          "FFlagCloudClientScreenOrientation",
+          "FFlagEditableImageExtendedImageCombineTypes",
+          "FFlagEnableAdsRaycastFaceSupport",
+          "FFlagEnableRestyleTopBar",
+          "FFlagEnableSpawnEffectTelemetry",
+          "FFlagExpChatComposerFigmaParity_IXP",
+          "FFlagExpChatContinuousDictationIdleFade_IXP",
+          "FFlagExpChatContinuousDictationIxpExposure_IXP",
+          "FFlagExpChatContinuousListeningChatIconDot_IXP",
+          "FFlagExpChatDictationStateStore_IXP",
+          "FFlagExpChatDictationStopOnRateLimit_IXP",
+          "FFlagExpChatWhisperSetDirectChatRequester",
+          "FFlagExposeTextContentAPI2",
+          "FFlagFixCarouselScrollButtonPosition",
+          "FFlagFixSkinningLifetimeAndBugs16",
+          "FFlagFoundationBottomSheetKeepsSnapPoint",
+          "FFlagFriendsLandingRefreshKeepsFilter",
+          "FFlagGraphicsGLRemoveGLES2Paths",
+          "FFlagHeartbeatForStreamingFrametime2",
+          "FFlagLayeredClothingDeformationMapsBetaFeature",
+          "FFlagLuaAppCloudClientOfferSurvivesUnmount",
+          "FFlagLuaAppCloudClientRobloxRealityNameParam",
+          "FFlagLuaAppCollectionHeaderMenuFocusFix",
+          "FFlagLuaAppLegacyHomePersonalizedRecommendationsEntryPoint2",
+          "FFlagLuaAppRobloxRealitySurvey",
+          "FFlagLuaAppSduiPersonalizedRecommendationsEntryPoint",
+          "FFlagLuaAppSearchPersonalizedRecommendationsEntryPoint",
+          "FFlagLuaAppSentryReportIxpLayersAsFeatureFlags",
+          "FFlagLuauCageReallocRetainPages",
+          "FFlagLuauCageReallocScaledRetain",
+          "FFlagLuauDefaultCage",
+          "FFlagPeopleTabUseSwitchServerModule",
+          "FFlagPerformanceControlHarmonyMemoryBurstEnabled2",
+          "FFlagPerformanceControlHarmonyMemoryPressureCallbackEnabled",
+          "FFlagProfilePlatformSeededPymk_v3",
+          "FFlagRbxTransportClientSession",
+          "FFlagSduiConditionalPropsAppPolicyCondition",
+          "FFlagSduiEdpShowLeftNavOnConsole",
+          "FFlagSduiOpenAccountSettingsAction",
+          "FFlagSduiSearchGuidedPills",
+          "FFlagShowPartyEntrypointInSideSheet",
+          "FFlagShowRequestsInCarouselForAllUsers_v3_IXP",
+          "FFlagSideSheetFullWidthScrollView",
+          "FFlagSpawnEffectFirstTimeTooltip",
+          "FFlagUseMultipleServerIdsForSwitchServer2",
+          "FFlagUseUIOverlayForCloudPlay_Staged",
+          "FFlagVideoCaptureFixDevCallbackCaptureId",
+          "FFlagVirtualInputMouseLockGuard",
+          "FFlagVoiceFixSessionMixerDrain_Staged",
+          "FFlagVoiceFixSessionMixerSilenceLevel_Staged",
+          "FFlagWhatsNewCompleteOnOpenAction",
+          "FIntAXSpawnEffectPlayMs",
+          "FIntVoiceChatWebRTCDlopenDiagnosticsEventThrottleHundredthsPercent",
+          "FLogCallingLegClient_IXP",
+          "FStringAXPlusSpawnEffectIds",
+          "FStringLayeredClothingDeformationMapsBetaFeatureUrl"
+        ],
+        "changed": [
+          {
+            "after": "False",
+            "before": "True",
+            "name": "DFFlagPerformanceControlCutMemoryBudgetInLowPower"
+          },
+          {
+            "after": "10",
+            "before": "5",
+            "name": "DFIntCSGPublishRolloutPlacePerMillion"
+          },
+          {
+            "after": "e2ff12c1badc7dad30ccc95f73370491e047a489",
+            "before": "95250fdd0a9284951698cc141b89f7745b0b4370",
+            "name": "DFStringFlagRepoGitHashDynamicString"
+          },
+          {
+            "after": "2026-12-04T01:42:44.555Z",
+            "before": "2026-12-03T10:02:55.142Z",
+            "name": "DFStringFlipTimeStampDynamicString"
+          },
+          {
+            "after": "1;PlayerApp.HomePage.UX;Social.HomePage.OnlineFriendsMigration-1795484199587;748604014;flagbank",
+            "before": "1;Social.Friends;Social.HomePage.OnlineFriendsMigration-1795484199587;748604014;flagbank",
+            "name": "FFlagFriendsStoreSortOnlineFriendsByRank_IXP"
+          },
+          {
+            "after": "1;PlayerApp.HomePage.UX;Social.HomePage.OnlineFriendsMigration-1795484199587;748604014;flagbank",
+            "before": "1;Social.Friends;Social.HomePage.OnlineFriendsMigration-1795484199587;748604014;flagbank",
+            "name": "FFlagGameDetailsMigrateOffLegacyPresence2_IXP"
+          },
+          {
+            "after": "1;PlayerApp.HomePage.UX;Social.HomePage.OnlineFriendsMigration-1795484199587;748604014;flagbank",
+            "before": "1;Social.Friends;Social.HomePage.OnlineFriendsMigration-1795484199587;748604014;flagbank",
+            "name": "FFlagGameTileMigrateOffLegacyPresence2_IXP"
+          },
+          {
+            "after": "1;PlayerApp.HomePage.UX;Social.HomePage.OnlineFriendsMigration-1795484199587;748604014;flagbank",
+            "before": "1;Social.Friends;Social.HomePage.OnlineFriendsMigration-1795484199587;748604014;flagbank",
+            "name": "FFlagPlacesListMigrateOffLegacyPresence2_IXP"
+          },
+          {
+            "after": "False",
+            "before": "True",
+            "name": "FFlagRccRequireIsrForNetStackAdvertisement"
+          },
+          {
+            "after": "1;PlayerApp.HomePage.UX;Social.HomePage.OnlineFriendsMigration-1795484199587;748604014;flagbank",
+            "before": "1;Social.Friends;Social.HomePage.OnlineFriendsMigration-1795484199587;748604014;flagbank",
+            "name": "FFlagSduiSocialDataMigrateOffLegacyPresence2_IXP"
+          },
+          {
+            "after": "e2ff12c1badc7dad30ccc95f73370491e047a489",
+            "before": "95250fdd0a9284951698cc141b89f7745b0b4370",
+            "name": "FStringFlagRepoGitHashFastString"
+          },
+          {
+            "after": "2026-12-04T01:42:44.555Z",
+            "before": "2026-12-03T10:02:55.142Z",
+            "name": "FStringFlipTimeStampFastString"
+          },
+          {
+            "after": "HomepagePromptsHalloween2026Theme,AppThemeHalloween2026,AppThemeHalloween2026ForAll,AppIaHomeCampaignSubTab3",
+            "before": "HomepagePromptsHalloween2026Theme,AppThemeHalloween2026,AppThemeHalloween2026ForAll",
+            "name": "FStringSduiRuntimeFlagNames"
+          }
+        ],
+        "removed": [
+          "DFIntPerformanceControlLowPowerRadiusPercent_IXP",
+          "FFlagCloudClientOfferTypeApi_IXP",
+          "FFlagGCComputeIntegration2_IXP",
+          "FFlagLuaAppCloudClientPlayButtonOffer_IXP",
+          "FFlagLuaAppSduiEdpLogExposure_IXP",
+          "FFlagPerformanceControlManageComputeEnabled10_IXP",
+          "FFlagPerformanceControlPhysicsComputePrimaryEnabled_IXP",
+          "FFlagSduiEdpShowLeftNavOnConsole_IXP",
+          "FFlagUseRRServer_IXP",
+          "FFlagUseStratusServer_IXP",
+          "FStringLuaAppCloudClientPlayButtonIxpLayer_IXP"
+        ],
+        "unchanged": 26424
+      }
+    },
+    "Web": {
+      "current": "c47f5d80fd42371617c6e435fce4f204a5f305011c26a61a7099f17077db8b96",
+      "files": {
+        "added": [
+          "js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Authentication.AccountPicker.js"
+        ],
+        "changed": [
+          "assets.json",
+          "js.rbxcdn.com/page-0/CoreUtilities.js",
+          "js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.Catalog.js",
+          "js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.NotApproved.js",
+          "js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.RobloxSubscription.js",
+          "js.rbxcdn.com/page-1/AccountSwitcher.js",
+          "js.rbxcdn.com/page-1/CoreUtilities.js",
+          "js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.Catalog.js",
+          "js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.NotApproved.js",
+          "js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.RobloxSubscription.js",
+          "js.rbxcdn.com/page-1/Navigation.js",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 206
+      },
+      "previous": "2fe306d22a25739fbba98f3d3ab3898cd4dd9dbba54b62ca5fca0e97bff060a9",
+      "semantic": null
+    }
+  },
+  "schemaVersion": 1
+}
