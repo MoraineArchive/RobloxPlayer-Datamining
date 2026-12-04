@@ -1,0 +1,14 @@
+[![Moraine Roblox Datamining](https://github.com/MoraineArchive/Moraine-asset/blob/main/roblox/banner_roblox.png?raw=true)](https://github.com/MoraineArchive/Moraine-asset/blob/main/roblox/banner_roblox.png)
+
+# Findings
+
+## Avatar abilities
+
+**Classification:** correlated
+
+**First observed:** `2026-09-08T23:42:52.368Z`
+
+- Evidence removed from LiveSettings: `DFStringRbxAvatarAbilitiesStudioBeta2ContentUri_Staged` (2026/12/04/18-19-15Z_live-settings)
+- Observed in LiveSettings: `DFStringRbxAvatarAbilitiesStudioBeta2ContentUri_Staged` (2026/09/08/23-42-52Z_datasets)
+- ... and 26 more evidence records
+
