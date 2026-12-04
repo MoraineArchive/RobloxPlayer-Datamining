@@ -1,6 +1,6 @@
 {
   "hashes": {
-    "PatchRoot/CoreScripts/Assets.txt": "4d2fee257305e69ae3c3bc8a865a0155c5eb3a4894609cb58cbd8e39d7b3c333",
+    "PatchRoot/CoreScripts/Assets.txt": "5b4428ba2fe64cc448f4c46e2904794d00f0597ebcd256e62a38c44a20a43013",
     "PatchRoot/CoreScripts/CoreScriptLocalization.json": "2cc84a6a872e1d34c1ef06d4424bd238b9c40828bcca62f82cd848cb82c50b81",
     "PatchRoot/CoreScripts/CoreScriptLocalizationTrimmed.json": "c1cf0c578093019fad01b906b2190d43a915babf504d9eb0afa2813c873591a7",
     "PatchRoot/DataModelInstances/CorePackages/Packages/_Index/Resources/Resources/.luaurc.txt": "f0b3dd3cd533e9cd2446ba7555c1e66335d853c322625a0de96bf366f368ab05",
@@ -8,41 +8,41 @@
     "PatchRoot/DataModelInstances/CorePackages/Packages/_Index/SignalsExperimental/SignalsExperimental/.luaurc.txt": "f0b3dd3cd533e9cd2446ba7555c1e66335d853c322625a0de96bf366f368ab05",
     "PatchRoot/DataModelInstances/CorePackages/Packages/_Index/SignalsReact/SignalsReact/.luaurc.txt": "f0b3dd3cd533e9cd2446ba7555c1e66335d853c322625a0de96bf366f368ab05",
     "PatchRoot/DataModelInstances/CorePackages/Packages/_Index/SignalsScheduler/SignalsScheduler/.luaurc.txt": "f0b3dd3cd533e9cd2446ba7555c1e66335d853c322625a0de96bf366f368ab05",
-    "instances.json": "a0986ff71302ae075437ace7eb49f6b1d9e78a8fd9df2624518d5817e49ea895",
-    "latest-asset.json": "5c704fba974749c245169eaf36ca84e85c0cb6fbe9baf4b2237938c4f5c1ed7b",
-    "metadata.json": "f799592348df55cfc1cc811fc274a7bedd1f65b2035ed2705d0453bd4644f8e8",
-    "ota-config.json": "e3b559a769f16e28cf7fe26caf63ea0c5747dc8dbad02074a50876362b4d5300"
+    "instances.json": "ab3ed9cf46b581e2753d137dc9e0457c472d81d79f66f15cea9170405c3dfa6b",
+    "latest-asset.json": "590882047399a5f5734b5d22fa61f2d216fc3d553b5f8c83a9be5ee83256a66c",
+    "metadata.json": "ee76863ba8bb7a266575d0adea324e2f9446b13ad1e445195ba418bd5502f28e",
+    "ota-config.json": "6e068a3036178edc5bbd061253e86a57c0d65a2af35625cb8e9b9bdae818c072"
   },
-  "id": "11cfe89f09e238a7bf6e9fb5b4aeef22c34c453e73e26da0f266730ae4ba7c5e",
+  "id": "7332f7b3fc18ad5ca0f44c193cb0c4bced45733c99d2696cd6af9480ab100e6f",
   "observationMode": "live",
-  "observedAt": "2026-12-01T09:54:06.419Z",
+  "observedAt": "2026-12-04T18:06:53.369Z",
   "provenance": [
     {
-      "bytes": 43095,
+      "bytes": 42906,
       "reference": "https://devforum.roblox.com/t/extreme-memory-leak-after-being-kicked-from-tower-of-hell/3978837",
-      "sha256": "a2e9cb2614c86c1b7a9e9b2fee10e0bcf439102f53264b0330c154e398f82b47",
+      "sha256": "aa750aebe3587493624d2cb7e50b3e1d55ca5ab12dcecb8fc39a49ea6894ce36",
       "sourceType": "official",
-      "sourceUrl": "https://clientsettingscdn.roblox.com/v2/ota-version/WindowsPlayer?version=0.748.0.7481526&tag=Release&name=app-patch-in-experience"
+      "sourceUrl": "https://clientsettingscdn.roblox.com/v2/ota-version/WindowsPlayer?version=0.749.0.7491426&tag=Release&name=app-patch-in-experience"
     },
     {
-      "bytes": 18152933,
+      "bytes": 17986750,
       "derivedFrom": "InExperience.rbxm",
-      "sha256": "53d5eee72ef9380bca766c71e001b90eac6dcfb964bf718efe5e4439fa64914e",
+      "sha256": "9225faf9a3551530f7f3d857b536cda39444543a87b9d618b3defed557eaa35b",
       "sourceType": "derived-official",
-      "sourceUrl": "https://assetdelivery.roblox.com/v1/asset/?id=80471914653504&version=18240"
+      "sourceUrl": "https://assetdelivery.roblox.com/v1/asset/?id=80471914653504&version=18647"
     }
   ],
-  "sequence": 180,
+  "sequence": 181,
   "status": "partial",
   "summary": {
     "assetId": "80471914653504",
-    "assetVersion": "18240",
-    "configuredAssetVersion": "18108",
+    "assetVersion": "18647",
+    "configuredAssetVersion": "18330",
     "engineRevision": 1,
-    "instances": 43866,
+    "instances": 42774,
     "localizationFiles": 2,
     "sources": 0,
-    "unreadableScripts": 40872
+    "unreadableScripts": 39832
   },
   "surface": "InExperience",
   "target": "WindowsPlayer"

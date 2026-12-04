@@ -1,0 +1,134 @@
+{
+  "build": {
+    "engineRevision": 1,
+    "guid": "version-a6be0dc9d0dd480e",
+    "manifestFiles": 2861,
+    "packages": 22,
+    "version": "0.749.0.7491426"
+  },
+  "datasets": {
+    "FastVariables": {
+      "current": "e72957da439b706d3e47dc7f2aedaf20ed1dc0c291c0efb0b5ca806ef2a64314",
+      "files": {
+        "added": [],
+        "changed": [
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 3
+      },
+      "previous": "aa24047c67320324562bdfef802c1fd60cc39c0bb4a7277de15e2a09e2197822",
+      "semantic": {
+        "variables": {
+          "added": [],
+          "changed": [],
+          "removed": [],
+          "unchanged": 28
+        }
+      }
+    },
+    "InExperience": {
+      "current": "7332f7b3fc18ad5ca0f44c193cb0c4bced45733c99d2696cd6af9480ab100e6f",
+      "files": {
+        "added": [],
+        "changed": [
+          "PatchRoot/CoreScripts/Assets.txt",
+          "instances.json",
+          "latest-asset.json",
+          "metadata.json",
+          "ota-config.json"
+        ],
+        "removed": [],
+        "unchanged": 7
+      },
+      "previous": "11cfe89f09e238a7bf6e9fb5b4aeef22c34c453e73e26da0f266730ae4ba7c5e",
+      "semantic": {
+        "localizations": [],
+        "sources": {
+          "added": [],
+          "changed": [],
+          "removed": [],
+          "unchanged": 0
+        }
+      }
+    },
+    "LiveSettings": {
+      "current": "d280357344ca6b91979dc60d47373f4cb74c57746dba1105b4d4d9ba401f5c8b",
+      "files": {
+        "added": [],
+        "changed": [
+          "current.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 0
+      },
+      "previous": "541917f6adb150b85985bf761b3404ddc31670e5f741f62f5583aaebd8a4167f",
+      "semantic": {
+        "added": [
+          "DFFlagSimPreserveOwnerPvForInterpolation_Staged",
+          "DFStringRbxAvatarAbilitiesStudioBeta2ContentUri_Staged",
+          "FFlagAgeVerificationFocusNav_Staged",
+          "FFlagAppChatSearchFieldReleaseFocusOnConsoleKeyboard_Staged",
+          "FFlagControllerSensorDropTouchInOtherWorld_Staged",
+          "FFlagEnableGameItemDetailsSduiDev_IXP",
+          "FFlagLandingPageConsoleButtonVariants_Staged",
+          "FFlagLuaAppSduiEventDetailsSheetFocusNavigation_Staged",
+          "FFlagLuaAppVideoAutoplayPause_Staged",
+          "FStringAssistantJobRunTools_Staged",
+          "FStringCampaignNewBadgeTimestamps_Staged"
+        ],
+        "changed": [
+          {
+            "after": "635a63a334bfb525933f9d2250d652b0548a2a7c",
+            "before": "7aeaa59b38836043f29e4fa6913eaf1750529d99",
+            "name": "DFStringFlagRepoGitHashDynamicString"
+          },
+          {
+            "after": "2026-12-04T18:05:09.162Z",
+            "before": "2026-12-04T10:02:46.194Z",
+            "name": "DFStringFlipTimeStampDynamicString"
+          },
+          {
+            "after": "635a63a334bfb525933f9d2250d652b0548a2a7c",
+            "before": "7aeaa59b38836043f29e4fa6913eaf1750529d99",
+            "name": "FStringFlagRepoGitHashFastString"
+          },
+          {
+            "after": "2026-12-04T18:05:09.162Z",
+            "before": "2026-12-04T10:02:46.194Z",
+            "name": "FStringFlipTimeStampFastString"
+          }
+        ],
+        "removed": [],
+        "unchanged": 26522
+      }
+    },
+    "UniversalApp": {
+      "current": "a14a22b7ce4230e046d83bb3ec2d31d44175289600674078755a664a979e68b3",
+      "files": {
+        "added": [],
+        "changed": [
+          "PatchRoot/CoreScripts/Assets.txt",
+          "instances.json",
+          "latest-asset.json",
+          "metadata.json",
+          "ota-config.json"
+        ],
+        "removed": [],
+        "unchanged": 5
+      },
+      "previous": "19275adbcf0e24b9b854ee07b6b7123fdc25b6ec25a73d1e022b46d81d0e2292",
+      "semantic": {
+        "localizations": [],
+        "sources": {
+          "added": [],
+          "changed": [],
+          "removed": [],
+          "unchanged": 0
+        }
+      }
+    }
+  },
+  "schemaVersion": 1
+}

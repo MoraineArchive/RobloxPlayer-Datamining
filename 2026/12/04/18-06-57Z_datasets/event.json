@@ -1,0 +1,26 @@
+{
+  "archivePath": "2026/12/04/18-06-57Z_datasets",
+  "commit": {
+    "body": "InExperience files +0 ~4 -0\nUniversalApp files +0 ~4 -0\nFastVariables files +0 ~0 -0\nLiveSettings files +0 ~1 -0\nInExperience sources +0 ~0 -0\nUniversalApp sources +0 ~0 -0\nFastVariables      +0 ~0 -0\nLiveSettings       +11 ~4 -0",
+    "subject": "4 December 2026 - Datamining update"
+  },
+  "findings": {
+    "new": 0,
+    "updated": 1
+  },
+  "guid": "version-a6be0dc9d0dd480e",
+  "id": "8e80a89a861758095b64fa0e2b7e28100f9208ea3eba184a32b1daa9aea1965c",
+  "observedAt": "2026-12-04T18:06:57.615Z",
+  "product": "Player",
+  "schemaVersion": 1,
+  "surfaces": [
+    "InExperience",
+    "UniversalApp",
+    "FastVariables",
+    "LiveSettings"
+  ],
+  "target": "WindowsPlayer",
+  "type": "datasets.changed",
+  "upstreamChange": true,
+  "version": "0.749.0.7491426"
+}
