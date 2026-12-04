@@ -783,11 +783,61 @@
             "rbx",
             "uri"
           ]
+        },
+        {
+          "concepts": [
+            "avatar",
+            "abilities"
+          ],
+          "eventPath": "2026/12/04/22-46-15Z_datasets",
+          "evidencePath": "2026/12/04/22-46-15Z_datasets/changes.json",
+          "family": "LiveSettings",
+          "id": "4276f1a3ffc57fc1cf2df40cc309a7980761de12365a090459f9110588685fbe",
+          "key": "DFStringRbxAvatarAbilitiesStudioBeta2ContentUri_Staged",
+          "kind": "LiveSettings",
+          "observedAt": "2026-12-04T22:46:15.663Z",
+          "operation": "added",
+          "surface": "LiveSettings",
+          "target": "WindowsPlayer",
+          "tokens": [
+            "abilities",
+            "avatar",
+            "beta2",
+            "content",
+            "rbx",
+            "uri"
+          ]
+        },
+        {
+          "after": "rbxassetid://116306238329286",
+          "before": "rbxassetid://90046778086349",
+          "concepts": [
+            "avatar",
+            "abilities"
+          ],
+          "eventPath": "2026/12/04/22-46-15Z_datasets",
+          "evidencePath": "2026/12/04/22-46-15Z_datasets/changes.json",
+          "family": "LiveSettings",
+          "id": "82f9945b7c6c4c6530bd142dedd469b9c18f63324799d640a30b96d6f138f33a",
+          "key": "DFStringRbxAvatarAbilitiesStudioBeta2ContentUri",
+          "kind": "LiveSettings",
+          "observedAt": "2026-12-04T22:46:15.663Z",
+          "operation": "changed",
+          "surface": "LiveSettings",
+          "target": "WindowsPlayer",
+          "tokens": [
+            "abilities",
+            "avatar",
+            "beta2",
+            "content",
+            "rbx",
+            "uri"
+          ]
         }
       ],
       "firstObservedAt": "2026-09-08T23:42:52.368Z",
       "id": "avatar-abilities",
-      "lastObservedAt": "2026-12-04T18:19:15.439Z",
+      "lastObservedAt": "2026-12-04T22:46:15.663Z",
       "lifecycle": [
         {
           "observedAt": "2026-09-09T01:37:12.973Z",
@@ -810,6 +860,22 @@
           "signalIds": [
             "9cfaa4f6f841f0595ced93eff2b6d963d93c15d9aa297391393ed04104504c04",
             "c029b48d295f2e80586f159e4a2dc214b412016a7e738bc24e35a157eed11a3c"
+          ],
+          "type": "staged-to-non-staged"
+        },
+        {
+          "observedAt": "2026-12-04T22:46:15.663Z",
+          "signalIds": [
+            "82f9945b7c6c4c6530bd142dedd469b9c18f63324799d640a30b96d6f138f33a",
+            "cd1507134091730e6a89c2b1cf69aa872e3d56415444458b4783ad54008c33e2"
+          ],
+          "type": "staged-to-non-staged"
+        },
+        {
+          "observedAt": "2026-12-04T22:46:15.663Z",
+          "signalIds": [
+            "4276f1a3ffc57fc1cf2df40cc309a7980761de12365a090459f9110588685fbe",
+            "82f9945b7c6c4c6530bd142dedd469b9c18f63324799d640a30b96d6f138f33a"
           ],
           "type": "staged-to-non-staged"
         }

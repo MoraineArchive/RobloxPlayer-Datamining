@@ -1,0 +1,219 @@
+{
+  "build": {
+    "engineRevision": 1,
+    "guid": "version-a6be0dc9d0dd480e",
+    "manifestFiles": 2861,
+    "packages": 22,
+    "version": "0.749.0.7491426"
+  },
+  "datasets": {
+    "FastVariables": {
+      "current": "56675430c648609a0948e2c49e16fa0dd33e389fde9ebcf702e3deb5af439073",
+      "files": {
+        "added": [],
+        "changed": [
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 3
+      },
+      "previous": "e72957da439b706d3e47dc7f2aedaf20ed1dc0c291c0efb0b5ca806ef2a64314",
+      "semantic": {
+        "variables": {
+          "added": [],
+          "changed": [],
+          "removed": [],
+          "unchanged": 28
+        }
+      }
+    },
+    "InExperience": {
+      "current": "418f3d82b10eaab4e33f63c247818a0977dbcf8022e19f0f036ec35d22c43645",
+      "files": {
+        "added": [],
+        "changed": [
+          "PatchRoot/CoreScripts/Assets.txt",
+          "instances.json",
+          "latest-asset.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 8
+      },
+      "previous": "7332f7b3fc18ad5ca0f44c193cb0c4bced45733c99d2696cd6af9480ab100e6f",
+      "semantic": {
+        "localizations": [],
+        "sources": {
+          "added": [],
+          "changed": [],
+          "removed": [],
+          "unchanged": 0
+        }
+      }
+    },
+    "LiveSettings": {
+      "current": "4fb176aae501873b4fdd611a716a81ccc1a0c4bba0f2de3d726fbe10c608d972",
+      "files": {
+        "added": [],
+        "changed": [
+          "current.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 0
+      },
+      "previous": "b80b5e37a701d1f77d63c479ae3633d3005574d73d5753d7a975b596d46fae0f",
+      "semantic": {
+        "added": [
+          "DFFlagSimPreserveOwnerPvForInterpolation",
+          "DFFlagSimWakeOnMassUpdate",
+          "DFStringRbxAvatarAbilitiesStudioBeta2ContentUri_Staged",
+          "FFlagAgeVerificationFocusNav",
+          "FFlagAppChatSearchFieldReleaseFocusOnConsoleKeyboard",
+          "FFlagBuildExperiencePaywallBlockTelemetry",
+          "FFlagBuildExperienceTurnWorkAnimation",
+          "FFlagControllerSensorDropTouchInOtherWorld",
+          "FFlagLuaAppSduiEventDetailsSheetFocusNavigation",
+          "FFlagLuaAppVideoAutoplayFeedElection2_IXP",
+          "FFlagLuaAppVideoAutoplayPause",
+          "FFlagLuauPushStringPropertyTypedValue",
+          "FFlagMeshContentProviderFutureApi2",
+          "FFlagMomentsEndDwellWhenAppHidden",
+          "FFlagPYMKCarouselSettingsMenuEnabled",
+          "FFlagR15RetargeterRotationMapArray",
+          "FFlagSocialCarouselPlayIconSmallGlyph",
+          "FFlagTrustedFriendCandidatesSectionIxpEnabled_IXP",
+          "FFlagTrustedFriendCandidatesSection_v2_IXP",
+          "FFlagVideoMvtDecoderErrorRecovery",
+          "FStringCampaignNewBadgeTimestamps"
+        ],
+        "changed": [
+          {
+            "after": "746",
+            "before": "745",
+            "name": "DFIntJoinLimitOsx"
+          },
+          {
+            "after": "747",
+            "before": "746",
+            "name": "DFIntJoinLimitWin32x64"
+          },
+          {
+            "after": "1;Engine.Video.WinCapture;Engine.Video.Capture.60s.V2;1399775480;dev_controlled",
+            "before": "1;Engine.Video.WinCapture;Engine.Video.Capture.60s.V1;1399775480;dev_controlled",
+            "name": "DFIntVideoCaptureDefaultDurationMs_IXP"
+          },
+          {
+            "after": "f4c5c6013dfd3b49c6e6fc353ede8c7b97e67f14",
+            "before": "9616ad22e7ecba254dc0037ddfab3b10bc9f07e9",
+            "name": "DFStringFlagRepoGitHashDynamicString"
+          },
+          {
+            "after": "2026-12-04T22:37:42.631Z",
+            "before": "2026-12-04T18:18:55.844Z",
+            "name": "DFStringFlipTimeStampDynamicString"
+          },
+          {
+            "after": "rbxassetid://116306238329286",
+            "before": "rbxassetid://90046778086349",
+            "name": "DFStringRbxAvatarAbilitiesStudioBeta2ContentUri"
+          },
+          {
+            "after": "1;Engine.Video.WinCapture;Engine.Video.Capture.60s.V2;1399775480;dev_controlled",
+            "before": "1;Engine.Video.WinCapture;Engine.Video.Capture.60s.V1;1399775480;dev_controlled",
+            "name": "FIntMaxVideoCaptureDurationSeconds_IXP"
+          },
+          {
+            "after": "3840",
+            "before": "9999999",
+            "name": "FIntVideoCaptureMaxLongSide"
+          },
+          {
+            "after": "2160",
+            "before": "9999999",
+            "name": "FIntVideoCaptureMaxShortSide"
+          },
+          {
+            "after": "generate_procedural_model,generate_mesh,generate_material,generate_scene,generate_texture",
+            "before": "generate_procedural_model,generate_mesh,generate_material",
+            "name": "FStringAssistantJobRunTools"
+          },
+          {
+            "after": "f4c5c6013dfd3b49c6e6fc353ede8c7b97e67f14",
+            "before": "9616ad22e7ecba254dc0037ddfab3b10bc9f07e9",
+            "name": "FStringFlagRepoGitHashFastString"
+          },
+          {
+            "after": "2026-12-04T22:37:42.631Z",
+            "before": "2026-12-04T18:18:55.844Z",
+            "name": "FStringFlipTimeStampFastString"
+          }
+        ],
+        "removed": [
+          "DFFlagSimPreserveOwnerPvForInterpolation_Staged",
+          "FFlagAgeVerificationFocusNav_Staged",
+          "FFlagAppChatSearchFieldReleaseFocusOnConsoleKeyboard_Staged",
+          "FFlagControllerSensorDropTouchInOtherWorld_Staged",
+          "FFlagLandingPageConsoleButtonVariants_Staged",
+          "FFlagLuaAppSduiEventDetailsSheetFocusNavigation_Staged",
+          "FFlagLuaAppVideoAutoplayPause_Staged",
+          "FStringAssistantJobRunTools_Staged",
+          "FStringCampaignNewBadgeTimestamps_Staged"
+        ],
+        "unchanged": 26515
+      }
+    },
+    "UniversalApp": {
+      "current": "06db6d37fa1190f58ae8a6d3b1defeb539b9a81cae5386ab728820d61c8739a2",
+      "files": {
+        "added": [],
+        "changed": [
+          "PatchRoot/CoreScripts/Assets.txt",
+          "instances.json",
+          "latest-asset.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 6
+      },
+      "previous": "a14a22b7ce4230e046d83bb3ec2d31d44175289600674078755a664a979e68b3",
+      "semantic": {
+        "localizations": [],
+        "sources": {
+          "added": [],
+          "changed": [],
+          "removed": [],
+          "unchanged": 0
+        }
+      }
+    },
+    "Web": {
+      "current": "0bac7b99845b1d3d2531494b41cfaea95056b5566f7d9b0c75cc47107b299184",
+      "files": {
+        "added": [],
+        "changed": [
+          "assets.json",
+          "js.rbxcdn.com/page-0/Challenge.js",
+          "js.rbxcdn.com/page-0/CoreUtilities.js",
+          "js.rbxcdn.com/page-0/GameLaunch.js",
+          "js.rbxcdn.com/page-0/PresenceStatus.js",
+          "js.rbxcdn.com/page-0/ReactUtilities.js",
+          "js.rbxcdn.com/page-0/Sentry.js",
+          "js.rbxcdn.com/page-1/Challenge.js",
+          "js.rbxcdn.com/page-1/CoreUtilities.js",
+          "js.rbxcdn.com/page-1/GameLaunch.js",
+          "js.rbxcdn.com/page-1/Navigation.js",
+          "js.rbxcdn.com/page-1/PresenceStatus.js",
+          "js.rbxcdn.com/page-1/ReactUtilities.js",
+          "js.rbxcdn.com/page-1/Sentry.js",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 204
+      },
+      "previous": "c47f5d80fd42371617c6e435fce4f204a5f305011c26a61a7099f17077db8b96",
+      "semantic": null
+    }
+  },
+  "schemaVersion": 1
+}

@@ -3,11 +3,11 @@
     "combined.json": "9e8eac97146c1f4e8c7a00e5c91d6975ac2091c5bb89015cc22782bb47bfeaeb",
     "cpp.txt": "fadbf45a2aba9c52d1f585492ecd31124642c78e9fff79d1beddadd349d4f190",
     "lua.txt": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
-    "metadata.json": "98aac395909d1c17988617f5baf878f1182e8ab02280a707d1598465b13481e0"
+    "metadata.json": "78afe6dcea69babe2e13d6b2093ac0b4d6b1a922f20fcd3df168d378ce8ccc9d"
   },
-  "id": "e72957da439b706d3e47dc7f2aedaf20ed1dc0c291c0efb0b5ca806ef2a64314",
+  "id": "56675430c648609a0948e2c49e16fa0dd33e389fde9ebcf702e3deb5af439073",
   "observationMode": "live",
-  "observedAt": "2026-12-04T18:06:57.128Z",
+  "observedAt": "2026-12-04T22:46:13.402Z",
   "provenance": [
     {
       "buildGuid": "version-a6be0dc9d0dd480e",
@@ -25,11 +25,11 @@
       "sourceUrl": "https://clientsettingscdn.roblox.com/v2/ota-version/WindowsPlayer?version=0.749.0.7491426&tag=Release&name=app-patch-in-experience"
     },
     {
-      "bytes": 17986750,
+      "bytes": 18482675,
       "derivedFrom": "InExperience.rbxm",
-      "sha256": "9225faf9a3551530f7f3d857b536cda39444543a87b9d618b3defed557eaa35b",
+      "sha256": "20817a7e48e66845bafc07ae8db9e79d1b44c79fe07377889870690179b5a8a4",
       "sourceType": "derived-official",
-      "sourceUrl": "https://assetdelivery.roblox.com/v1/asset/?id=80471914653504&version=18647"
+      "sourceUrl": "https://assetdelivery.roblox.com/v1/asset/?id=80471914653504&version=18694"
     },
     {
       "bytes": 42907,
@@ -39,11 +39,11 @@
       "sourceUrl": "https://clientsettingscdn.roblox.com/v2/ota-version/WindowsPlayer?version=0.749.0.7491426&tag=Release&name=app-patch-universal-app"
     },
     {
-      "bytes": 16789822,
+      "bytes": 17071291,
       "derivedFrom": "UniversalApp.rbxm",
-      "sha256": "c05723799392c1fb36f6232dd68d8d6f1c2c7571c3d7517e93e4dce049b7bffe",
+      "sha256": "2e94c88cd801f41dcac6a3bc381def8dfe028d1c329fae31fa2abe3377d31ddf",
       "sourceType": "derived-official",
-      "sourceUrl": "https://assetdelivery.roblox.com/v1/asset/?id=118593852151835&version=18751"
+      "sourceUrl": "https://assetdelivery.roblox.com/v1/asset/?id=118593852151835&version=18798"
     },
     {
       "buildGuid": "version-a6be0dc9d0dd480e",
@@ -86,7 +86,7 @@
       "sourceUrl": "https://setup.rbxcdn.com/version-a6be0dc9d0dd480e-extracontent-translations.zip"
     }
   ],
-  "sequence": 192,
+  "sequence": 193,
   "status": "available",
   "summary": {
     "cpp": 28,
