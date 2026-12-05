@@ -1,0 +1,145 @@
+{
+  "build": {
+    "engineRevision": 1,
+    "guid": "version-a6be0dc9d0dd480e",
+    "manifestFiles": 2861,
+    "packages": 22,
+    "version": "0.749.0.7491426"
+  },
+  "datasets": {
+    "FastVariables": {
+      "current": "85e6ef9c010da8af927fc9ccde079430f19fbbd0a051148ccb31968caa6e4510",
+      "files": {
+        "added": [],
+        "changed": [
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 3
+      },
+      "previous": "4737aa865cfd5983b71c62330b359201804b18a419adf89b8bd896a873822651",
+      "semantic": {
+        "variables": {
+          "added": [],
+          "changed": [],
+          "removed": [],
+          "unchanged": 28
+        }
+      }
+    },
+    "InExperience": {
+      "current": "cabb19b3728122f653ce7499418c1bfd5c3a7bde926c949881b803d15d048f16",
+      "files": {
+        "added": [],
+        "changed": [
+          "instances.json",
+          "latest-asset.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 9
+      },
+      "previous": "dbce07e7aeceec92af5f18ac5e04b902c13aea93610bc3dfe1549d6ecf78cad8",
+      "semantic": {
+        "localizations": [],
+        "sources": {
+          "added": [],
+          "changed": [],
+          "removed": [],
+          "unchanged": 0
+        }
+      }
+    },
+    "LiveSettings": {
+      "current": "1a4f49701b56e997e50d5582dae3ac540b19576d94342dbd3edbd8a0a53f1cf7",
+      "files": {
+        "added": [],
+        "changed": [
+          "current.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 0
+      },
+      "previous": "ff97441c908328196258a71a61a3e5ace73e24248b322b9306223f0f8e83f993",
+      "semantic": {
+        "added": [
+          "FFlagIASKeepEndedTouchForFrame_Staged"
+        ],
+        "changed": [
+          {
+            "after": "0be99f1d636f41c9bddec9a66eaf28ee73ab0aa1",
+            "before": "b68db78f462964ed01041a87f75d6578098f4f5f",
+            "name": "DFStringFlagRepoGitHashDynamicString"
+          },
+          {
+            "after": "2026-12-05T00:58:43.018Z",
+            "before": "2026-12-04T22:56:48.985Z",
+            "name": "DFStringFlipTimeStampDynamicString"
+          },
+          {
+            "after": "rbxassetid://90046778086349",
+            "before": "rbxassetid://116306238329286",
+            "name": "DFStringRbxAvatarAbilitiesStudioBeta2ContentUri"
+          },
+          {
+            "after": "0be99f1d636f41c9bddec9a66eaf28ee73ab0aa1",
+            "before": "b68db78f462964ed01041a87f75d6578098f4f5f",
+            "name": "FStringFlagRepoGitHashFastString"
+          },
+          {
+            "after": "2026-12-05T00:58:43.018Z",
+            "before": "2026-12-04T22:56:48.985Z",
+            "name": "FStringFlipTimeStampFastString"
+          }
+        ],
+        "removed": [
+          "DFStringRbxAvatarAbilitiesStudioBeta2ContentUri_Staged"
+        ],
+        "unchanged": 26542
+      }
+    },
+    "UniversalApp": {
+      "current": "c1c5899f6f874b75c188ce18fe9b58f1884dc88df0e7749fea49e6f6269c8fa0",
+      "files": {
+        "added": [],
+        "changed": [
+          "instances.json",
+          "latest-asset.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 7
+      },
+      "previous": "3d1b32b046da4f7b03e77f5f5bf484121c327841509a0af6a35bbb7c091d1607",
+      "semantic": {
+        "localizations": [],
+        "sources": {
+          "added": [],
+          "changed": [],
+          "removed": [],
+          "unchanged": 0
+        }
+      }
+    },
+    "Web": {
+      "current": "3518482b35a058e5ddb16c8d8662c351857e815e9e2a60df00c0048547c696bd",
+      "files": {
+        "added": [],
+        "changed": [
+          "assets.json",
+          "js.rbxcdn.com/page-0/Polyfill.js",
+          "js.rbxcdn.com/page-0/Theme.js",
+          "js.rbxcdn.com/page-1/Polyfill.js",
+          "js.rbxcdn.com/page-1/Theme.js",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 213
+      },
+      "previous": "0bac7b99845b1d3d2531494b41cfaea95056b5566f7d9b0c75cc47107b299184",
+      "semantic": null
+    }
+  },
+  "schemaVersion": 1
+}
