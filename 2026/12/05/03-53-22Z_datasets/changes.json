@@ -1,0 +1,141 @@
+{
+  "build": {
+    "engineRevision": 1,
+    "guid": "version-a6be0dc9d0dd480e",
+    "manifestFiles": 2861,
+    "packages": 22,
+    "version": "0.749.0.7491426"
+  },
+  "datasets": {
+    "FastVariables": {
+      "current": "0d247eac063b848e11806fa9650ece1e12b6fba7eb06b0b8a3f7950f2373f437",
+      "files": {
+        "added": [],
+        "changed": [
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 3
+      },
+      "previous": "f2c441159d321bcc77d1009b000dcfca8a3d5e8f2f0efe916e0421d930d2c667",
+      "semantic": {
+        "variables": {
+          "added": [],
+          "changed": [],
+          "removed": [],
+          "unchanged": 28
+        }
+      }
+    },
+    "InExperience": {
+      "current": "60cc4424e6b990ddf78c526a0c4fbdd6276ebf6ea6d429b16974c3cdf18d1af8",
+      "files": {
+        "added": [],
+        "changed": [
+          "instances.json",
+          "latest-asset.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 9
+      },
+      "previous": "d9c8d56f4a19faa21b32f33f74d60621c7c41c8ae0251e567bc4c4a1d21ac38e",
+      "semantic": {
+        "localizations": [],
+        "sources": {
+          "added": [],
+          "changed": [],
+          "removed": [],
+          "unchanged": 0
+        }
+      }
+    },
+    "LiveSettings": {
+      "current": "832dd1f71ac191c8fb5aa79295de22850d0560595f8ca85f7ff27a2a8355e845",
+      "files": {
+        "added": [],
+        "changed": [
+          "current.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 0
+      },
+      "previous": "1a4f49701b56e997e50d5582dae3ac540b19576d94342dbd3edbd8a0a53f1cf7",
+      "semantic": {
+        "added": [],
+        "changed": [
+          {
+            "after": "b282d6f4cb22c818790caab8e1ccf83e410b5493",
+            "before": "0be99f1d636f41c9bddec9a66eaf28ee73ab0aa1",
+            "name": "DFStringFlagRepoGitHashDynamicString"
+          },
+          {
+            "after": "2026-12-05T01:53:11.542Z",
+            "before": "2026-12-05T00:58:43.018Z",
+            "name": "DFStringFlipTimeStampDynamicString"
+          },
+          {
+            "after": "False",
+            "before": "True",
+            "name": "FFlagIASKeepEndedTouchForFrame"
+          },
+          {
+            "after": "b282d6f4cb22c818790caab8e1ccf83e410b5493",
+            "before": "0be99f1d636f41c9bddec9a66eaf28ee73ab0aa1",
+            "name": "FStringFlagRepoGitHashFastString"
+          },
+          {
+            "after": "2026-12-05T01:53:11.542Z",
+            "before": "2026-12-05T00:58:43.018Z",
+            "name": "FStringFlipTimeStampFastString"
+          }
+        ],
+        "removed": [
+          "FFlagIASKeepEndedTouchForFrame_Staged"
+        ],
+        "unchanged": 26542
+      }
+    },
+    "UniversalApp": {
+      "current": "c7376c6a3ac44334c700eab170fe77d733a32d1b848a6d1383950f3b948c535a",
+      "files": {
+        "added": [],
+        "changed": [
+          "instances.json",
+          "latest-asset.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 7
+      },
+      "previous": "369cd74b8983b1ecbb5fc7ac16cf5884adc8e8536bebd5fd8a951c75cdb0ecd8",
+      "semantic": {
+        "localizations": [],
+        "sources": {
+          "added": [],
+          "changed": [],
+          "removed": [],
+          "unchanged": 0
+        }
+      }
+    },
+    "Web": {
+      "current": "b869d1f05c7758f0fd5669b8c7b015a1b19ae59132f9aaa911336db552a11639",
+      "files": {
+        "added": [],
+        "changed": [
+          "assets.json",
+          "js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.AccountSettings.js",
+          "js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.AccountSettings.js",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 215
+      },
+      "previous": "3518482b35a058e5ddb16c8d8662c351857e815e9e2a60df00c0048547c696bd",
+      "semantic": null
+    }
+  },
+  "schemaVersion": 1
+}
