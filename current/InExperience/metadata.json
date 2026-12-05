@@ -9,24 +9,24 @@
       "sourceUrl": "https://clientsettingscdn.roblox.com/v2/ota-version/WindowsPlayer?version=0.749.0.7491426&tag=Release&name=app-patch-in-experience"
     },
     {
-      "bytes": 18499133,
+      "bytes": 18219164,
       "derivedFrom": "InExperience.rbxm",
-      "sha256": "e7ed674fced8a49789543373bd2fb8ee7035cf88383cebfc420a31a2777babc0",
+      "sha256": "5bc4877e62c09481b08a15ec69f1d65aa5e00e35397cb00ed6310097540cacd8",
       "sourceType": "derived-official",
-      "sourceUrl": "https://assetdelivery.roblox.com/v1/asset/?id=80471914653504&version=18752"
+      "sourceUrl": "https://assetdelivery.roblox.com/v1/asset/?id=80471914653504&version=18753"
     }
   ],
   "reason": "The live model stores compiled Source fields (type 0x1d); original Luau text is not publicly present in this artifact. No reconstructed source is presented as original.",
   "status": "partial",
   "summary": {
     "assetId": "80471914653504",
-    "assetVersion": "18752",
+    "assetVersion": "18753",
     "configuredAssetVersion": "18330",
     "engineRevision": 1,
-    "instances": 44905,
+    "instances": 43986,
     "localizationFiles": 2,
     "sources": 0,
-    "unreadableScripts": 41877
+    "unreadableScripts": 40988
   },
   "target": "WindowsPlayer"
 }
