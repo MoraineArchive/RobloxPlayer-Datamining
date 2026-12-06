@@ -1,0 +1,80 @@
+{
+  "build": {
+    "engineRevision": 1,
+    "guid": "version-a6be0dc9d0dd480e",
+    "manifestFiles": 2861,
+    "packages": 22,
+    "version": "0.749.0.7491426"
+  },
+  "datasets": {
+    "FastVariables": {
+      "current": "d650b5f2fa942731b6cf30910f242a984fb2649d02667c333a6e97eb1c51c6de",
+      "files": {
+        "added": [],
+        "changed": [
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 3
+      },
+      "previous": "7b511d8587e37db8a08c7e9e4fe6a0ebed47acd5855f5aa0487c50029777d655",
+      "semantic": {
+        "variables": {
+          "added": [],
+          "changed": [],
+          "removed": [],
+          "unchanged": 28
+        }
+      }
+    },
+    "InExperience": {
+      "current": "580c97c24bfc18e876feae9155f4964a753f521f3e65b0bbc291a4d8eab8d2e1",
+      "files": {
+        "added": [],
+        "changed": [
+          "PatchRoot/CoreScripts/Assets.txt",
+          "instances.json",
+          "latest-asset.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 8
+      },
+      "previous": "7909f9a970c947e563e70b22923e4fb670815631ba1fab4c938f2c466f7cb0f2",
+      "semantic": {
+        "localizations": [],
+        "sources": {
+          "added": [],
+          "changed": [],
+          "removed": [],
+          "unchanged": 0
+        }
+      }
+    },
+    "UniversalApp": {
+      "current": "c9467e4bfcf3a8781000e033f3adea6734b9334d3df64872bd72911eba585551",
+      "files": {
+        "added": [],
+        "changed": [
+          "PatchRoot/CoreScripts/Assets.txt",
+          "instances.json",
+          "latest-asset.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 6
+      },
+      "previous": "087cccb385dc7b1a91b47df5d27d4c7cdb4504dbdb5099ae52886f24a5fbeddb",
+      "semantic": {
+        "localizations": [],
+        "sources": {
+          "added": [],
+          "changed": [],
+          "removed": [],
+          "unchanged": 0
+        }
+      }
+    }
+  },
+  "schemaVersion": 1
+}
