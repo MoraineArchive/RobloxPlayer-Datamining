@@ -1,0 +1,78 @@
+{
+  "build": {
+    "engineRevision": 1,
+    "guid": "version-a6be0dc9d0dd480e",
+    "manifestFiles": 2861,
+    "packages": 22,
+    "version": "0.749.0.7491426"
+  },
+  "datasets": {
+    "FastVariables": {
+      "current": "fdfc390316e7c6be3f99ce3fc471813d42384aa5a354f2f0110adced90658005",
+      "files": {
+        "added": [],
+        "changed": [
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 3
+      },
+      "previous": "08c99dc22d76731da8793b0dd4680f3039bd9be8d6dc77ddfa085c6609d712dd",
+      "semantic": {
+        "variables": {
+          "added": [],
+          "changed": [],
+          "removed": [],
+          "unchanged": 28
+        }
+      }
+    },
+    "InExperience": {
+      "current": "f55d145b59b998c14e09f654a39ed9c6b6a9745db39c52f97f1cf28bf98a7fa2",
+      "files": {
+        "added": [],
+        "changed": [
+          "instances.json",
+          "latest-asset.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 9
+      },
+      "previous": "5cff265b6a6de67dcc29b0b2c30ef274991b171beb79d705b55f8e610f757679",
+      "semantic": {
+        "localizations": [],
+        "sources": {
+          "added": [],
+          "changed": [],
+          "removed": [],
+          "unchanged": 0
+        }
+      }
+    },
+    "UniversalApp": {
+      "current": "1d0719de3e8242e3794773a4131f1d2aa4778a2837b16b0fdb04d4aa0d750b71",
+      "files": {
+        "added": [],
+        "changed": [
+          "instances.json",
+          "latest-asset.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 7
+      },
+      "previous": "e017e433ec570830c0a666443b29746967b83e21839666f88b0a1c990d24b179",
+      "semantic": {
+        "localizations": [],
+        "sources": {
+          "added": [],
+          "changed": [],
+          "removed": [],
+          "unchanged": 0
+        }
+      }
+    }
+  },
+  "schemaVersion": 1
+}
