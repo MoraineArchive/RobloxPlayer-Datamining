@@ -1,0 +1,368 @@
+{
+  "build": {
+    "engineRevision": 1,
+    "guid": "version-a6be0dc9d0dd480e",
+    "manifestFiles": 2861,
+    "packages": 22,
+    "version": "0.749.0.7491426"
+  },
+  "datasets": {
+    "FastVariables": {
+      "current": "3cb643f4b66c5c6b533626eef3f7fabdbfc003c90a574a9d75d7b6b58c1afd92",
+      "files": {
+        "added": [],
+        "changed": [
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 3
+      },
+      "previous": "fdfc390316e7c6be3f99ce3fc471813d42384aa5a354f2f0110adced90658005",
+      "semantic": {
+        "variables": {
+          "added": [],
+          "changed": [],
+          "removed": [],
+          "unchanged": 28
+        }
+      }
+    },
+    "InExperience": {
+      "current": "8f7df125445fd67da453413f2f8e89bba7c2763065d9d83f709e71c9ddcdf851",
+      "files": {
+        "added": [],
+        "changed": [
+          "instances.json",
+          "latest-asset.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 9
+      },
+      "previous": "f55d145b59b998c14e09f654a39ed9c6b6a9745db39c52f97f1cf28bf98a7fa2",
+      "semantic": {
+        "localizations": [],
+        "sources": {
+          "added": [],
+          "changed": [],
+          "removed": [],
+          "unchanged": 0
+        }
+      }
+    },
+    "LiveSettings": {
+      "current": "3adf4eb6c5ebf582ab276365332e5fe9032ed7bb8ca9f10b17e0868e86f715df",
+      "files": {
+        "added": [],
+        "changed": [
+          "current.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 0
+      },
+      "previous": "832dd1f71ac191c8fb5aa79295de22850d0560595f8ca85f7ff27a2a8355e845",
+      "semantic": {
+        "added": [
+          "DFFlagCLI240185",
+          "DFFlagCapAnimationRigEntityCount",
+          "DFFlagDebugGenerationServiceBlockLoadFromRbxm",
+          "DFFlagDeferInitialSpawnPrediction",
+          "DFFlagDeferInitialSpawnServer",
+          "DFFlagEnableNameTagOcclusion",
+          "DFFlagFRMParticleDrawDistanceFade",
+          "DFFlagFRMParticleScalabilityImprovements",
+          "DFFlagFileMeshDataFacsValidationHardening",
+          "DFFlagFriendServiceInGameActionTelemetry",
+          "DFFlagJoinAdEndTelemetry",
+          "DFFlagNavigationSkipDegenerateHoleTriangulation",
+          "DFFlagPredictedOOMContinueTestNoGuiServiceAccess",
+          "DFFlagPredictedSpawnHitCheckSkipsRemovedFoci",
+          "DFFlagPromptLinkSharingDefaultEmptyOptions",
+          "DFFlagProximityPromptSkipShownOnlyWhenFound",
+          "DFFlagRM3RandomPlayerFillEnabled",
+          "DFFlagRM3Tier0ConfigRefreshEnabled",
+          "DFFlagRbxTransportRtcioLimitRecvChannels",
+          "DFFlagRbxTransportRttOnlyWhenSampled",
+          "DFFlagRewriteEngineContextOnLoadPatch",
+          "DFFlagSimLevitationSkipInactiveBodyUpdates",
+          "DFFlagSimQueryRefreshViaAssemble",
+          "DFFlagSimReleaseDirectPairsOutsideMidPhase",
+          "DFFlagSimWorldModelReindexBorrowedCollisionGroups",
+          "DFFlagSimWorldModelWakeBorrowedCollisionGroups",
+          "DFFlagStreamingEnabledTelemetryOnUnchangedSet",
+          "DFFlagTextBoxFocusSignalKeepAlive",
+          "DFFlagTextChatAvailabilityStatusCounter_Staged",
+          "DFFlagTextChatCommandMatchModes",
+          "DFFlagTextChatCommandMatchModesVisibleInStudio",
+          "DFIntFirstPartyAdHttpRequestErrorThrottleHundredthsPercent",
+          "DFIntInterstitialAdOpportunityThrottleHundredthsPercent",
+          "DFIntNameTagOcclusionLevel",
+          "DFIntVideoMaxBufferMsAdsOverride",
+          "DFIntVoiceChatServiceUpdateTurnAuthRequestRateLimitCapacity",
+          "DFIntVoiceChatServiceUpdateTurnAuthRequestRateLimitDuration",
+          "DFIntWebrtcVideoStreamTimeoutMs",
+          "FFlagAQVFollowup",
+          "FFlagAXHidePhotoboothMomentsFullViewButtonOnAvatarBackground",
+          "FFlagAXProfileTabStackVisibility",
+          "FFlagAbuseReportTranslateColorWrapper",
+          "FFlagAppBloxConfirmationDialogConfirmVariant_Staged",
+          "FFlagAppChatGateInExpSquadEventReceiver",
+          "FFlagAppChatGenericShareLinkCard",
+          "FFlagAppChatGenericShareLinkPreview",
+          "FFlagAppChatReadMessageListFromSignalsStore_Staged",
+          "FFlagAppChatUseViewRecyclerMessageList_Staged",
+          "FFlagAudioRecorderLayout",
+          "FFlagAudioVolumetricBasePartGeometry",
+          "FFlagAuroraFixAttributeHashCancellation",
+          "FFlagBandwidthMetricsTrackNetAssets",
+          "FFlagBuildAnalyticsFunnelTrackingCTA",
+          "FFlagBuildAnalyticsSharedMetricChart",
+          "FFlagBuildAnalyticsTwoDecimalPlaces",
+          "FFlagBuildExperienceChatCaptureStepRichText",
+          "FFlagBuildExperienceInGameShellComposer",
+          "FFlagBuildExperienceLibraryAudioScrub",
+          "FFlagBuildExperienceLibraryTilePlayback",
+          "FFlagBuildExperienceLocalizeCaptureShowMore",
+          "FFlagBuildExperienceSingleLineComposer",
+          "FFlagBuildExperienceWorldJoystick",
+          "FFlagBuildUpdatedSearchUXForGA2",
+          "FFlagCapturesDragAreaExpandHorizontal_IXP",
+          "FFlagCapturesDragAreaExpandVertical_IXP",
+          "FFlagCapturesEntrypointDraggedEvent_IXP",
+          "FFlagCleanupTriangleMeshPartPhysicalConfigDataAliases",
+          "FFlagClientApplyDmTrackingCapabilities",
+          "FFlagClipboardSerializeUnpublishedObjects_Staged",
+          "FFlagCloudClientDynamicLibWebrtc",
+          "FFlagCloudClientEligibilityHoldout",
+          "FFlagCloudClientReliableResolution",
+          "FFlagCloudClientSessionHistoryPassUntilLoaded",
+          "FFlagDMCTWarmStartJobMarkBeforeBackfill",
+          "FFlagDeferRenderSelectionReset",
+          "FFlagEditProfileSkipUnchangedDisplayNameSave",
+          "FFlagEditProfileUseProfilePlatformBio",
+          "FFlagEnableCallKitStartEngineStartupIos",
+          "FFlagEnableExperienceInviteCard",
+          "FFlagEnableIabImpressionViewabilityCallbacks",
+          "FFlagEnableInterstitialAdDuringJoin2",
+          "FFlagEnableMissedCallLocalNotificationIOS2",
+          "FFlagEnablePlayAvatarEffectAsync",
+          "FFlagEnableSpawnEffectPlayedSignal",
+          "FFlagExpChatIgnoreWhisperNameForDirectChat_Staged",
+          "FFlagExpChatStickyTabsIxpEnabled_IXP",
+          "FFlagFMODPlaybackChannelSynchronousTeardown",
+          "FFlagFmodFixVorbisPrevPageSpin",
+          "FFlagFoundationFixTabsFitGap_Staged",
+          "FFlagFoundationFloatingElevationLayer_Staged",
+          "FFlagFoundationProviderStableEmptyTable_Staged",
+          "FFlagFoundationTooltipPressedOutside_Staged",
+          "FFlagFoundationViewMemoizationChanges_Staged",
+          "FFlagGraphicsVulkanExtendedDynamicState2_Staged",
+          "FFlagInstanceStateReplicatorRecycleDirtyState_Staged",
+          "FFlagInterstitialAdRequirePreloadToShow",
+          "FFlagInterstitialAdVideoPreloadHold",
+          "FFlagLandingPageConsoleButtonVariants",
+          "FFlagLrPullSystemReportInlineSends_Staged",
+          "FFlagLuaAppAdClickoutDeeplink",
+          "FFlagLuaAppCloudClientPlayButtonOffer2",
+          "FFlagLuaAppFriendRequestBadgeUseFriendsRequestsStore",
+          "FFlagLuaAppInterstitialAdVideoUsage",
+          "FFlagLuaAppNavTTIMeasurementV2",
+          "FFlagLuaAppPlayWithRewardSkipForInterstitial",
+          "FFlagLuaAppSduiSearchResultsVideoPreview_IXP",
+          "FFlagLuauCoroWrapFinalizeClear",
+          "FFlagMacInstallerWebBtidOverride",
+          "FFlagMaterialVariantSkipRebindOnBatchTeardown",
+          "FFlagMomentsReactionCountAnalytics",
+          "FFlagMomentsReactionCountOpensPostInsights",
+          "FFlagNapEvidenceImages_Staged",
+          "FFlagPYMKViewProfileAfterAccept",
+          "FFlagPerformanceControlHarmonyShadowModeExcludeFromAggregationEnabled_Staged",
+          "FFlagPlaceArchiveWrite2",
+          "FFlagPreserveGameDetailsHttpNavHistory2",
+          "FFlagProfilePlatformCoverPhotoAspectRatio",
+          "FFlagProfilePlatformGracefulVisibility",
+          "FFlagRemoteAudioDeviceSync2",
+          "FFlagRemoteAudioDeviceSyncFollowsSession",
+          "FFlagRemoteProfilerSkipDetachedReplicator_Staged",
+          "FFlagRemoveMutualFriendsContextualInfo",
+          "FFlagRemoveUnusedFriendCountRoduxSlice_Staged",
+          "FFlagRenderResampleModeUsageTelemetry2",
+          "FFlagRenderWebGpuTextureCompressionUnaligned_Staged",
+          "FFlagRenderWebGpuWaterNormalAGDecode_Staged",
+          "FFlagReportRestylizationLayeredClothingTypes",
+          "FFlagReportRestylizationSpawnUsage",
+          "FFlagSchoolsShareSheetInviteRanking_Staged",
+          "FFlagSchoolsUniversalShareSheet_Staged",
+          "FFlagSduiChartsSeeAllLogExposure_IXP",
+          "FFlagSduiChartsSortDetailGenreFilter_IXP",
+          "FFlagSendIdempotencyKeyForEdpDevProductPurchase",
+          "FFlagShareSheetOmitsEmptyActions",
+          "FFlagSimAeroAbandonUnfinishedOcclusion",
+          "FFlagSimAeroLinearClampWxrApprox",
+          "FFlagSimAnimatorGeometryChangedViaWorld",
+          "FFlagSimClientReplicatorTerrainTimeFromWorld",
+          "FFlagSimDenseLDLInPlaceAliasingFix",
+          "FFlagSimFixCollisionGroupDataDecodeBounds",
+          "FFlagSimHeightfieldBuilderContactManagerFromCaller",
+          "FFlagSimManualJointHelperSafety_Staged",
+          "FFlagSimMegaDraggerContactManagerFromRoot",
+          "FFlagSimNavigationExtentsFromWorld",
+          "FFlagSimShapeBoundsFreeFunctions",
+          "FFlagSimSphericalHarmonicInterpolatorAtomicConstruct",
+          "FFlagSimulationCallbackAllowOutsideDataModelWrites",
+          "FFlagSlimEnableNormalizerInterface",
+          "FFlagSocialCarouselLogNewFriendRequestsBadge_Staged",
+          "FFlagStudioAssistantPermissions8",
+          "FFlagStudioDataStoreDmLock",
+          "FFlagStudioLocalPlaceArchiveWrite",
+          "FFlagStudioPluginSettingsStore2_Staged",
+          "FFlagTM2InvalidateAllTextureVariants",
+          "FFlagTTranscoderEnableMicroVis",
+          "FFlagTTranscoderNewFramework2",
+          "FFlagTextChatCommandAllowTextChannelParent_Staged",
+          "FFlagTreeDiffWriteIdCollisionsRight",
+          "FFlagTypesetterScaledLayoutReserveGlyphs_Staged",
+          "FFlagUniversalAppPolicySkipUnchangedPolicy2",
+          "FFlagUserSearchUsePreviousUsernameMatch",
+          "FFlagVoiceFixConnectionTypeOrdering",
+          "FFlagVoiceFixRenegotiationNeededNullConnection",
+          "FFlagWinFunctionMarshallerMessageOnlyWindow",
+          "FFlagWindowsInternalPermissionShutdownGuard",
+          "FIntBuildOverflowMenuWidth",
+          "FIntSpawnEffectLifetimeMs"
+        ],
+        "changed": [
+          {
+            "after": "False",
+            "before": "True",
+            "name": "DFFlagDMChangeTrackerUsableBandwidthCheck"
+          },
+          {
+            "after": "False",
+            "before": "True",
+            "name": "DFFlagEnableCpuBenchmarking2"
+          },
+          {
+            "after": "True;10780551304;4746551561;9985198904;10780880040;10257599830;10781125465;10781233047",
+            "before": "True;10780551304;4746551561;9985198904",
+            "name": "DFFlagQueueServiceEnabled_UniverseFilter"
+          },
+          {
+            "after": "True",
+            "before": "False",
+            "name": "DFFlagSlimRollout"
+          },
+          {
+            "after": "50",
+            "before": "10000",
+            "name": "DFIntSlimRolloutHundredthPercent"
+          },
+          {
+            "after": "1d664a94a25f567e8270c77a6f3991bc4284bea5",
+            "before": "b282d6f4cb22c818790caab8e1ccf83e410b5493",
+            "name": "DFStringFlagRepoGitHashDynamicString"
+          },
+          {
+            "after": "2026-12-07T22:58:44.701Z",
+            "before": "2026-12-05T01:53:11.542Z",
+            "name": "DFStringFlipTimeStampDynamicString"
+          },
+          {
+            "after": "v2.5",
+            "before": "v2.4",
+            "name": "DFStringSlimRolloutMajorVersion"
+          },
+          {
+            "after": "False",
+            "before": "True",
+            "name": "FFlagAutomaticDRS5"
+          },
+          {
+            "after": "True;9707042192;9671070925;8491889239;9164570436;9859999587;5824195619;9876947216;10004846655;9605987780;10036955953;10123702430;10241252491;10382950395;10390927281;10390930030;10390933265;10538358999;10538473450;7738776082;8005766508;10643104390;10631479676;10762769249;10765877033;10766493343;10766485671;4391533696;2564505263;10767763406;10768893031;10765530630;10357239521;10275212796;10770936218;887403347;5990940444;985731078;1235188606;5456952508;1299885893;4832841559;7681040001;4256727482;1281592938;4750561026;7101140819;1831550657;8100760508;10778745768;10777149066;3495983524;358276974",
+            "before": "True;9707042192;9671070925;8491889239;9164570436;9859999587;5824195619;9876947216;10004846655;9605987780;10036955953;10123702430;10241252491;10382950395;10390927281;10390930030;10390933265;10538358999;10538473450;7738776082;8005766508;10643104390;10631479676;10762769249;10765877033;10766493343;10766485671;4391533696;2564505263;10767763406;10768893031;10765530630;10357239521;10275212796;10770936218;887403347;5990940444;985731078;1235188606;5456952508;1299885893;4832841559;7681040001;4256727482;1281592938;4750561026;7101140819;1831550657;8100760508;10778745768;10777149066",
+            "name": "FFlagLuaAppIsClickoutEnabledUniverse_UniverseFilter"
+          },
+          {
+            "after": "1;PlayerApp.SearchResultsPage.UX;Discovery.TopSearchResultsPage.VideoPreview;357218040;flagbank",
+            "before": "1;PlayerApp.SearchResultsPage.UX;Discovery.TopSearchResultsPage.VideoPreview;451261860;flagbank",
+            "name": "FFlagLuaAppVideoAutoplayFeedElection2_IXP"
+          },
+          {
+            "after": "True",
+            "before": "False",
+            "name": "FFlagMigratePropertyImporterToLua"
+          },
+          {
+            "after": "10000",
+            "before": "0",
+            "name": "FIntEnableDataModelChangeTrackingBaseHundredthPercent"
+          },
+          {
+            "after": "100",
+            "before": "10",
+            "name": "FIntMaterialVariantAlphaModeRolloutHundredthPercent"
+          },
+          {
+            "after": "1d664a94a25f567e8270c77a6f3991bc4284bea5",
+            "before": "b282d6f4cb22c818790caab8e1ccf83e410b5493",
+            "name": "FStringFlagRepoGitHashFastString"
+          },
+          {
+            "after": "2026-12-07T22:58:44.701Z",
+            "before": "2026-12-05T01:53:11.542Z",
+            "name": "FStringFlipTimeStampFastString"
+          }
+        ],
+        "removed": [
+          "FFlagSocialCarouselInGamePlayIcon_IXP",
+          "FFlagSocialCarouselInGameTextInstantJoin_IXP",
+          "FFlagSocialCarouselInGameTileInstantJoin_IXP"
+        ],
+        "unchanged": 26528
+      }
+    },
+    "UniversalApp": {
+      "current": "f458f84991f05722c66350addf5722a18ee8f0156b97658a432881b09fe07d04",
+      "files": {
+        "added": [],
+        "changed": [
+          "instances.json",
+          "latest-asset.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 7
+      },
+      "previous": "1d0719de3e8242e3794773a4131f1d2aa4778a2837b16b0fdb04d4aa0d750b71",
+      "semantic": {
+        "localizations": [],
+        "sources": {
+          "added": [],
+          "changed": [],
+          "removed": [],
+          "unchanged": 0
+        }
+      }
+    },
+    "Web": {
+      "current": "0a9f9c9d2f9993895dbc23dfcd27531af4035da727a79ef86df3a8085f251a0c",
+      "files": {
+        "added": [],
+        "changed": [
+          "assets.json",
+          "js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.AccountSettings.js",
+          "js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.NotApproved.js",
+          "js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.AccountSettings.js",
+          "js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.NotApproved.js",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 213
+      },
+      "previous": "b869d1f05c7758f0fd5669b8c7b015a1b19ae59132f9aaa911336db552a11639",
+      "semantic": null
+    }
+  },
+  "schemaVersion": 1
+}

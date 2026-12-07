@@ -9,24 +9,24 @@
       "sourceUrl": "https://clientsettingscdn.roblox.com/v2/ota-version/WindowsPlayer?version=0.749.0.7491426&tag=Release&name=app-patch-universal-app"
     },
     {
-      "bytes": 17049980,
+      "bytes": 17139258,
       "derivedFrom": "UniversalApp.rbxm",
-      "sha256": "e3a7cde7d897ee6b612b5b5d745e334441259d353013a45df3b013868f70cfb2",
+      "sha256": "072825b73d0f122361f78f9254147756ede1eb622a1443bf03cad1d27d76163a",
       "sourceType": "derived-official",
-      "sourceUrl": "https://assetdelivery.roblox.com/v1/asset/?id=118593852151835&version=18863"
+      "sourceUrl": "https://assetdelivery.roblox.com/v1/asset/?id=118593852151835&version=18910"
     }
   ],
   "reason": "The live model stores compiled Source fields (type 0x1d); original Luau text is not publicly present in this artifact. No reconstructed source is presented as original.",
   "status": "partial",
   "summary": {
     "assetId": "118593852151835",
-    "assetVersion": "18863",
+    "assetVersion": "18910",
     "configuredAssetVersion": "18434",
     "engineRevision": 1,
-    "instances": 5484,
+    "instances": 5487,
     "localizationFiles": 0,
     "sources": 0,
-    "unreadableScripts": 4829
+    "unreadableScripts": 4831
   },
   "target": "WindowsPlayer"
 }
