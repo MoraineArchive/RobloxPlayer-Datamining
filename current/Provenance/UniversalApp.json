@@ -6,14 +6,14 @@
     "PatchRoot/DataModelInstances/CorePackages/Packages/_Index/SignalsExperimental/SignalsExperimental/.luaurc.txt": "f0b3dd3cd533e9cd2446ba7555c1e66335d853c322625a0de96bf366f368ab05",
     "PatchRoot/DataModelInstances/CorePackages/Packages/_Index/SignalsReact/SignalsReact/.luaurc.txt": "f0b3dd3cd533e9cd2446ba7555c1e66335d853c322625a0de96bf366f368ab05",
     "PatchRoot/DataModelInstances/CorePackages/Packages/_Index/SignalsScheduler/SignalsScheduler/.luaurc.txt": "f0b3dd3cd533e9cd2446ba7555c1e66335d853c322625a0de96bf366f368ab05",
-    "instances.json": "322aea14d0937eb0bb18fb8772d50ffaf252a122b0278c392dd0bfae8221a253",
-    "latest-asset.json": "f3dbcdceef6625fd9503a3e1e956c4316acd3bfdf5766d6eef1cb2681d2180b7",
-    "metadata.json": "d56ae9f5f385618b478a950f9b92dd1be5a89292b54efa69fbe9b1f220d56a28",
+    "instances.json": "f9d177d8001773a8655d453644193c40b9d6f1c562a7831e09e1525d731215e5",
+    "latest-asset.json": "ab036afee1c7263ba5f024e9b4eebc4057a4bf0054d5c8d5e8a761108682d6f8",
+    "metadata.json": "d176e3fb217b39b815fc0a6e83c80aa483c102ed82085423a0b588f01e3f621b",
     "ota-config.json": "0c62e3fa9ba326f3a38d49fd3a04979f8bbe9a9e85f4b6fffee8cf123f442dd8"
   },
-  "id": "2484571c42557d6a372834db877b91c3d0f124861235f04ee1e26fa6832f23f6",
+  "id": "e017e433ec570830c0a666443b29746967b83e21839666f88b0a1c990d24b179",
   "observationMode": "live",
-  "observedAt": "2026-12-07T03:14:44.483Z",
+  "observedAt": "2026-12-07T08:28:30.481Z",
   "provenance": [
     {
       "bytes": 42907,
@@ -23,24 +23,24 @@
       "sourceUrl": "https://clientsettingscdn.roblox.com/v2/ota-version/WindowsPlayer?version=0.749.0.7491426&tag=Release&name=app-patch-universal-app"
     },
     {
-      "bytes": 17129796,
+      "bytes": 17134985,
       "derivedFrom": "UniversalApp.rbxm",
-      "sha256": "497d8e3638876384e8574cd0a8b8c3265116e1d2f44748af430a1f9897cee678",
+      "sha256": "9164e796bd083e9674ff2fddb478068b870421602193bde4bdaa840d77a483a1",
       "sourceType": "derived-official",
-      "sourceUrl": "https://assetdelivery.roblox.com/v1/asset/?id=118593852151835&version=18861"
+      "sourceUrl": "https://assetdelivery.roblox.com/v1/asset/?id=118593852151835&version=18862"
     }
   ],
-  "sequence": 191,
+  "sequence": 192,
   "status": "partial",
   "summary": {
     "assetId": "118593852151835",
-    "assetVersion": "18861",
+    "assetVersion": "18862",
     "configuredAssetVersion": "18434",
     "engineRevision": 1,
-    "instances": 5484,
+    "instances": 5487,
     "localizationFiles": 0,
     "sources": 0,
-    "unreadableScripts": 4829
+    "unreadableScripts": 4831
   },
   "surface": "UniversalApp",
   "target": "WindowsPlayer"
