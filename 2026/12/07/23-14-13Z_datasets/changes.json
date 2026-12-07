@@ -1,0 +1,152 @@
+{
+  "build": {
+    "engineRevision": 1,
+    "guid": "version-a6be0dc9d0dd480e",
+    "manifestFiles": 2861,
+    "packages": 22,
+    "version": "0.749.0.7491426"
+  },
+  "datasets": {
+    "FastVariables": {
+      "current": "ade55b39ad1a39c19ea2f3dc9f8be5526c0945f0c9bccfa5d70d53da66f76fa5",
+      "files": {
+        "added": [],
+        "changed": [
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 3
+      },
+      "previous": "3cb643f4b66c5c6b533626eef3f7fabdbfc003c90a574a9d75d7b6b58c1afd92",
+      "semantic": {
+        "variables": {
+          "added": [],
+          "changed": [],
+          "removed": [],
+          "unchanged": 28
+        }
+      }
+    },
+    "InExperience": {
+      "current": "79db94d5d582db9e9953f08f30a95b0475fca650e2797811aa9275c3b08bcdf9",
+      "files": {
+        "added": [],
+        "changed": [
+          "instances.json",
+          "latest-asset.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 9
+      },
+      "previous": "8f7df125445fd67da453413f2f8e89bba7c2763065d9d83f709e71c9ddcdf851",
+      "semantic": {
+        "localizations": [],
+        "sources": {
+          "added": [],
+          "changed": [],
+          "removed": [],
+          "unchanged": 0
+        }
+      }
+    },
+    "LiveSettings": {
+      "current": "1321741f79683ddfd43458f0c731384ea67e0406da2c024f82eb3c05c32e0fde",
+      "files": {
+        "added": [],
+        "changed": [
+          "current.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 0
+      },
+      "previous": "3adf4eb6c5ebf582ab276365332e5fe9032ed7bb8ca9f10b17e0868e86f715df",
+      "semantic": {
+        "added": [
+          "DFFlagRVideoLogFailedMemoryAllocations_Staged",
+          "FFlagDataModelPatcherVerifyAssetsNullCoreScripts_Staged",
+          "FFlagInstanceStateReplicatorRecycleDirtyState",
+          "FFlagTypesetterScaledLayoutReserveGlyphs"
+        ],
+        "changed": [
+          {
+            "after": "e733291eb8e16dbce49662467bbefa049c7f4095",
+            "before": "1d664a94a25f567e8270c77a6f3991bc4284bea5",
+            "name": "DFStringFlagRepoGitHashDynamicString"
+          },
+          {
+            "after": "2026-12-07T23:09:16.023Z",
+            "before": "2026-12-07T22:58:44.701Z",
+            "name": "DFStringFlipTimeStampDynamicString"
+          },
+          {
+            "after": "e733291eb8e16dbce49662467bbefa049c7f4095",
+            "before": "1d664a94a25f567e8270c77a6f3991bc4284bea5",
+            "name": "FStringFlagRepoGitHashFastString"
+          },
+          {
+            "after": "2026-12-07T23:09:16.023Z",
+            "before": "2026-12-07T22:58:44.701Z",
+            "name": "FStringFlipTimeStampFastString"
+          }
+        ],
+        "removed": [
+          "FFlagInstanceStateReplicatorRecycleDirtyState_Staged",
+          "FFlagTypesetterScaledLayoutReserveGlyphs_Staged"
+        ],
+        "unchanged": 26705
+      }
+    },
+    "UniversalApp": {
+      "current": "0f819cab9dae7a186781f0f232b97eb9509333e5f400e0312d2ebc02644115a3",
+      "files": {
+        "added": [],
+        "changed": [
+          "instances.json",
+          "latest-asset.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 7
+      },
+      "previous": "f458f84991f05722c66350addf5722a18ee8f0156b97658a432881b09fe07d04",
+      "semantic": {
+        "localizations": [],
+        "sources": {
+          "added": [],
+          "changed": [],
+          "removed": [],
+          "unchanged": 0
+        }
+      }
+    },
+    "Web": {
+      "current": "52c2e40db776c975ad523067221f9bfccc20b770101e86fc71885b9687952052",
+      "files": {
+        "added": [
+          "js.rbxcdn.com/page-0/AccountSwitcher.js",
+          "js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Authentication.AccountPicker.js",
+          "js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Authentication.AccountSwitch.js",
+          "js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Authentication.SignUp.js",
+          "js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Common.Captcha.js",
+          "js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.Landing.js",
+          "js.rbxcdn.com/page-0/PromptsOrchestrator.js"
+        ],
+        "changed": [
+          "assets.json",
+          "js.rbxcdn.com/page-0/GameLaunch.js",
+          "js.rbxcdn.com/page-0/SduiLandingPage.js",
+          "js.rbxcdn.com/page-0/pageEnd.js",
+          "js.rbxcdn.com/page-1/GameLaunch.js",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 213
+      },
+      "previous": "0a9f9c9d2f9993895dbc23dfcd27531af4035da727a79ef86df3a8085f251a0c",
+      "semantic": null
+    }
+  },
+  "schemaVersion": 1
+}
