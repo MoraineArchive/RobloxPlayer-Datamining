@@ -2,9 +2,9 @@
 
 # Latest Roblox Player Datamining
 
-**Observed:** 08/12/2026, 09:17:53 CET (08:17:53 UTC)
+**Observed:** 08/12/2026, 17:30:13 CET (16:30:13 UTC)
 
-**Event:** [`2026/12/08/08-17-53Z_datasets/`](2026/12/08/08-17-53Z_datasets/)
+**Event:** [`2026/12/08/16-30-13Z_datasets/`](2026/12/08/16-30-13Z_datasets/)
 
 **Build:** [`0.749.0.7491426`](current/Build/version.json)
 
@@ -13,8 +13,8 @@
 ## Summary
 
 ```text
-InExperience files +0 ~2 -0
-UniversalApp files +0 ~2 -0
+InExperience files +0 ~3 -0
+UniversalApp files +0 ~3 -0
 FastVariables files +0 ~0 -0
 InExperience sources +0 ~0 -0
 UniversalApp sources +0 ~0 -0
@@ -27,4 +27,4 @@ File counts describe canonical files. Nested semantic rows describe values or AP
 
 No correlated findings for this event.
 
-See the [summary](2026/12/08/08-17-53Z_datasets/summary.md), [diff](2026/12/08/08-17-53Z_datasets/diff.md), [findings](2026/12/08/08-17-53Z_datasets/findings.md), and [changes.json](2026/12/08/08-17-53Z_datasets/changes.json).
+See the [summary](2026/12/08/16-30-13Z_datasets/summary.md), [diff](2026/12/08/16-30-13Z_datasets/diff.md), [findings](2026/12/08/16-30-13Z_datasets/findings.md), and [changes.json](2026/12/08/16-30-13Z_datasets/changes.json).
