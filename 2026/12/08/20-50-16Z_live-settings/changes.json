@@ -1,0 +1,66 @@
+{
+  "build": {
+    "engineRevision": 1,
+    "guid": "version-70bb79661b974de9",
+    "manifestFiles": 2864,
+    "packages": 22,
+    "version": "0.750.0.7502041"
+  },
+  "datasets": {
+    "LiveSettings": {
+      "current": "f7159b363cb4d799dae6f1f6eab286499fcdae54cc6d9dc50aa62e558baafcd3",
+      "files": {
+        "added": [],
+        "changed": [
+          "current.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 0
+      },
+      "previous": "554ab9417f5130b78f653b4f5b06be75bcd66f390e4f429881b096b499bc59b4",
+      "semantic": {
+        "added": [
+          "DFFlagRbxTransportWtDetachReadFix_Staged",
+          "DFFlagSatBoxBoxExactEdgeLength",
+          "FFlagAXRobuxBalanceAndPhotoboothButtonOverMedia_Staged",
+          "FFlagRbxTransportQuicListenerPacketTelemetry_Staged",
+          "FFlagUserListUseSheet2_Staged"
+        ],
+        "changed": [
+          {
+            "after": "77d4e981b23742bba8cbb1b1915445aac22b9470",
+            "before": "c47da8f484d2034df4883ca75cf74317339d6361",
+            "name": "DFStringFlagRepoGitHashDynamicString"
+          },
+          {
+            "after": "2026-12-08T20:49:12.864Z",
+            "before": "2026-12-08T20:33:18.057Z",
+            "name": "DFStringFlipTimeStampDynamicString"
+          },
+          {
+            "after": "False",
+            "before": "True",
+            "name": "FFlagEnableNativeOmniPrefetch4"
+          },
+          {
+            "after": "77d4e981b23742bba8cbb1b1915445aac22b9470",
+            "before": "c47da8f484d2034df4883ca75cf74317339d6361",
+            "name": "FStringFlagRepoGitHashFastString"
+          },
+          {
+            "after": "2026-12-08T20:49:12.864Z",
+            "before": "2026-12-08T20:33:18.057Z",
+            "name": "FStringFlipTimeStampFastString"
+          }
+        ],
+        "removed": [
+          "DFFlagSatBoxBoxExactEdgeLength_Staged",
+          "FFlagEnableNativeOmniPrefetch4_Staged"
+        ],
+        "unchanged": 26827
+      }
+    }
+  },
+  "schemaVersion": 1
+}
