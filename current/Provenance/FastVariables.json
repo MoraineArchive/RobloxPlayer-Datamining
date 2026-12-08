@@ -1,21 +1,21 @@
 {
   "hashes": {
-    "combined.json": "9e8eac97146c1f4e8c7a00e5c91d6975ac2091c5bb89015cc22782bb47bfeaeb",
-    "cpp.txt": "fadbf45a2aba9c52d1f585492ecd31124642c78e9fff79d1beddadd349d4f190",
+    "combined.json": "3120c89872c717cba4dd54089bb690890742d7c41c5ca67a55eafbbe25ebad1c",
+    "cpp.txt": "425918984fd916efa8d32af035965e2ae8ed03f3595e2b9386a8e1c0f60e1e54",
     "lua.txt": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
-    "metadata.json": "e0adf4f803996b1a4b7afa2617a97856c3bc1eda926b2fc5c395d5183e20f62a"
+    "metadata.json": "da31263e8e792a80c1e30b1db3b21c1f3ca6e8a71ae658700ec6bdfe57ef2b42"
   },
-  "id": "c2209a2778029c4e31477958730c76dc9a087aab4879c0c2f2833b692f71490f",
+  "id": "5ee99334ad182bc3a25e7fea727519c5a30ef826d24099327d552e420d3ba4d2",
   "observationMode": "live",
-  "observedAt": "2026-12-08T16:30:13.559Z",
+  "observedAt": "2026-12-08T20:33:46.420Z",
   "provenance": [
     {
-      "buildGuid": "version-a6be0dc9d0dd480e",
-      "bytes": 140054008,
+      "buildGuid": "version-70bb79661b974de9",
+      "bytes": 142897635,
       "derivedFrom": "RobloxPlayerBeta.exe",
-      "sha256": "62af5aa0831c43fa5e488d15bcf60f80b2a41a5d8c88054b9bf42f14bf59aeba",
+      "sha256": "c5bac7dea3bb93290bb1ebf725e857044d7474d544e31005218b7a0c63fc4149",
       "sourceType": "derived-official",
-      "sourceUrl": "https://setup.rbxcdn.com/version-a6be0dc9d0dd480e-RobloxApp.zip"
+      "sourceUrl": "https://setup.rbxcdn.com/version-70bb79661b974de9-RobloxApp.zip"
     },
     {
       "bytes": 42907,
@@ -46,50 +46,50 @@
       "sourceUrl": "https://assetdelivery.roblox.com/v1/asset/?id=118593852151835&version=18994"
     },
     {
-      "buildGuid": "version-a6be0dc9d0dd480e",
-      "bytes": 307051,
+      "buildGuid": "version-70bb79661b974de9",
+      "bytes": 307058,
       "derivedFrom": "content-configs.zip",
-      "sha256": "d91ffae3f5b3f86cf307dd1494592357c1e3206403f16dad08a5b792287a8c80",
+      "sha256": "8be9ef2209a1286fb124058fbb7e8bbc45681d1b0d73e47d89eaf832580df079",
       "sourceType": "derived-official",
-      "sourceUrl": "https://setup.rbxcdn.com/version-a6be0dc9d0dd480e-content-configs.zip"
+      "sourceUrl": "https://setup.rbxcdn.com/version-70bb79661b974de9-content-configs.zip"
     },
     {
-      "buildGuid": "version-a6be0dc9d0dd480e",
+      "buildGuid": "version-70bb79661b974de9",
       "bytes": 620166,
       "derivedFrom": "content-models.zip",
       "sha256": "bd9d84b18399042e0478ccdc989081d48a82279a498b36efaa197a317e01df76",
       "sourceType": "derived-official",
-      "sourceUrl": "https://setup.rbxcdn.com/version-a6be0dc9d0dd480e-content-models.zip"
+      "sourceUrl": "https://setup.rbxcdn.com/version-70bb79661b974de9-content-models.zip"
     },
     {
-      "buildGuid": "version-a6be0dc9d0dd480e",
-      "bytes": 2774847,
+      "buildGuid": "version-70bb79661b974de9",
+      "bytes": 2773085,
       "derivedFrom": "extracontent-luapackages.zip",
-      "sha256": "90cade7d69c9970a107f6df19cbf5a9115c3fe63fbd0d4065d534aca83c32883",
+      "sha256": "c5c8a2b6dc90994b5d37e3a52e21da00140902d536520a6c5abe8ee97661ec4b",
       "sourceType": "derived-official",
-      "sourceUrl": "https://setup.rbxcdn.com/version-a6be0dc9d0dd480e-extracontent-luapackages.zip"
+      "sourceUrl": "https://setup.rbxcdn.com/version-70bb79661b974de9-extracontent-luapackages.zip"
     },
     {
-      "buildGuid": "version-a6be0dc9d0dd480e",
-      "bytes": 30321724,
+      "buildGuid": "version-70bb79661b974de9",
+      "bytes": 31082020,
       "derivedFrom": "extracontent-models.zip",
-      "sha256": "e1eae53974e6706e0b621d32aa2c023cd788883ea07e677b4a6f4074345017e3",
+      "sha256": "dab986d174b1a77f330ffa58c79ad7a35c913142300af3f24004cd9e31dc381d",
       "sourceType": "derived-official",
-      "sourceUrl": "https://setup.rbxcdn.com/version-a6be0dc9d0dd480e-extracontent-models.zip"
+      "sourceUrl": "https://setup.rbxcdn.com/version-70bb79661b974de9-extracontent-models.zip"
     },
     {
-      "buildGuid": "version-a6be0dc9d0dd480e",
+      "buildGuid": "version-70bb79661b974de9",
       "bytes": 610717,
       "derivedFrom": "extracontent-translations.zip",
       "sha256": "16cd03787910fec0340c58cd4efd4ba47d1f00d61395c76693cd5db695db58a4",
       "sourceType": "derived-official",
-      "sourceUrl": "https://setup.rbxcdn.com/version-a6be0dc9d0dd480e-extracontent-translations.zip"
+      "sourceUrl": "https://setup.rbxcdn.com/version-70bb79661b974de9-extracontent-translations.zip"
     }
   ],
-  "sequence": 211,
+  "sequence": 212,
   "status": "available",
   "summary": {
-    "cpp": 28,
+    "cpp": 31,
     "engineRevision": 1,
     "lua": 0,
     "method": "C++: explicitly prefixed native strings. Lua: explicit names and DefineFast/GetFast literals. These are observations, not a complete executable registration table. LIVE values are separate."

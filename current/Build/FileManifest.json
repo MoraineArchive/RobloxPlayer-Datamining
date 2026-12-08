@@ -69,7 +69,7 @@
       "ExtraContent",
       "LuaPackages"
     ],
-    "checksum": "e9a6c36645dddf58858e393abbfc9a87",
+    "checksum": "64906a10813319f237b64ccbd3d31d19",
     "path": "ExtraContent/LuaPackages/Packages/_Index/FoundationImages/FoundationImages/SpriteSheets/img_set_1x_3.png"
   },
   {
@@ -294,7 +294,7 @@
       "ExtraContent",
       "LuaPackages"
     ],
-    "checksum": "64fa9fe3f0d158fe0f84d9b830d7e328",
+    "checksum": "d2c547dcb0cd0406fa40d091f391a991",
     "path": "ExtraContent/LuaPackages/Packages/_Index/FoundationImages/FoundationImages/SpriteSheets/img_set_2x_3.png"
   },
   {
@@ -312,7 +312,7 @@
       "ExtraContent",
       "LuaPackages"
     ],
-    "checksum": "59a39f6530a6f248ee74a06b51679057",
+    "checksum": "13f3445cadf97fe88fd2c2b1498ce70d",
     "path": "ExtraContent/LuaPackages/Packages/_Index/FoundationImages/FoundationImages/SpriteSheets/img_set_2x_5.png"
   },
   {
@@ -510,7 +510,7 @@
       "ExtraContent",
       "LuaPackages"
     ],
-    "checksum": "919a0c063597786e17346e86f36999e2",
+    "checksum": "41372fa1384c4c7db26bf3026b9a499c",
     "path": "ExtraContent/LuaPackages/Packages/_Index/FoundationImages/FoundationImages/SpriteSheets/img_set_3x_5.png"
   },
   {
@@ -528,7 +528,7 @@
       "ExtraContent",
       "LuaPackages"
     ],
-    "checksum": "e13858f0ae81938bbbdc49e3db9699c2",
+    "checksum": "27ecb67f78f135d277810a97eb3bd2fd",
     "path": "ExtraContent/LuaPackages/Packages/_Index/FoundationImages/FoundationImages/SpriteSheets/img_set_3x_7.png"
   },
   {
@@ -572,7 +572,7 @@
       "ExtraContent",
       "voice"
     ],
-    "checksum": "5c6f72c5f39da37237e65cefa899f69a",
+    "checksum": "0d8e0875091fa9195a6a54cd68a447fa",
     "path": "ExtraContent/models/CrossExpVoiceDataModelPatch/CrossExpVoiceDataModelPatch.rbxm"
   },
   {
@@ -580,7 +580,7 @@
       "content",
       "ExtraContent"
     ],
-    "checksum": "28ef7b45dfac4a043be540ca21b03e0e",
+    "checksum": "3754e027532f1f5d5e8a23d382708415",
     "path": "ExtraContent/models/InExperience/InExperience.rbxm"
   },
   {
@@ -588,7 +588,7 @@
       "content",
       "ExtraContent"
     ],
-    "checksum": "f3fb8488b0ce47ef04724f5b0b7b1d31",
+    "checksum": "3a4c0ab25a43a813ed4cd00b5aca4d3e",
     "path": "ExtraContent/models/InExperience/InExperience_checksum"
   },
   {
@@ -604,7 +604,7 @@
       "content",
       "ExtraContent"
     ],
-    "checksum": "40b770589f8995d8e708d81199cafc50",
+    "checksum": "0c5a6c3ec54e9609a7bb8b444a567b6b",
     "path": "ExtraContent/models/UniversalApp/UniversalApp.rbxm"
   },
   {
@@ -612,7 +612,7 @@
       "content",
       "ExtraContent"
     ],
-    "checksum": "57a82e08ccc8e43c358029778bf18e70",
+    "checksum": "e5b37231aed7bf45ed931a9db9602f17",
     "path": "ExtraContent/models/UniversalApp/UniversalApp_checksum"
   },
   {
@@ -3204,24 +3204,6 @@
     ],
     "checksum": "ba877f5f935c282d697954cb8ca18e87",
     "path": "ExtraContent/textures/ui/LuaApp/graphic/starburst_center_classic_dark.png"
-  },
-  {
-    "categories": [
-      "content",
-      "ExtraContent",
-      "UI"
-    ],
-    "checksum": "335c150bc51048b2a9a574c48958f1d7",
-    "path": "ExtraContent/textures/ui/LuaApp/graphic/starburst_center_classic_kids_dark.png"
-  },
-  {
-    "categories": [
-      "content",
-      "ExtraContent",
-      "UI"
-    ],
-    "checksum": "8038d2634ad0ec8ad64a94f5cc213c68",
-    "path": "ExtraContent/textures/ui/LuaApp/graphic/starburst_center_classic_kids_light.png"
   },
   {
     "categories": [
@@ -7405,21 +7387,21 @@
     "categories": [
       "other"
     ],
-    "checksum": "8a45988d270151fdb5abd243a8fa6c0e",
+    "checksum": "46e2e47a9250e1051702f16a74e8244a",
     "path": "RobloxCrashHandler.exe"
   },
   {
     "categories": [
       "other"
     ],
-    "checksum": "cb04bb5c9e05e9d356b1e122de078f2b",
+    "checksum": "001a0cd278fad909d491d821ca66087e",
     "path": "RobloxPlayerBeta.dll"
   },
   {
     "categories": [
       "other"
     ],
-    "checksum": "0453d3bcdb7c0fe07928832bdcf1b8e0",
+    "checksum": "3ed7f9960424b9e08bd0c73c7f30a6b5",
     "path": "RobloxPlayerBeta.exe"
   },
   {
@@ -7970,8 +7952,48 @@
       "content",
       "avatar"
     ],
+    "checksum": "ca1b4139c324ffbd73aa7a6bb30858cf",
+    "path": "content/avatar/scripts/humanoidAnimateSAuth/RunAnimate.Client.lua"
+  },
+  {
+    "categories": [
+      "content",
+      "avatar"
+    ],
+    "checksum": "2e108478f0323a0268fbd82406cebf5b",
+    "path": "content/avatar/scripts/humanoidAnimateSAuth/RunAnimate.Server.lua"
+  },
+  {
+    "categories": [
+      "content",
+      "avatar"
+    ],
+    "checksum": "4bc1be15223c163f61befc264237d928",
+    "path": "content/avatar/scripts/humanoidAnimateSAuth/humanoidAnimateSAuth.lua"
+  },
+  {
+    "categories": [
+      "content",
+      "avatar"
+    ],
+    "checksum": "39306d1ccf408747cf978e3207e804b9",
+    "path": "content/avatar/scripts/humanoidAnimateSAuth/humanoidAnimateSAuth_DEPRECATED_20261026.lua"
+  },
+  {
+    "categories": [
+      "content",
+      "avatar"
+    ],
     "checksum": "aaa47d2b25feb788495421d797a83fc9",
     "path": "content/avatar/scripts/humanoidHealthRegenScript.rbxmx"
+  },
+  {
+    "categories": [
+      "content",
+      "avatar"
+    ],
+    "checksum": "99b2e261537a835bc47e2aafedda58bc",
+    "path": "content/avatar/scripts/humanoidR15AnimateLiveUpdates.lua"
   },
   {
     "categories": [
@@ -8261,7 +8283,7 @@
     "categories": [
       "content"
     ],
-    "checksum": "680e78b354965d5b575abf05c5995a24",
+    "checksum": "7452b26b848111e193d6e6665043bf10",
     "path": "content/configs/InExperiencePatchConfig/InExperiencePatchConfig.json"
   },
   {
@@ -8275,7 +8297,7 @@
     "categories": [
       "content"
     ],
-    "checksum": "e3e57f23fb9e1c5d4124b327afe68ea3",
+    "checksum": "b7072ad3855b4e57604ec67c78b9e2a7",
     "path": "content/configs/PerformanceConfigs/rofiler.js"
   },
   {
@@ -8310,7 +8332,7 @@
     "categories": [
       "content"
     ],
-    "checksum": "9302eea382c5f19b91e3f87cc1a3fdda",
+    "checksum": "7d3dadcc543ba464507f941a02d5b300",
     "path": "content/configs/UniversalAppPatchConfig/UniversalAppPatchConfig.json"
   },
   {
@@ -24069,35 +24091,35 @@
     "categories": [
       "other"
     ],
-    "checksum": "cb0cc3051a4b942c8cd5e53934ef9039",
+    "checksum": "b2d9d35793a0b4cfe208591258e90eb4",
     "path": "shaders/shaders_d3d10.pack"
   },
   {
     "categories": [
       "other"
     ],
-    "checksum": "6093f3a5e929c0602b8d594c39d94ce9",
+    "checksum": "0479f26c657756e8616a82393cb153ab",
     "path": "shaders/shaders_d3d10_1.pack"
   },
   {
     "categories": [
       "other"
     ],
-    "checksum": "11ef855f0323ef4c7ae6f48db70621c6",
+    "checksum": "90c4c8701e815eb0e8e8bc8653311505",
     "path": "shaders/shaders_d3d11.pack"
   },
   {
     "categories": [
       "other"
     ],
-    "checksum": "33145dc7c5879ab019dcd6368477f67e",
+    "checksum": "6747e7031287bf0745e400dbd5ffc224",
     "path": "shaders/shaders_glsl3.pack"
   },
   {
     "categories": [
       "other"
     ],
-    "checksum": "ca17ce184d48f48f55415ad7379bbda3",
+    "checksum": "2d1d784385f0286d96778c8da0789e76",
     "path": "shaders/shaders_vulkan_desktop.pack"
   },
   {

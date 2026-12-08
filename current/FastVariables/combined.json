@@ -1,196 +1,217 @@
 [
   {
     "firstObserved": "2026-10-07T20:14:05.720Z",
-    "lastObserved": "2026-12-02T05:02:53.368Z",
+    "lastObserved": "2026-12-08T20:33:45.884Z",
     "name": "DFFlagSoundServiceMockOutputDevices",
     "origin": "C++",
     "target": "WindowsPlayer"
   },
   {
     "firstObserved": "2026-09-06T16:41:54.951Z",
-    "lastObserved": "2026-12-02T05:02:53.368Z",
+    "lastObserved": "2026-12-08T20:33:45.884Z",
     "name": "DFIntGameNetLocalSpaceMaxSendIndex",
     "origin": "C++",
     "target": "WindowsPlayer"
   },
   {
+    "firstObserved": "2026-12-08T20:33:45.884Z",
+    "lastObserved": "2026-12-08T20:33:45.884Z",
+    "name": "DFIntIpv6ConnectAttemptCount",
+    "origin": "C++",
+    "target": "WindowsPlayer"
+  },
+  {
+    "firstObserved": "2026-12-08T20:33:45.884Z",
+    "lastObserved": "2026-12-08T20:33:45.884Z",
+    "name": "DFIntIpv6ConnectTimeoutMs",
+    "origin": "C++",
+    "target": "WindowsPlayer"
+  },
+  {
+    "firstObserved": "2026-12-08T20:33:45.884Z",
+    "lastObserved": "2026-12-08T20:33:45.884Z",
+    "name": "DFStringVideoUsageLabelAllowlistCsv",
+    "origin": "C++",
+    "target": "WindowsPlayer"
+  },
+  {
     "firstObserved": "2026-12-02T05:02:53.368Z",
-    "lastObserved": "2026-12-02T05:02:53.368Z",
+    "lastObserved": "2026-12-08T20:33:45.884Z",
     "name": "FFlagAvatarCreationServiceMockSelfieInput",
     "origin": "C++",
     "target": "WindowsPlayer"
   },
   {
     "firstObserved": "2026-09-06T16:41:54.951Z",
-    "lastObserved": "2026-12-02T05:02:53.368Z",
+    "lastObserved": "2026-12-08T20:33:45.884Z",
     "name": "FFlagCollectionServiceTagAddedRemovedOnInstanceSignals",
     "origin": "C++",
     "target": "WindowsPlayer"
   },
   {
     "firstObserved": "2026-09-06T16:41:54.951Z",
-    "lastObserved": "2026-12-02T05:02:53.368Z",
+    "lastObserved": "2026-12-08T20:33:45.884Z",
     "name": "FFlagDebugEnableLocalAppUpdateChecks",
     "origin": "C++",
     "target": "WindowsPlayer"
   },
   {
     "firstObserved": "2026-11-01T01:31:23.462Z",
-    "lastObserved": "2026-12-02T05:02:53.368Z",
+    "lastObserved": "2026-12-08T20:33:45.884Z",
     "name": "FFlagDebugEnableTestCoordinatorService",
     "origin": "C++",
     "target": "WindowsPlayer"
   },
   {
     "firstObserved": "2026-09-06T16:41:54.951Z",
-    "lastObserved": "2026-12-02T05:02:53.368Z",
+    "lastObserved": "2026-12-08T20:33:45.884Z",
     "name": "FFlagDebugEnableTestServiceDeterministicCapture",
     "origin": "C++",
     "target": "WindowsPlayer"
   },
   {
     "firstObserved": "2026-09-06T16:41:54.951Z",
-    "lastObserved": "2026-12-02T05:02:53.368Z",
+    "lastObserved": "2026-12-08T20:33:45.884Z",
     "name": "FFlagDebugEnableTestServiceVideoCapture",
     "origin": "C++",
     "target": "WindowsPlayer"
   },
   {
     "firstObserved": "2026-11-06T00:24:15.053Z",
-    "lastObserved": "2026-12-02T05:02:53.368Z",
+    "lastObserved": "2026-12-08T20:33:45.884Z",
     "name": "FFlagDebugUTPController",
     "origin": "C++",
     "target": "WindowsPlayer"
   },
   {
-    "firstObserved": "2026-09-06T16:41:54.951Z",
-    "lastObserved": "2026-12-02T05:02:53.368Z",
-    "name": "FFlagDifferentiateStreamedOut",
-    "origin": "C++",
-    "target": "WindowsPlayer"
-  },
-  {
     "firstObserved": "2026-11-01T01:31:23.462Z",
-    "lastObserved": "2026-12-02T05:02:53.368Z",
+    "lastObserved": "2026-12-08T20:33:45.884Z",
     "name": "FFlagFeatureMatchingEnabled",
     "origin": "C++",
     "target": "WindowsPlayer"
   },
   {
     "firstObserved": "2026-11-01T01:31:23.462Z",
-    "lastObserved": "2026-12-02T05:02:53.368Z",
+    "lastObserved": "2026-12-08T20:33:45.884Z",
     "name": "FFlagFeatureMatchingSearchEnabled",
     "origin": "C++",
     "target": "WindowsPlayer"
   },
   {
     "firstObserved": "2026-09-06T16:41:54.951Z",
-    "lastObserved": "2026-12-02T05:02:53.368Z",
+    "lastObserved": "2026-12-08T20:33:45.884Z",
     "name": "FFlagLCQualityValidation",
     "origin": "C++",
     "target": "WindowsPlayer"
   },
   {
+    "firstObserved": "2026-12-08T20:33:45.884Z",
+    "lastObserved": "2026-12-08T20:33:45.884Z",
+    "name": "FFlagLDP1124PluginIdentityHandle",
+    "origin": "C++",
+    "target": "WindowsPlayer"
+  },
+  {
     "firstObserved": "2026-09-06T16:41:54.951Z",
-    "lastObserved": "2026-12-02T05:02:53.368Z",
+    "lastObserved": "2026-12-08T20:33:45.884Z",
     "name": "FFlagLuauExpressionReferencesMethod",
     "origin": "C++",
     "target": "WindowsPlayer"
   },
   {
     "firstObserved": "2026-12-02T05:02:53.368Z",
-    "lastObserved": "2026-12-02T05:02:53.368Z",
+    "lastObserved": "2026-12-08T20:33:45.884Z",
     "name": "FFlagPerformanceControlHarmonyMemoryPressureCallbackEnabled",
     "origin": "C++",
     "target": "WindowsPlayer"
   },
   {
     "firstObserved": "2026-11-17T21:39:54.934Z",
-    "lastObserved": "2026-12-02T05:02:53.368Z",
+    "lastObserved": "2026-12-08T20:33:45.884Z",
     "name": "FFlagUGCValidateCurveAnimationRenderedFrames",
     "origin": "C++",
     "target": "WindowsPlayer"
   },
   {
     "firstObserved": "2026-09-06T16:41:54.951Z",
-    "lastObserved": "2026-12-02T05:02:53.368Z",
+    "lastObserved": "2026-12-08T20:33:45.884Z",
     "name": "FFlagUGCValidateInstanceTreesEquivalent",
     "origin": "C++",
     "target": "WindowsPlayer"
   },
   {
     "firstObserved": "2026-09-06T16:41:54.951Z",
-    "lastObserved": "2026-12-02T05:02:53.368Z",
+    "lastObserved": "2026-12-08T20:33:45.884Z",
     "name": "FFlagUGCValidatePropertiesSensible",
     "origin": "C++",
     "target": "WindowsPlayer"
   },
   {
     "firstObserved": "2026-09-06T16:41:54.951Z",
-    "lastObserved": "2026-12-02T05:02:53.368Z",
+    "lastObserved": "2026-12-08T20:33:45.884Z",
     "name": "FFlagUGCValidateSerializeExcludeCollisionPhysics",
     "origin": "C++",
     "target": "WindowsPlayer"
   },
   {
     "firstObserved": "2026-11-01T01:31:23.462Z",
-    "lastObserved": "2026-12-02T05:02:53.368Z",
+    "lastObserved": "2026-12-08T20:33:45.884Z",
     "name": "FFlagVideoCaptureServiceMockInput",
     "origin": "C++",
     "target": "WindowsPlayer"
   },
   {
     "firstObserved": "2026-09-06T16:41:54.951Z",
-    "lastObserved": "2026-12-02T05:02:53.368Z",
+    "lastObserved": "2026-12-08T20:33:45.884Z",
     "name": "FFlagVoiceUseWebRTCSession",
     "origin": "C++",
     "target": "WindowsPlayer"
   },
   {
     "firstObserved": "2026-10-13T23:21:02.633Z",
-    "lastObserved": "2026-12-02T05:02:53.368Z",
+    "lastObserved": "2026-12-08T20:33:45.884Z",
     "name": "FFlagWinInstallerWebBtidOverride",
     "origin": "C++",
     "target": "WindowsPlayer"
   },
   {
-    "firstObserved": "2026-10-07T20:14:05.720Z",
-    "lastObserved": "2026-12-02T05:02:53.368Z",
-    "name": "FFlagWIPTrackPackagelinkOverrides",
-    "origin": "C++",
-    "target": "WindowsPlayer"
-  },
-  {
     "firstObserved": "2026-09-06T16:41:54.951Z",
-    "lastObserved": "2026-12-02T05:02:53.368Z",
+    "lastObserved": "2026-12-08T20:33:45.884Z",
     "name": "FStringDebugRenderingTestVideoCapturePath",
     "origin": "C++",
     "target": "WindowsPlayer"
   },
   {
     "firstObserved": "2026-11-06T00:24:15.053Z",
-    "lastObserved": "2026-12-02T05:02:53.368Z",
+    "lastObserved": "2026-12-08T20:33:45.884Z",
     "name": "FStringDebugUTPLauncherWebSocketUri",
     "origin": "C++",
     "target": "WindowsPlayer"
   },
   {
+    "firstObserved": "2026-12-08T20:33:45.884Z",
+    "lastObserved": "2026-12-08T20:33:45.884Z",
+    "name": "FStringLogReporterSentryDsn",
+    "origin": "C++",
+    "target": "WindowsPlayer"
+  },
+  {
     "firstObserved": "2026-12-02T05:02:53.368Z",
-    "lastObserved": "2026-12-02T05:02:53.368Z",
+    "lastObserved": "2026-12-08T20:33:45.884Z",
     "name": "FStringPerformanceControlIncludedTunables",
     "origin": "C++",
     "target": "WindowsPlayer"
   },
   {
     "firstObserved": "2026-09-06T16:41:54.951Z",
-    "lastObserved": "2026-12-02T05:02:53.368Z",
+    "lastObserved": "2026-12-08T20:33:45.884Z",
     "name": "FStringSlimTranscoderResourcePath",
     "origin": "C++",
     "target": "WindowsPlayer"
   },
   {
     "firstObserved": "2026-09-06T16:41:54.951Z",
-    "lastObserved": "2026-12-02T05:02:53.368Z",
+    "lastObserved": "2026-12-08T20:33:45.884Z",
     "name": "FStringTextureTranscodeRollout",
     "origin": "C++",
     "target": "WindowsPlayer"

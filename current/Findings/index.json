@@ -811,11 +811,63 @@
             "rbx",
             "uri"
           ]
+        },
+        {
+          "after": "True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214;10781121847;10782241858",
+          "before": "True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214",
+          "concepts": [
+            "avatar",
+            "abilities"
+          ],
+          "eventPath": "2026/12/08/20-33-49Z_build_version-70bb79661b974de9",
+          "evidencePath": "2026/12/08/20-33-49Z_build_version-70bb79661b974de9/changes.json",
+          "family": "LiveSettings",
+          "id": "a755500a4a26968e5595504599d6feb6aff5dc231d1714f7162f344dfbeaf06c",
+          "key": "DFFlagAvatarAbilitiesUseStudioBeta2Asset_UniverseFilter",
+          "kind": "LiveSettings",
+          "observedAt": "2026-12-08T20:33:49.388Z",
+          "operation": "changed",
+          "surface": "LiveSettings",
+          "target": "WindowsPlayer",
+          "tokens": [
+            "abilities",
+            "asset",
+            "avatar",
+            "beta2",
+            "filter",
+            "universe"
+          ]
+        },
+        {
+          "after": "rbxassetid://116306238329286",
+          "before": "rbxassetid://90046778086349",
+          "concepts": [
+            "avatar",
+            "abilities"
+          ],
+          "eventPath": "2026/12/08/20-33-49Z_build_version-70bb79661b974de9",
+          "evidencePath": "2026/12/08/20-33-49Z_build_version-70bb79661b974de9/changes.json",
+          "family": "LiveSettings",
+          "id": "ee75c7638180eac782fde3591b3dd554049846bf2f1b83a23cae4c8b8aea3640",
+          "key": "DFStringRbxAvatarAbilitiesStudioBeta2ContentUri",
+          "kind": "LiveSettings",
+          "observedAt": "2026-12-08T20:33:49.388Z",
+          "operation": "changed",
+          "surface": "LiveSettings",
+          "target": "WindowsPlayer",
+          "tokens": [
+            "abilities",
+            "avatar",
+            "beta2",
+            "content",
+            "rbx",
+            "uri"
+          ]
         }
       ],
       "firstObservedAt": "2026-09-09T23:33:55.514Z",
       "id": "avatar-abilities",
-      "lastObservedAt": "2026-12-05T01:03:34.294Z",
+      "lastObservedAt": "2026-12-08T20:33:49.388Z",
       "lifecycle": [
         {
           "observedAt": "2026-09-10T21:09:36.106Z",
@@ -860,103 +912,6 @@
         "profile"
       ],
       "evidence": [
-        {
-          "concepts": [
-            "profile",
-            "frames"
-          ],
-          "eventPath": "2026/09/09/18-28-14Z_datasets",
-          "evidencePath": "2026/09/09/18-28-14Z_datasets/changes.json",
-          "family": "LiveSettings",
-          "id": "457b26761d50f7884770df2b9c036b29b47f8b73235f6c3a2e3c453f7e7918fc",
-          "key": "FFlagAddSDUIEditProfileFramesAction_Staged",
-          "kind": "LiveSettings",
-          "observedAt": "2026-09-09T18:28:14.150Z",
-          "operation": "added",
-          "surface": "LiveSettings",
-          "target": "WindowsPlayer",
-          "tokens": [
-            "action",
-            "add",
-            "edit",
-            "frames",
-            "profile",
-            "sdui"
-          ]
-        },
-        {
-          "after": "1;Social.Friends;Social.Friends.FriendsSort.ProfileFrames-V2-BackTest;2122281973;flagbank",
-          "before": "1;Social.Friends;Social.Friends.FriendsSort.ProfileFrames-V2;2122281973;flagbank",
-          "concepts": [
-            "profile",
-            "frames"
-          ],
-          "eventPath": "2026/09/09/18-28-14Z_datasets",
-          "evidencePath": "2026/09/09/18-28-14Z_datasets/changes.json",
-          "family": "LiveSettings",
-          "id": "59f762ce3baf046da28c6b75a27020726d541fda777a075a27d9c2288ac70658",
-          "key": "FFlagFriendsCarouselProfileFrameEnabled_IXP",
-          "kind": "LiveSettings",
-          "observedAt": "2026-09-09T18:28:14.150Z",
-          "operation": "changed",
-          "surface": "LiveSettings",
-          "target": "WindowsPlayer",
-          "tokens": [
-            "carousel",
-            "frame",
-            "friends",
-            "ixp",
-            "profile"
-          ]
-        },
-        {
-          "concepts": [
-            "profile",
-            "frames"
-          ],
-          "eventPath": "2026/09/09/20-03-08Z_datasets",
-          "evidencePath": "2026/09/09/20-03-08Z_datasets/changes.json",
-          "family": "LiveSettings",
-          "id": "223f10d85e04bcd12289095f38c90cb81283bb27ddfcfe934e62c5442df4532b",
-          "key": "FFlagAddSDUIEditProfileFramesAction",
-          "kind": "LiveSettings",
-          "observedAt": "2026-09-09T20:03:08.940Z",
-          "operation": "added",
-          "surface": "LiveSettings",
-          "target": "WindowsPlayer",
-          "tokens": [
-            "action",
-            "add",
-            "edit",
-            "frames",
-            "profile",
-            "sdui"
-          ]
-        },
-        {
-          "concepts": [
-            "profile",
-            "frames"
-          ],
-          "eventPath": "2026/09/09/20-03-08Z_datasets",
-          "evidencePath": "2026/09/09/20-03-08Z_datasets/changes.json",
-          "family": "LiveSettings",
-          "id": "3138e19117a42fb64f6ccecdd4bd2076f189a262be6545d0cb41a96c8cab706e",
-          "key": "FFlagAddSDUIEditProfileFramesAction_Staged",
-          "kind": "LiveSettings",
-          "observedAt": "2026-09-09T20:03:08.940Z",
-          "operation": "removed",
-          "surface": "LiveSettings",
-          "target": "WindowsPlayer",
-          "tokens": [
-            "action",
-            "add",
-            "edit",
-            "frames",
-            "profile",
-            "sdui"
-          ]
-        },
         {
           "concepts": [
             "profile",
@@ -1260,18 +1215,10 @@
           ]
         }
       ],
-      "firstObservedAt": "2026-09-09T18:28:14.150Z",
+      "firstObservedAt": "2026-09-10T21:09:36.106Z",
       "id": "profile-frames",
       "lastObservedAt": "2026-12-03T05:40:03.285Z",
       "lifecycle": [
-        {
-          "observedAt": "2026-09-09T20:03:08.940Z",
-          "signalIds": [
-            "223f10d85e04bcd12289095f38c90cb81283bb27ddfcfe934e62c5442df4532b",
-            "457b26761d50f7884770df2b9c036b29b47f8b73235f6c3a2e3c453f7e7918fc"
-          ],
-          "type": "staged-to-non-staged"
-        },
         {
           "observedAt": "2026-09-11T00:14:17.885Z",
           "signalIds": [

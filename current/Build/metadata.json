@@ -3,32 +3,32 @@
   "provenance": [
     {
       "bytes": 103,
-      "sha256": "365d466b9035132ac44e611c52ca010e57256a9f4946f7e3695b60b5c0f47b46",
+      "sha256": "0211646c4d446c62f3325c7fb5dc723bcfe4e09c3c14e26d5bcdf2a44955d0ea",
       "sourceType": "official",
       "sourceUrl": "https://clientsettings.roblox.com/v2/client-version/WindowsPlayer"
     },
     {
-      "buildGuid": "version-a6be0dc9d0dd480e",
-      "bytes": 1636,
-      "sha256": "d10e04bbfecd3ca66263ec94dd2d4a0ec5d4c714c284338c19b3d3d83205f772",
+      "buildGuid": "version-70bb79661b974de9",
+      "bytes": 1637,
+      "sha256": "45165f54994f74be98810f048d40232074942499ce74e20aa846f5af61b1990a",
       "sourceType": "official",
-      "sourceUrl": "https://setup.rbxcdn.com/version-a6be0dc9d0dd480e-rbxPkgManifest.txt"
+      "sourceUrl": "https://setup.rbxcdn.com/version-70bb79661b974de9-rbxPkgManifest.txt"
     },
     {
-      "buildGuid": "version-a6be0dc9d0dd480e",
-      "bytes": 254603,
-      "sha256": "3d07361a54a73818281be16450f7b60679b8c63edde045fdc1783b4e8f9898f6",
+      "buildGuid": "version-70bb79661b974de9",
+      "bytes": 254896,
+      "sha256": "14cfd211dc0826a49b87e957c4ece2f77136f72c7e510aa7ecc5c9511fad97f2",
       "sourceType": "official",
-      "sourceUrl": "https://setup.rbxcdn.com/version-a6be0dc9d0dd480e-rbxManifest.txt"
+      "sourceUrl": "https://setup.rbxcdn.com/version-70bb79661b974de9-rbxManifest.txt"
     }
   ],
   "status": "available",
   "summary": {
     "engineRevision": 1,
-    "guid": "version-a6be0dc9d0dd480e",
-    "manifestFiles": 2861,
+    "guid": "version-70bb79661b974de9",
+    "manifestFiles": 2864,
     "packages": 22,
-    "version": "0.749.0.7491426"
+    "version": "0.750.0.7502041"
   },
   "target": "WindowsPlayer"
 }

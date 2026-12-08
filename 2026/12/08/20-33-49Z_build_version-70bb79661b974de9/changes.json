@@ -1,0 +1,612 @@
+{
+  "build": {
+    "engineRevision": 1,
+    "guid": "version-70bb79661b974de9",
+    "manifestFiles": 2864,
+    "packages": 22,
+    "version": "0.750.0.7502041"
+  },
+  "datasets": {
+    "Build": {
+      "current": "de7907fb31f6eec0e3435214a9f360f87aca0d27d009ab37eafab55078f8b3a1",
+      "files": {
+        "added": [],
+        "changed": [
+          "FileManifest.json",
+          "Packages.json",
+          "metadata.json",
+          "version.json"
+        ],
+        "removed": [],
+        "unchanged": 0
+      },
+      "previous": "f87ecb02e7483f66362af3e3a4d6d20cbcbae65fab453f69e54e9be83c891fc2",
+      "semantic": {
+        "files": {
+          "added": [
+            "content/avatar/scripts/humanoidAnimateSAuth/RunAnimate.Client.lua",
+            "content/avatar/scripts/humanoidAnimateSAuth/RunAnimate.Server.lua",
+            "content/avatar/scripts/humanoidAnimateSAuth/humanoidAnimateSAuth.lua",
+            "content/avatar/scripts/humanoidAnimateSAuth/humanoidAnimateSAuth_DEPRECATED_20261026.lua",
+            "content/avatar/scripts/humanoidR15AnimateLiveUpdates.lua"
+          ],
+          "changed": [
+            "ExtraContent/LuaPackages/Packages/_Index/FoundationImages/FoundationImages/SpriteSheets/img_set_1x_3.png",
+            "ExtraContent/LuaPackages/Packages/_Index/FoundationImages/FoundationImages/SpriteSheets/img_set_2x_3.png",
+            "ExtraContent/LuaPackages/Packages/_Index/FoundationImages/FoundationImages/SpriteSheets/img_set_2x_5.png",
+            "ExtraContent/LuaPackages/Packages/_Index/FoundationImages/FoundationImages/SpriteSheets/img_set_3x_5.png",
+            "ExtraContent/LuaPackages/Packages/_Index/FoundationImages/FoundationImages/SpriteSheets/img_set_3x_7.png",
+            "ExtraContent/models/CrossExpVoiceDataModelPatch/CrossExpVoiceDataModelPatch.rbxm",
+            "ExtraContent/models/InExperience/InExperience.rbxm",
+            "ExtraContent/models/InExperience/InExperience_checksum",
+            "ExtraContent/models/UniversalApp/UniversalApp.rbxm",
+            "ExtraContent/models/UniversalApp/UniversalApp_checksum",
+            "RobloxCrashHandler.exe",
+            "RobloxPlayerBeta.dll",
+            "RobloxPlayerBeta.exe",
+            "content/configs/InExperiencePatchConfig/InExperiencePatchConfig.json",
+            "content/configs/PerformanceConfigs/rofiler.js",
+            "content/configs/UniversalAppPatchConfig/UniversalAppPatchConfig.json",
+            "shaders/shaders_d3d10.pack",
+            "shaders/shaders_d3d10_1.pack",
+            "shaders/shaders_d3d11.pack",
+            "shaders/shaders_glsl3.pack",
+            "shaders/shaders_vulkan_desktop.pack"
+          ],
+          "removed": [
+            "ExtraContent/textures/ui/LuaApp/graphic/starburst_center_classic_kids_dark.png",
+            "ExtraContent/textures/ui/LuaApp/graphic/starburst_center_classic_kids_light.png"
+          ],
+          "unchanged": 2838
+        },
+        "packages": {
+          "added": [],
+          "changed": [
+            {
+              "after": {
+                "checksum": "2244677170700e59cd4807371a2fb96b",
+                "compressedSize": 142897635,
+                "name": "RobloxApp.zip",
+                "uncompressedSize": 180424235
+              },
+              "before": {
+                "checksum": "044ef1d9fbf27f83f715f9e5cca0d21e",
+                "compressedSize": 140054008,
+                "name": "RobloxApp.zip",
+                "uncompressedSize": 177362475
+              },
+              "name": "RobloxApp.zip"
+            },
+            {
+              "after": {
+                "checksum": "fbae6311e01d4069b8d0418f5d08846d",
+                "compressedSize": 13847504,
+                "name": "RobloxPlayerInstaller.exe",
+                "uncompressedSize": 13847504
+              },
+              "before": {
+                "checksum": "be49d873aa777be2888e234e58dacde1",
+                "compressedSize": 13821392,
+                "name": "RobloxPlayerInstaller.exe",
+                "uncompressedSize": 13821392
+              },
+              "name": "RobloxPlayerInstaller.exe"
+            },
+            {
+              "after": {
+                "checksum": "d35878b63a4763116779c636756171b5",
+                "compressedSize": 83405,
+                "name": "WebView2.zip",
+                "uncompressedSize": 166000
+              },
+              "before": {
+                "checksum": "9e34ab79e912cb4a3965375086d4293e",
+                "compressedSize": 83405,
+                "name": "WebView2.zip",
+                "uncompressedSize": 166000
+              },
+              "name": "WebView2.zip"
+            },
+            {
+              "after": {
+                "checksum": "0b9b80dcf2699cb1e4c82ab52dc13754",
+                "compressedSize": 370160,
+                "name": "content-avatar.zip",
+                "uncompressedSize": 1310757
+              },
+              "before": {
+                "checksum": "47b70a36f8518a65f415d26dc976f408",
+                "compressedSize": 334757,
+                "name": "content-avatar.zip",
+                "uncompressedSize": 1170746
+              },
+              "name": "content-avatar.zip"
+            },
+            {
+              "after": {
+                "checksum": "6fd8df1c904eec77cf87d5afd79612b4",
+                "compressedSize": 307058,
+                "name": "content-configs.zip",
+                "uncompressedSize": 1807100
+              },
+              "before": {
+                "checksum": "88c656f4bb8114958fec01231c120f35",
+                "compressedSize": 307051,
+                "name": "content-configs.zip",
+                "uncompressedSize": 1807046
+              },
+              "name": "content-configs.zip"
+            },
+            {
+              "after": {
+                "checksum": "41eb526eb166f023a1ed2ccc9ee62395",
+                "compressedSize": 2773085,
+                "name": "extracontent-luapackages.zip",
+                "uncompressedSize": 3088956
+              },
+              "before": {
+                "checksum": "ff417b107f9e0a25cc286f2b1c47d323",
+                "compressedSize": 2774847,
+                "name": "extracontent-luapackages.zip",
+                "uncompressedSize": 3091218
+              },
+              "name": "extracontent-luapackages.zip"
+            },
+            {
+              "after": {
+                "checksum": "7d2c3672ad65f1646c934865f7dd7865",
+                "compressedSize": 31082020,
+                "name": "extracontent-models.zip",
+                "uncompressedSize": 31158797
+              },
+              "before": {
+                "checksum": "b0859be9b5211fa13a999c60fbd39793",
+                "compressedSize": 30321724,
+                "name": "extracontent-models.zip",
+                "uncompressedSize": 30401767
+              },
+              "name": "extracontent-models.zip"
+            },
+            {
+              "after": {
+                "checksum": "9ba3e615eca8f4bb0ec7c4a40e5ffac9",
+                "compressedSize": 5983318,
+                "name": "extracontent-textures.zip",
+                "uncompressedSize": 6420423
+              },
+              "before": {
+                "checksum": "7efc8449f0be6c3451b9ab7e94c97209",
+                "compressedSize": 6033906,
+                "name": "extracontent-textures.zip",
+                "uncompressedSize": 6470873
+              },
+              "name": "extracontent-textures.zip"
+            },
+            {
+              "after": {
+                "checksum": "1ff0df76b5541896e7b215131ba419c0",
+                "compressedSize": 20328605,
+                "name": "shaders.zip",
+                "uncompressedSize": 126345286
+              },
+              "before": {
+                "checksum": "7e3ab75d395eb2ef5b67672481df7f90",
+                "compressedSize": 14738658,
+                "name": "shaders.zip",
+                "uncompressedSize": 94487482
+              },
+              "name": "shaders.zip"
+            },
+            {
+              "after": {
+                "checksum": "b690bd4b8e3b3e62c8d4f79d2d88f9d8",
+                "compressedSize": 142498,
+                "name": "ssl.zip",
+                "uncompressedSize": 248842
+              },
+              "before": {
+                "checksum": "28f01d7742475b69a2efc42de430cefa",
+                "compressedSize": 142498,
+                "name": "ssl.zip",
+                "uncompressedSize": 248842
+              },
+              "name": "ssl.zip"
+            }
+          ],
+          "removed": [],
+          "unchanged": 12
+        }
+      }
+    },
+    "FastVariables": {
+      "current": "5ee99334ad182bc3a25e7fea727519c5a30ef826d24099327d552e420d3ba4d2",
+      "files": {
+        "added": [],
+        "changed": [
+          "combined.json",
+          "cpp.txt",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 1
+      },
+      "previous": "c2209a2778029c4e31477958730c76dc9a087aab4879c0c2f2833b692f71490f",
+      "semantic": {
+        "variables": {
+          "added": [
+            "C++:DFIntIpv6ConnectAttemptCount",
+            "C++:DFIntIpv6ConnectTimeoutMs",
+            "C++:DFStringVideoUsageLabelAllowlistCsv",
+            "C++:FFlagLDP1124PluginIdentityHandle",
+            "C++:FStringLogReporterSentryDsn"
+          ],
+          "changed": [
+            "C++:DFFlagSoundServiceMockOutputDevices",
+            "C++:DFIntGameNetLocalSpaceMaxSendIndex",
+            "C++:FFlagAvatarCreationServiceMockSelfieInput",
+            "C++:FFlagCollectionServiceTagAddedRemovedOnInstanceSignals",
+            "C++:FFlagDebugEnableLocalAppUpdateChecks",
+            "C++:FFlagDebugEnableTestCoordinatorService",
+            "C++:FFlagDebugEnableTestServiceDeterministicCapture",
+            "C++:FFlagDebugEnableTestServiceVideoCapture",
+            "C++:FFlagDebugUTPController",
+            "C++:FFlagFeatureMatchingEnabled",
+            "C++:FFlagFeatureMatchingSearchEnabled",
+            "C++:FFlagLCQualityValidation",
+            "C++:FFlagLuauExpressionReferencesMethod",
+            "C++:FFlagPerformanceControlHarmonyMemoryPressureCallbackEnabled",
+            "C++:FFlagUGCValidateCurveAnimationRenderedFrames",
+            "C++:FFlagUGCValidateInstanceTreesEquivalent",
+            "C++:FFlagUGCValidatePropertiesSensible",
+            "C++:FFlagUGCValidateSerializeExcludeCollisionPhysics",
+            "C++:FFlagVideoCaptureServiceMockInput",
+            "C++:FFlagVoiceUseWebRTCSession",
+            "C++:FFlagWinInstallerWebBtidOverride",
+            "C++:FStringDebugRenderingTestVideoCapturePath",
+            "C++:FStringDebugUTPLauncherWebSocketUri",
+            "C++:FStringPerformanceControlIncludedTunables",
+            "C++:FStringSlimTranscoderResourcePath",
+            "C++:FStringTextureTranscodeRollout"
+          ],
+          "removed": [
+            "C++:FFlagDifferentiateStreamedOut",
+            "C++:FFlagWIPTrackPackagelinkOverrides"
+          ],
+          "unchanged": 0
+        }
+      }
+    },
+    "LiveSettings": {
+      "current": "554ab9417f5130b78f653b4f5b06be75bcd66f390e4f429881b096b499bc59b4",
+      "files": {
+        "added": [],
+        "changed": [
+          "current.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 0
+      },
+      "previous": "1daff33e1f29a3d76b6781d6a5c7ed9e32dfeaa8eb3dd0753dd8ad19d3b58873",
+      "semantic": {
+        "added": [
+          "DFFlagAllowMeshPartContentSerialization",
+          "DFFlagAllowObjectInFilterNew",
+          "DFFlagAvatarSettingsSpawnEffects",
+          "DFFlagBadgeServiceReportAwardBadgeForbidden",
+          "DFFlagBadgeServiceReportAwardBadgeForbidden_UniverseFilter",
+          "DFFlagFileMeshDataSkinMorphHardening",
+          "DFFlagIkControlFixSingleNodeEffectorClamp",
+          "DFFlagMMFDxvaFallbackReportsSoftware",
+          "DFFlagRbxTransportQuicDisablePmtud",
+          "DFFlagRbxTransportQuicHandleRetryWriteFailure",
+          "DFFlagRbxTransportQuicLimitRecvUdpPayloadSize",
+          "DFFlagRbxTransportQuicReadCbIntrusivePtr",
+          "DFFlagRbxTransportTelemetryBrowser",
+          "DFFlagSatBoxBoxExactEdgeLength_Staged",
+          "DFFlagSimResimSkipExcludedBroadphaseAndNotify",
+          "DFFlagUIModifierStateOnDemand",
+          "DFFlagWidgetDataSingleThumbnailCompletion",
+          "FFlagAXCategoryTabFullRowTapArea_Staged",
+          "FFlagAXIaBPlusExclusiveUpsell",
+          "FFlagAXInspectAndBuySpawnEffects",
+          "FFlagAXPersonalizedRecommendationsMenu",
+          "FFlagAXSduiRecommendedTabSwitchRefresh_Staged",
+          "FFlagAXSpawnEffectPlayOnEquip2",
+          "FFlagAXSpawnEffectSheetSubtitle",
+          "FFlagAXSpawnEffectTilesForSubscribers_Staged",
+          "FFlagAXSpawnEffects2",
+          "FFlagAimKnownAssetCacheInFlightDedupe_Staged",
+          "FFlagAnimGraphUIEnableFeatureMatchNode_PlaceFilter",
+          "FFlagAnimGraphUIEnableFeatureMatchNode_UniverseFilter",
+          "FFlagAnimatorKeepInertialBlendOnRigRebuild_PlaceFilter",
+          "FFlagAnimatorKeepInertialBlendOnRigRebuild_UniverseFilter",
+          "FFlagAvatarPreviewerMarketplaceClothingSlotLimit",
+          "FFlagAvatarSettingsClassicLocomotionGraph_PlaceFilter",
+          "FFlagAvatarSettingsClassicLocomotionGraph_UniverseFilter",
+          "FFlagAvatarSettingsHighFidelityMotion_PlaceFilter",
+          "FFlagAvatarSettingsHighFidelityMotion_UniverseFilter",
+          "FFlagBuildComingSoon",
+          "FFlagBuildNewUserWithDotOnBuildTab",
+          "FFlagCloudClientTitleBarInputCoordinates_Staged",
+          "FFlagDeferPeoplePageContentsBesideSideSheet",
+          "FFlagEditableImageDrawImageProjectedDefaultBlendTypes_Staged",
+          "FFlagEnableBaselineProfileVerification_Staged",
+          "FFlagEnableHomePageSduiPrefetch",
+          "FFlagEnableInterstitialAdDuringJoin3_Staged",
+          "FFlagEnableNativeOmniPrefetch4_Staged",
+          "FFlagEnableResumeRealtimeAfterStartupIos",
+          "FFlagExpChatStickyTabs5_Staged",
+          "FFlagExpChatStickyTabsLogExposure",
+          "FFlagFRMUniformParticlePoolLimits_Staged",
+          "FFlagFeatureMatchingEnabled_PlaceFilter",
+          "FFlagFeatureMatchingEnabled_UniverseFilter",
+          "FFlagFeatureMatchingSearchEnabled_PlaceFilter",
+          "FFlagFeatureMatchingSearchEnabled_UniverseFilter",
+          "FFlagFixKTXMipCountBounds",
+          "FFlagFixLeaderboardFocusError_Staged",
+          "FFlagFlyoutUseFoundationPrimaryNavItem_Staged",
+          "FFlagFoundationPopoverContentAnchorFix_Staged",
+          "FFlagFoundationPopoverPluginPoolReclaim",
+          "FFlagFoundationPopoverPluginSettleRenders",
+          "FFlagFriendsCallingBugBashReport_IXP",
+          "FFlagGen3dSceneGenSurface_Staged",
+          "FFlagHelpPageCCL_PlaceFilter",
+          "FFlagHelpPageCCL_UniverseFilter",
+          "FFlagHttpTagRequestsWithThreadEngineContext",
+          "FFlagLrPullSystemReportInlineSends",
+          "FFlagLuaAppEnableNxMRoduxApportioning",
+          "FFlagLuaAppEnableSduiHomePage3",
+          "FFlagLuaAppItemImpressionsInteractionUuid_Staged",
+          "FFlagLuaAppSearchPillPersonalizedRecommendationsEntryPoint_Staged",
+          "FFlagMomentsCreatorFollow",
+          "FFlagMomentsFollowingFeed",
+          "FFlagObjExportBetaFeature_Staged",
+          "FFlagPromptsVideoSheetSupport_Staged",
+          "FFlagRibbonSystemMenuHeightFix",
+          "FFlagRibbonSystemMenuMaxHeight",
+          "FFlagRibbonSystemMenuStableCallbacks",
+          "FFlagRootMotionSupportedInternal_PlaceFilter",
+          "FFlagRootMotionSupportedInternal_UniverseFilter",
+          "FFlagSduiCollectionGridPlaceholder",
+          "FFlagSduiOptionSelectorFeed",
+          "FFlagSignalsNavExperiment6_IXP",
+          "FFlagSimFixMidPhaseReprocessIteration_Staged",
+          "FFlagSimGizmoTooltipNullParentGuard",
+          "FFlagSlimNormalizationMethodSelection",
+          "FFlagStarterPlayerLayeredClothingEphemeralApi",
+          "FFlagStudioContextSetterFallbackContextNoModules",
+          "FFlagStudioMacSystemMenuShortcutOverride",
+          "FFlagSupportAnimatorInertialBlending_PlaceFilter",
+          "FFlagSupportAnimatorInertialBlending_UniverseFilter",
+          "FFlagUserPlayerScriptsImportWaitForAbilitiesFolder_PlaceFilter",
+          "FFlagUserPlayerScriptsImportWaitForAbilitiesFolder_UniverseFilter",
+          "FIntAXAutoplayAnimationFramingPaddingPercent_Staged",
+          "FIntAXAutoplayAnimationLengthTimeoutMs_Staged",
+          "FIntAXAutoplayCameraYawDegrees_Staged",
+          "FIntAXAutoplayCrossfadeMs_Staged",
+          "FIntAXAutoplayRequestedAnimationTimeoutMs_Staged",
+          "FIntAXAutoplayRowAdvanceDelayMs_Staged",
+          "FIntAXAutoplaySpinFramingPaddingPercent_Staged",
+          "FIntAXAutoplaySpinPeriodMs_Staged",
+          "FIntAXAutoplayStartDelayMs_Staged",
+          "FIntSideSheetLoadBehavior",
+          "FStringCampaignNewBadgeTimestamps_Staged",
+          "FStringLuaAppCloudClientRobloxRealityName_Staged",
+          "SFFlagAnimGraphFeatureMatch_PlaceFilter",
+          "SFFlagAnimGraphFeatureMatch_UniverseFilter",
+          "SFFlagAnimGraphServerAuthorityValueNodes_PlaceFilter",
+          "SFFlagAnimGraphServerAuthorityValueNodes_UniverseFilter"
+        ],
+        "changed": [
+          {
+            "after": "True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214;10781121847;10782241858",
+            "before": "True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214",
+            "name": "DFFlagAvatarAbilitiesUseStudioBeta2Asset_UniverseFilter"
+          },
+          {
+            "after": "True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214;10781121847;10782241858",
+            "before": "True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214",
+            "name": "DFFlagPlayerControlStateAcceptOldSchema_UniverseFilter"
+          },
+          {
+            "after": "1000",
+            "before": "200",
+            "name": "DFIntSlimRolloutHundredthPercent"
+          },
+          {
+            "after": "c47da8f484d2034df4883ca75cf74317339d6361",
+            "before": "fcc65578d2d87149cd7235736e51fe25c31daf76",
+            "name": "DFStringFlagRepoGitHashDynamicString"
+          },
+          {
+            "after": "2026-12-08T20:33:18.057Z",
+            "before": "2026-12-08T04:02:26.608Z",
+            "name": "DFStringFlipTimeStampDynamicString"
+          },
+          {
+            "after": "rbxassetid://116306238329286",
+            "before": "rbxassetid://90046778086349",
+            "name": "DFStringRbxAvatarAbilitiesStudioBeta2ContentUri"
+          },
+          {
+            "after": "True;117393659852834;88860002459743;91455138542672;117221595697773;135314994634045;137435826278658;110732780487377;90541417837262;117549525000662;77732287635989;128835963011731;130776617911790;137238309924160;137292969206113;116067489537500;106139825008354",
+            "before": "True;117393659852834;88860002459743;91455138542672;117221595697773;135314994634045;137435826278658;110732780487377;90541417837262;117549525000662;77732287635989;128835963011731;130776617911790;137238309924160;137292969206113;116067489537500",
+            "name": "FFlagAnimGraphExpressionValueNode_PlaceFilter"
+          },
+          {
+            "after": "True;117393659852834;88860002459743;91455138542672;117221595697773;135314994634045;137435826278658;110732780487377;90541417837262;117549525000662;77732287635989;128835963011731;130776617911790;137238309924160;137292969206113;116067489537500;106139825008354",
+            "before": "True;117393659852834;88860002459743;91455138542672;117221595697773;135314994634045;137435826278658;110732780487377;90541417837262;117549525000662;77732287635989;128835963011731;130776617911790;137238309924160;137292969206113;116067489537500",
+            "name": "FFlagAnimGraphStateMachine2_PlaceFilter"
+          },
+          {
+            "after": "True;117393659852834;88860002459743;91455138542672;117221595697773;135314994634045;137435826278658;110732780487377;90541417837262;117549525000662;77732287635989;128835963011731;130776617911790;137238309924160;137292969206113;116067489537500;106139825008354",
+            "before": "True;117393659852834;88860002459743;91455138542672;117221595697773;135314994634045;137435826278658;110732780487377;90541417837262;117549525000662;77732287635989;128835963011731;130776617911790;137238309924160;137292969206113;116067489537500",
+            "name": "FFlagAnimGraphUIEnableExpressionNodes2_PlaceFilter"
+          },
+          {
+            "after": "True;117393659852834;88860002459743;91455138542672;117221595697773;135314994634045;137435826278658;110732780487377;90541417837262;117549525000662;77732287635989;128835963011731;130776617911790;137238309924160;137292969206113;116067489537500;106139825008354",
+            "before": "True;117393659852834;88860002459743;91455138542672;117221595697773;135314994634045;137435826278658;110732780487377;90541417837262;117549525000662;77732287635989;128835963011731;130776617911790;137238309924160;137292969206113;116067489537500",
+            "name": "FFlagAnimGraphUIEnableValueNodes_PlaceFilter"
+          },
+          {
+            "after": "True;117393659852834;88860002459743;91455138542672;117221595697773;135314994634045;137435826278658;110732780487377;90541417837262;117549525000662;77732287635989;128835963011731;130776617911790;137238309924160;137292969206113;116067489537500;106139825008354",
+            "before": "True;117393659852834;88860002459743;91455138542672;117221595697773;135314994634045;137435826278658;110732780487377;90541417837262;117549525000662;77732287635989;128835963011731;130776617911790;137238309924160;137292969206113;116067489537500",
+            "name": "FFlagAnimGraphUI_PoseStateMachineNode_PlaceFilter"
+          },
+          {
+            "after": "True;117393659852834;88860002459743;91455138542672;117221595697773;135314994634045;137435826278658;110732780487377;90541417837262;117549525000662;77732287635989;128835963011731;130776617911790;137238309924160;137292969206113;116067489537500;106139825008354",
+            "before": "True;117393659852834;88860002459743;91455138542672;117221595697773;135314994634045;137435826278658;110732780487377;90541417837262;117549525000662;77732287635989;128835963011731;130776617911790;137238309924160;137292969206113;116067489537500",
+            "name": "FFlagAnimGraphValueNodesUnsynced_PlaceFilter"
+          },
+          {
+            "after": "True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214;10781121847;10782241858",
+            "before": "True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214",
+            "name": "FFlagAvatarSettingsClientInitializeScriptType_UniverseFilter"
+          },
+          {
+            "after": "True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214;10781121847;10782241858",
+            "before": "True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214",
+            "name": "FFlagAvatarSettingsCrouchSprintStrafe3_UniverseFilter"
+          },
+          {
+            "after": "True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214;10781121847;10782241858",
+            "before": "True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214",
+            "name": "FFlagAvatarSettingsTurning_UniverseFilter"
+          },
+          {
+            "after": "True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214;10781121847;10782241858",
+            "before": "True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214",
+            "name": "FFlagCclClientInitializeFrom2026Jun03AbilityManagerRepo3_UniverseFilter"
+          },
+          {
+            "after": "False",
+            "before": "True",
+            "name": "FFlagEditProfileAlignBioTranslationKeys"
+          },
+          {
+            "after": "True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214;10781121847;10782241858",
+            "before": "True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214",
+            "name": "FFlagPlayerControlStateApplyInputOnClientNonSAuth2_UniverseFilter"
+          },
+          {
+            "after": "True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214;10781121847;10782241858",
+            "before": "True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214",
+            "name": "FFlagPlayerControlStateEnabled_UniverseFilter"
+          },
+          {
+            "after": "True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214;10782241858",
+            "before": "True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214",
+            "name": "FFlagUserAbilitiesUserInterfaceA_UniverseFilter"
+          },
+          {
+            "after": "True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214;10781121847;10782241858",
+            "before": "True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214",
+            "name": "FFlagUserPlayerScriptsCCLIntegrationD_UniverseFilter"
+          },
+          {
+            "after": "True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214;10781121847;10782241858",
+            "before": "True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214",
+            "name": "FFlagUserPlayerScriptsPlayerControlState2_UniverseFilter"
+          },
+          {
+            "after": "500",
+            "before": "100",
+            "name": "FIntMaterialVariantAlphaModeRolloutHundredthPercent"
+          },
+          {
+            "after": "c47da8f484d2034df4883ca75cf74317339d6361",
+            "before": "fcc65578d2d87149cd7235736e51fe25c31daf76",
+            "name": "FStringFlagRepoGitHashFastString"
+          },
+          {
+            "after": "2026-12-08T20:33:18.057Z",
+            "before": "2026-12-08T04:02:26.608Z",
+            "name": "FStringFlipTimeStampFastString"
+          },
+          {
+            "after": "True;117393659852834;88860002459743;91455138542672;117221595697773;135314994634045;137435826278658;110732780487377;90541417837262;117549525000662;77732287635989;128835963011731;130776617911790;137238309924160;137292969206113;116067489537500;106139825008354",
+            "before": "True;117393659852834;88860002459743;91455138542672;117221595697773;135314994634045;137435826278658;110732780487377;90541417837262;117549525000662;77732287635989;128835963011731;130776617911790;137238309924160;137292969206113;116067489537500",
+            "name": "SFFlagAnimGraphValueNodes2_PlaceFilter"
+          },
+          {
+            "after": "True;117393659852834;88860002459743;91455138542672;117221595697773;135314994634045;137435826278658;110732780487377;90541417837262;117549525000662;77732287635989;128835963011731;130776617911790;137238309924160;137292969206113;116067489537500;106139825008354",
+            "before": "True;117393659852834;88860002459743;91455138542672;117221595697773;135314994634045;137435826278658;110732780487377;90541417837262;117549525000662;77732287635989;128835963011731;130776617911790;137238309924160;137292969206113;116067489537500",
+            "name": "SFFlagAnimGraphValueNodes_PlaceFilter"
+          }
+        ],
+        "removed": [],
+        "unchanged": 26700
+      }
+    },
+    "LuaPackages": {
+      "current": "c0804a37bb7f365d00136a56acc962bf80f1fc88694760d3fa3b474be95fc9dd",
+      "files": {
+        "added": [],
+        "changed": [
+          "content-configs/InExperiencePatchConfig/InExperiencePatchConfig.json",
+          "content-configs/PerformanceConfigs/rofiler.js",
+          "content-configs/UniversalAppPatchConfig/UniversalAppPatchConfig.json",
+          "extracontent-models/CrossExpVoiceDataModelPatch/CrossExpVoiceDataModelPatch/instances.json",
+          "extracontent-models/InExperience/InExperience/PatchRoot/CoreScripts/Assets.txt",
+          "extracontent-models/InExperience/InExperience/instances.json",
+          "extracontent-models/UniversalApp/UniversalApp/PatchRoot/CoreScripts/Assets.txt",
+          "extracontent-models/UniversalApp/UniversalApp/instances.json",
+          "index.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 95
+      },
+      "previous": "52e1972537c2b1c9434dd00b546f9ad90ef11cbae08b595927281664023e772a",
+      "semantic": {
+        "localizations": [],
+        "sources": {
+          "added": [],
+          "changed": [],
+          "removed": [],
+          "unchanged": 0
+        }
+      }
+    },
+    "Native": {
+      "current": "34ae4684a105523f237c6395fa7d07fcd038284a013e4f50337fe7aa35261e5e",
+      "files": {
+        "added": [],
+        "changed": [
+          "metadata.json",
+          "pe.json",
+          "strings/ascii.txt",
+          "strings/identifiers.txt",
+          "strings/symbols.txt",
+          "strings/utf16.txt",
+          "strings/utf8.txt",
+          "strings/variables.txt",
+          "symbols.txt"
+        ],
+        "removed": [],
+        "unchanged": 5
+      },
+      "previous": "abbc0b63ca8877b090a025bf6af08cb64990aa38a01683626b9b696b2c23cbe9",
+      "semantic": null
+    },
+    "Web": {
+      "current": "94851f3ebe1f6bf4523784f2ca9a163160fb20edf751bbd9f34e8e282597e00c",
+      "files": {
+        "added": [],
+        "changed": [
+          "assets.json",
+          "js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.LegallySensitiveContent.js",
+          "js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.LegallySensitiveContent.js",
+          "js.rbxcdn.com/page-1/SearchLandingPage.js",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 221
+      },
+      "previous": "d2b2a1a2169cdc72c44573905178fa72023de5cc7bf5394c47714a3de7d4b08e",
+      "semantic": null
+    }
+  },
+  "schemaVersion": 1
+}
