@@ -6,36 +6,36 @@
     "PatchRoot/DataModelInstances/CorePackages/Packages/_Index/SignalsExperimental/SignalsExperimental/.luaurc.txt": "f0b3dd3cd533e9cd2446ba7555c1e66335d853c322625a0de96bf366f368ab05",
     "PatchRoot/DataModelInstances/CorePackages/Packages/_Index/SignalsReact/SignalsReact/.luaurc.txt": "f0b3dd3cd533e9cd2446ba7555c1e66335d853c322625a0de96bf366f368ab05",
     "PatchRoot/DataModelInstances/CorePackages/Packages/_Index/SignalsScheduler/SignalsScheduler/.luaurc.txt": "f0b3dd3cd533e9cd2446ba7555c1e66335d853c322625a0de96bf366f368ab05",
-    "instances.json": "7f96f7bdd889f93286510242e94e2507ebe8092014057f2048c7e9a1ffb9a56a",
-    "latest-asset.json": "e4419e187ebc1f06adff92f56d405f3d356aad9ea9b40c036ef7bb5c18590f3f",
-    "metadata.json": "6bef82c6a72e2238b18697c25146c45ac00972261560ec55697f2abec437f76b",
-    "ota-config.json": "0c62e3fa9ba326f3a38d49fd3a04979f8bbe9a9e85f4b6fffee8cf123f442dd8"
+    "instances.json": "15cdd33d725c8c0a0eb8f0213ad7a623daa3be52e41afce15fbd40ef2c2998ce",
+    "latest-asset.json": "f0b2cc7bb034d617a6a88e27ab7dcbf63e72cc672f4cb7ef8cadc6c83d16ba61",
+    "metadata.json": "755b5e41098e06ea7d4ffc92cb70c900597822eebdc7d231203e4dbac9c3fdf9",
+    "ota-config.json": "fefd0a6c6791c8139ae31add06b24854f0ee3108e27d45ff4d625b71d7fda730"
   },
-  "id": "3d8b4b5185473d1ac912276f7e6513f36001064d184c9d5cd896b6a85757fc9d",
+  "id": "4a0ab8c00cb289e14c125b55e113829d612d69acadb710d6a74bd57744ace29a",
   "observationMode": "live",
-  "observedAt": "2026-12-08T00:04:57.899Z",
+  "observedAt": "2026-12-08T04:11:55.995Z",
   "provenance": [
     {
-      "bytes": 42907,
+      "bytes": 42908,
       "reference": "https://devforum.roblox.com/t/extreme-memory-leak-after-being-kicked-from-tower-of-hell/3978837",
-      "sha256": "be5aca8ac31d6bea6d64f2b60b0dac37f218f70f3e1cd328a1974b95a6ee1257",
+      "sha256": "9d8b538c644163826b3e1a8a2021aba611b1a754406a52b92f0a33abe293c199",
       "sourceType": "official",
       "sourceUrl": "https://clientsettingscdn.roblox.com/v2/ota-version/WindowsPlayer?version=0.749.0.7491426&tag=Release&name=app-patch-universal-app"
     },
     {
-      "bytes": 17186582,
+      "bytes": 17040563,
       "derivedFrom": "UniversalApp.rbxm",
-      "sha256": "b817aff895881429e088769d8feb31c609fe0b9a6f90a21c9581b32a901e4fa4",
+      "sha256": "bea31a518b2963536d4076baa18d465c0da027267fa25aa64d73b3717089116f",
       "sourceType": "derived-official",
-      "sourceUrl": "https://assetdelivery.roblox.com/v1/asset/?id=118593852151835&version=18931"
+      "sourceUrl": "https://assetdelivery.roblox.com/v1/asset/?id=118593852151835&version=18985"
     }
   ],
-  "sequence": 196,
+  "sequence": 197,
   "status": "partial",
   "summary": {
     "assetId": "118593852151835",
-    "assetVersion": "18931",
-    "configuredAssetVersion": "18434",
+    "assetVersion": "18985",
+    "configuredAssetVersion": "18791",
     "engineRevision": 1,
     "instances": 5487,
     "localizationFiles": 0,

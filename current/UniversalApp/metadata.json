@@ -2,26 +2,26 @@
   "observationMode": "live",
   "provenance": [
     {
-      "bytes": 42907,
+      "bytes": 42908,
       "reference": "https://devforum.roblox.com/t/extreme-memory-leak-after-being-kicked-from-tower-of-hell/3978837",
-      "sha256": "be5aca8ac31d6bea6d64f2b60b0dac37f218f70f3e1cd328a1974b95a6ee1257",
+      "sha256": "9d8b538c644163826b3e1a8a2021aba611b1a754406a52b92f0a33abe293c199",
       "sourceType": "official",
       "sourceUrl": "https://clientsettingscdn.roblox.com/v2/ota-version/WindowsPlayer?version=0.749.0.7491426&tag=Release&name=app-patch-universal-app"
     },
     {
-      "bytes": 17186582,
+      "bytes": 17040563,
       "derivedFrom": "UniversalApp.rbxm",
-      "sha256": "b817aff895881429e088769d8feb31c609fe0b9a6f90a21c9581b32a901e4fa4",
+      "sha256": "bea31a518b2963536d4076baa18d465c0da027267fa25aa64d73b3717089116f",
       "sourceType": "derived-official",
-      "sourceUrl": "https://assetdelivery.roblox.com/v1/asset/?id=118593852151835&version=18931"
+      "sourceUrl": "https://assetdelivery.roblox.com/v1/asset/?id=118593852151835&version=18985"
     }
   ],
   "reason": "The live model stores compiled Source fields (type 0x1d); original Luau text is not publicly present in this artifact. No reconstructed source is presented as original.",
   "status": "partial",
   "summary": {
     "assetId": "118593852151835",
-    "assetVersion": "18931",
-    "configuredAssetVersion": "18434",
+    "assetVersion": "18985",
+    "configuredAssetVersion": "18791",
     "engineRevision": 1,
     "instances": 5487,
     "localizationFiles": 0,

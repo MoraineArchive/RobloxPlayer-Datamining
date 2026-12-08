@@ -1,0 +1,191 @@
+{
+  "build": {
+    "engineRevision": 1,
+    "guid": "version-a6be0dc9d0dd480e",
+    "manifestFiles": 2861,
+    "packages": 22,
+    "version": "0.749.0.7491426"
+  },
+  "datasets": {
+    "FastVariables": {
+      "current": "4bae238e4ae258ff8c43802c51e0e36e78402a601d18675bcf08bfe784dde0bd",
+      "files": {
+        "added": [],
+        "changed": [
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 3
+      },
+      "previous": "a5b94bbc87ee9e1eb99615cdae1afcc5bb461567cd7cae418653e1f72b4f5108",
+      "semantic": {
+        "variables": {
+          "added": [],
+          "changed": [],
+          "removed": [],
+          "unchanged": 28
+        }
+      }
+    },
+    "InExperience": {
+      "current": "5777a3447c1bba80605b530118c0b4ad0b22f13b76d9f4c4d4d967136ba82019",
+      "files": {
+        "added": [],
+        "changed": [
+          "instances.json",
+          "latest-asset.json",
+          "metadata.json",
+          "ota-config.json"
+        ],
+        "removed": [],
+        "unchanged": 8
+      },
+      "previous": "98af109acf20359c42580728907b8bf1ad4f0745c1f055e554f5592743e7fc59",
+      "semantic": {
+        "localizations": [],
+        "sources": {
+          "added": [],
+          "changed": [],
+          "removed": [],
+          "unchanged": 0
+        }
+      }
+    },
+    "LiveSettings": {
+      "current": "1daff33e1f29a3d76b6781d6a5c7ed9e32dfeaa8eb3dd0753dd8ad19d3b58873",
+      "files": {
+        "added": [],
+        "changed": [
+          "current.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 0
+      },
+      "previous": "4e6a108300c67c820a8230408907c231dc0978409f47755daac66ae42c37dfae",
+      "semantic": {
+        "added": [
+          "DFFlagRVideoLogFailedMemoryAllocations",
+          "DFIntScopedUserRouteCheckUserBadgesAsyncHundredthPercent",
+          "DFIntScopedUserRouteGetFriendsAsyncHundredthPercent",
+          "DFIntScopedUserRouteGetUserBadgesAsyncHundredthPercent",
+          "DFIntScopedUserRouteUserHasBadgeAsyncHundredthPercent",
+          "DFLogRVideoMemLogging",
+          "FFlagAudioDeviceTelemetryOnMobile",
+          "FFlagAudioSpeechToTextCaptureDeviceInfo",
+          "FFlagAvatarBackgroundR6FloorPosition",
+          "FFlagCapturesInExpLazyMomentsEligibility",
+          "FFlagClipboardSerializeUnpublishedObjects",
+          "FFlagContentProviderCallbackExecutorUseConcurrencyMultiplier",
+          "FFlagDataModelPatcherVerifyAssetsNullCoreScripts",
+          "FFlagDebugEnablePopLatencyOverlayForAdmins",
+          "FFlagEditProfileAlignBioTranslationKeys",
+          "FFlagExpChatIgnoreWhisperNameForDirectChat",
+          "FFlagPerformanceControlHarmonyShadowModeExcludeFromAggregationEnabled",
+          "FFlagRemoteProfilerSkipDetachedReplicator",
+          "FFlagSocialCarouselLogNewFriendRequestsBadge",
+          "FFlagStudioPluginSettingsStore2",
+          "FFlagTextChatCommandAllowTextChannelParent",
+          "FStringRoseWhatsNewTourDisabledTime",
+          "FStringRoseWhatsNewTourPublishedTime"
+        ],
+        "changed": [
+          {
+            "after": "True",
+            "before": "False",
+            "name": "DFFlagEnableCpuBenchmarking2"
+          },
+          {
+            "after": "200",
+            "before": "50",
+            "name": "DFIntSlimRolloutHundredthPercent"
+          },
+          {
+            "after": "fcc65578d2d87149cd7235736e51fe25c31daf76",
+            "before": "37d0df3666064fc45f161dee9de9a19ed314cf91",
+            "name": "DFStringFlagRepoGitHashDynamicString"
+          },
+          {
+            "after": "2026-12-08T04:02:26.608Z",
+            "before": "2026-12-08T00:04:23.324Z",
+            "name": "DFStringFlipTimeStampDynamicString"
+          },
+          {
+            "after": "fcc65578d2d87149cd7235736e51fe25c31daf76",
+            "before": "37d0df3666064fc45f161dee9de9a19ed314cf91",
+            "name": "FStringFlagRepoGitHashFastString"
+          },
+          {
+            "after": "2026-12-08T04:02:26.608Z",
+            "before": "2026-12-08T00:04:23.324Z",
+            "name": "FStringFlipTimeStampFastString"
+          }
+        ],
+        "removed": [
+          "DFFlagEnableCpuBenchmarking2_Staged",
+          "DFFlagRVideoLogFailedMemoryAllocations_Staged",
+          "DFIntSlimRolloutHundredthPercent_Staged",
+          "DFLogRVideoMemLogging_Staged",
+          "FFlagAXSkyboxFromBackgroundAsset_Staged",
+          "FFlagCapturesInExpLazyMomentsEligibility_Staged",
+          "FFlagClipboardSerializeUnpublishedObjects_Staged",
+          "FFlagDataModelPatcherVerifyAssetsNullCoreScripts_Staged",
+          "FFlagEditProfileAlignBioTranslationKeys_Staged",
+          "FFlagExpChatIgnoreWhisperNameForDirectChat_Staged",
+          "FFlagLrPullSystemReportInlineSends_Staged",
+          "FFlagLuaAppHoverIdleAutoplayDuringScroll_IXP",
+          "FFlagPerformanceControlHarmonyShadowModeExcludeFromAggregationEnabled_Staged",
+          "FFlagRemoteProfilerSkipDetachedReplicator_Staged",
+          "FFlagSocialCarouselLogNewFriendRequestsBadge_Staged",
+          "FFlagStudioPluginSettingsStore2_Staged",
+          "FFlagTextChatCommandAllowTextChannelParent_Staged",
+          "FFlagVoiceConnectSelectorUserIntent_Staged",
+          "FStringRoseWhatsNewTourDisabledTime_Staged",
+          "FStringRoseWhatsNewTourPublishedTime_Staged"
+        ],
+        "unchanged": 26698
+      }
+    },
+    "UniversalApp": {
+      "current": "4a0ab8c00cb289e14c125b55e113829d612d69acadb710d6a74bd57744ace29a",
+      "files": {
+        "added": [],
+        "changed": [
+          "instances.json",
+          "latest-asset.json",
+          "metadata.json",
+          "ota-config.json"
+        ],
+        "removed": [],
+        "unchanged": 6
+      },
+      "previous": "3d8b4b5185473d1ac912276f7e6513f36001064d184c9d5cd896b6a85757fc9d",
+      "semantic": {
+        "localizations": [],
+        "sources": {
+          "added": [],
+          "changed": [],
+          "removed": [],
+          "unchanged": 0
+        }
+      }
+    },
+    "Web": {
+      "current": "d2b2a1a2169cdc72c44573905178fa72023de5cc7bf5394c47714a3de7d4b08e",
+      "files": {
+        "added": [],
+        "changed": [
+          "assets.json",
+          "js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.Catalog.js",
+          "js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.Catalog.js",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 222
+      },
+      "previous": "52c2e40db776c975ad523067221f9bfccc20b770101e86fc71885b9687952052",
+      "semantic": null
+    }
+  },
+  "schemaVersion": 1
+}

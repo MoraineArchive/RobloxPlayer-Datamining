@@ -103,54 +103,6 @@
             "avatar",
             "abilities"
           ],
-          "eventPath": "2026/09/09/01-37-12Z_datasets",
-          "evidencePath": "2026/09/09/01-37-12Z_datasets/changes.json",
-          "family": "LiveSettings",
-          "id": "57c528a56384d2e3832a85b5d598359169639dced90577e74072b5148de2142c",
-          "key": "DFStringRbxAvatarAbilitiesStudioBeta2ContentUri_Staged",
-          "kind": "LiveSettings",
-          "observedAt": "2026-09-09T01:37:12.973Z",
-          "operation": "removed",
-          "surface": "LiveSettings",
-          "target": "WindowsPlayer",
-          "tokens": [
-            "abilities",
-            "avatar",
-            "beta2",
-            "content",
-            "rbx",
-            "uri"
-          ]
-        },
-        {
-          "concepts": [
-            "avatar",
-            "abilities"
-          ],
-          "eventPath": "2026/09/09/01-37-12Z_datasets",
-          "evidencePath": "2026/09/09/01-37-12Z_datasets/changes.json",
-          "family": "LiveSettings",
-          "id": "bcaac76c977f454532290c4a8aab9633283b7962155177b45e1e375e576b0e9c",
-          "key": "DFStringRbxAvatarAbilitiesStudioBeta2ContentUri",
-          "kind": "LiveSettings",
-          "observedAt": "2026-09-09T01:37:12.973Z",
-          "operation": "added",
-          "surface": "LiveSettings",
-          "target": "WindowsPlayer",
-          "tokens": [
-            "abilities",
-            "avatar",
-            "beta2",
-            "content",
-            "rbx",
-            "uri"
-          ]
-        },
-        {
-          "concepts": [
-            "avatar",
-            "abilities"
-          ],
           "eventPath": "2026/09/09/23-33-55Z_build_version-c5aecda2245e4fae",
           "evidencePath": "2026/09/09/23-33-55Z_build_version-c5aecda2245e4fae/changes.json",
           "family": "Distribution",
@@ -861,7 +813,7 @@
           ]
         }
       ],
-      "firstObservedAt": "2026-09-09T01:37:12.973Z",
+      "firstObservedAt": "2026-09-09T23:33:55.514Z",
       "id": "avatar-abilities",
       "lastObservedAt": "2026-12-05T01:03:34.294Z",
       "lifecycle": [
@@ -1360,98 +1312,6 @@
             "profile",
             "image"
           ],
-          "eventPath": "2026/09/09/01-37-12Z_datasets",
-          "evidencePath": "2026/09/09/01-37-12Z_datasets/changes.json",
-          "family": "LiveSettings",
-          "id": "3a9d47c0061047d9110a2c6a1bfe6db22f2f3dd3255748ac7b45c6ec376f1373",
-          "key": "FFlagEditProfileImageV2Telemetry",
-          "kind": "LiveSettings",
-          "observedAt": "2026-09-09T01:37:12.973Z",
-          "operation": "added",
-          "surface": "LiveSettings",
-          "target": "WindowsPlayer",
-          "tokens": [
-            "edit",
-            "image",
-            "profile",
-            "telemetry"
-          ]
-        },
-        {
-          "concepts": [
-            "profile",
-            "image"
-          ],
-          "eventPath": "2026/09/09/01-37-12Z_datasets",
-          "evidencePath": "2026/09/09/01-37-12Z_datasets/changes.json",
-          "family": "LiveSettings",
-          "id": "b7193968b5e66fb8554d36e56d8633f4befec158215229f9c122409b01671e10",
-          "key": "FFlagEditProfileImageV2Telemetry_Staged",
-          "kind": "LiveSettings",
-          "observedAt": "2026-09-09T01:37:12.973Z",
-          "operation": "removed",
-          "surface": "LiveSettings",
-          "target": "WindowsPlayer",
-          "tokens": [
-            "edit",
-            "image",
-            "profile",
-            "telemetry"
-          ]
-        },
-        {
-          "concepts": [
-            "profile",
-            "image"
-          ],
-          "eventPath": "2026/09/09/01-37-12Z_datasets",
-          "evidencePath": "2026/09/09/01-37-12Z_datasets/changes.json",
-          "family": "LiveSettings",
-          "id": "e3a0abc87f75ad815e77ba5e88ff9f391ca3fa7688a84c1dd77d3de7916430fb",
-          "key": "FFlagEditProfileImageCameraControlBar",
-          "kind": "LiveSettings",
-          "observedAt": "2026-09-09T01:37:12.973Z",
-          "operation": "added",
-          "surface": "LiveSettings",
-          "target": "WindowsPlayer",
-          "tokens": [
-            "bar",
-            "camera",
-            "control",
-            "edit",
-            "image",
-            "profile"
-          ]
-        },
-        {
-          "concepts": [
-            "profile",
-            "image"
-          ],
-          "eventPath": "2026/09/09/01-37-12Z_datasets",
-          "evidencePath": "2026/09/09/01-37-12Z_datasets/changes.json",
-          "family": "LiveSettings",
-          "id": "f191705994b25cfc5de47daf63418961c38b20dfe599b82118f09ca79f501387",
-          "key": "FFlagEditProfileImageCameraControlBar_Staged",
-          "kind": "LiveSettings",
-          "observedAt": "2026-09-09T01:37:12.973Z",
-          "operation": "removed",
-          "surface": "LiveSettings",
-          "target": "WindowsPlayer",
-          "tokens": [
-            "bar",
-            "camera",
-            "control",
-            "edit",
-            "image",
-            "profile"
-          ]
-        },
-        {
-          "concepts": [
-            "profile",
-            "image"
-          ],
           "eventPath": "2026/09/10/17-52-40Z_datasets",
           "evidencePath": "2026/09/10/17-52-40Z_datasets/changes.json",
           "family": "LiveSettings",
@@ -1777,7 +1637,7 @@
           ]
         }
       ],
-      "firstObservedAt": "2026-09-09T01:37:12.973Z",
+      "firstObservedAt": "2026-09-10T17:52:40.105Z",
       "id": "profile-image",
       "lastObservedAt": "2026-09-11T06:37:10.043Z",
       "lifecycle": [
