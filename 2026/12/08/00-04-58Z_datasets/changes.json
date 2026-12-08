@@ -1,0 +1,223 @@
+{
+  "build": {
+    "engineRevision": 1,
+    "guid": "version-a6be0dc9d0dd480e",
+    "manifestFiles": 2861,
+    "packages": 22,
+    "version": "0.749.0.7491426"
+  },
+  "datasets": {
+    "FastVariables": {
+      "current": "a5b94bbc87ee9e1eb99615cdae1afcc5bb461567cd7cae418653e1f72b4f5108",
+      "files": {
+        "added": [],
+        "changed": [
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 3
+      },
+      "previous": "ade55b39ad1a39c19ea2f3dc9f8be5526c0945f0c9bccfa5d70d53da66f76fa5",
+      "semantic": {
+        "variables": {
+          "added": [],
+          "changed": [],
+          "removed": [],
+          "unchanged": 28
+        }
+      }
+    },
+    "InExperience": {
+      "current": "98af109acf20359c42580728907b8bf1ad4f0745c1f055e554f5592743e7fc59",
+      "files": {
+        "added": [],
+        "changed": [
+          "instances.json",
+          "latest-asset.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 9
+      },
+      "previous": "79db94d5d582db9e9953f08f30a95b0475fca650e2797811aa9275c3b08bcdf9",
+      "semantic": {
+        "localizations": [],
+        "sources": {
+          "added": [],
+          "changed": [],
+          "removed": [],
+          "unchanged": 0
+        }
+      }
+    },
+    "LiveSettings": {
+      "current": "4e6a108300c67c820a8230408907c231dc0978409f47755daac66ae42c37dfae",
+      "files": {
+        "added": [],
+        "changed": [
+          "current.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 0
+      },
+      "previous": "1321741f79683ddfd43458f0c731384ea67e0406da2c024f82eb3c05c32e0fde",
+      "semantic": {
+        "added": [
+          "DFFlagAvatarRulesClampBodyExtentsToFeet",
+          "DFFlagAvatarRulesRescaleSkipSimulatedTeleport",
+          "DFFlagAvatarSettingsBodyPartsCollidableOnDeath",
+          "DFFlagAvatarSettingsColliderWeldBreakKills",
+          "DFFlagAvatarSettingsSingleColliderSeatOnCollider",
+          "DFFlagEnableCpuBenchmarking2_Staged",
+          "DFFlagTextChatAvailabilityStatusCounter",
+          "DFIntSlimRolloutHundredthPercent_Staged",
+          "DFLogRVideoMemLogging_Staged",
+          "FFlagAXSkyboxFromBackgroundAsset_Staged",
+          "FFlagAppBloxConfirmationDialogConfirmVariant",
+          "FFlagAppChatReadMessageListFromSignalsStore",
+          "FFlagAppChatUseViewRecyclerMessageList",
+          "FFlagAvatarRulesPinRootPartSize2",
+          "FFlagAvatarSettingsApiCleanup3",
+          "FFlagAvatarSettingsBodyPartsCollidableOnDeathReappliesCollisions",
+          "FFlagAvatarSettingsCollidersCanonicalPartsOnly",
+          "FFlagAvatarSettingsCollidersSkipTools",
+          "FFlagAvatarSettingsConsistentColliderMass",
+          "FFlagAvatarSettingsConsistentGameplayUseCollider",
+          "FFlagAvatarSettingsDeathCollisionsAnyColliderLayout",
+          "FFlagAvatarSettingsHitbox",
+          "FFlagAvatarSettingsRemoveLegacyCollisionMode",
+          "FFlagAvatarSettingsSingleColliderAllStates",
+          "FFlagAvatarSettingsSingleColliderAnimatesByLegLength",
+          "FFlagAvatarSettingsSingleColliderBuoyancy",
+          "FFlagAvatarSettingsSingleColliderCanonicalStance",
+          "FFlagAvatarSettingsSingleColliderFloorAlignedCollider",
+          "FFlagAvatarSettingsSingleColliderFluidForces",
+          "FFlagAvatarSettingsSingleColliderJumpCeilingFromCollider",
+          "FFlagAvatarSettingsSingleColliderNotClimbable",
+          "FFlagAvatarSettingsSingleColliderNotClimbableControllerManager",
+          "FFlagAvatarSettingsSingleColliderShallowWaterExit",
+          "FFlagAvatarSettingsUsesAvatarColliderReappliesCollisions",
+          "FFlagAvatarSettingsWriteOverrides",
+          "FFlagCapturesCarouselMomentsButton_IXP",
+          "FFlagCapturesControlsGalleryButton_IXP",
+          "FFlagCapturesInExpLazyMomentsEligibility_Staged",
+          "FFlagEditProfileAlignBioTranslationKeys_Staged",
+          "FFlagFoundationFixTabsFitGap",
+          "FFlagFoundationFloatingElevationLayer",
+          "FFlagFoundationProviderStableEmptyTable",
+          "FFlagFoundationTooltipPressedOutside",
+          "FFlagFoundationViewMemoizationChanges",
+          "FFlagGraphicsVulkanExtendedDynamicState2",
+          "FFlagNapEvidenceImages",
+          "FFlagRemoveUnusedFriendCountRoduxSlice",
+          "FFlagRenderWebGpuTextureCompressionUnaligned",
+          "FFlagRenderWebGpuWaterNormalAGDecode",
+          "FFlagSchoolsShareSheetInviteRanking",
+          "FFlagSchoolsUniversalShareSheet",
+          "FFlagSimManualJointHelperSafety",
+          "FFlagVoiceConnectSelectorUserIntent_IXP",
+          "FFlagVoiceConnectSelectorUserIntent_Staged",
+          "FStringRoseWhatsNewTourDisabledTime_Staged",
+          "FStringRoseWhatsNewTourPublishedTime_Staged",
+          "SFFlagUserCCLFollowHumanoidCollisionRules"
+        ],
+        "changed": [
+          {
+            "after": "37d0df3666064fc45f161dee9de9a19ed314cf91",
+            "before": "e733291eb8e16dbce49662467bbefa049c7f4095",
+            "name": "DFStringFlagRepoGitHashDynamicString"
+          },
+          {
+            "after": "2026-12-08T00:04:23.324Z",
+            "before": "2026-12-07T23:09:16.023Z",
+            "name": "DFStringFlipTimeStampDynamicString"
+          },
+          {
+            "after": "37d0df3666064fc45f161dee9de9a19ed314cf91",
+            "before": "e733291eb8e16dbce49662467bbefa049c7f4095",
+            "name": "FStringFlagRepoGitHashFastString"
+          },
+          {
+            "after": "2026-12-08T00:04:23.324Z",
+            "before": "2026-12-07T23:09:16.023Z",
+            "name": "FStringFlipTimeStampFastString"
+          }
+        ],
+        "removed": [
+          "DFFlagAvatarRulesClampBodyExtentsToFeet_UniverseFilter",
+          "DFFlagAvatarRulesRescaleSkipSimulatedTeleport_UniverseFilter",
+          "DFFlagAvatarSettingsBodyPartsCollidableOnDeath_UniverseFilter",
+          "DFFlagAvatarSettingsColliderWeldBreakKills_UniverseFilter",
+          "DFFlagAvatarSettingsSingleColliderSeatOnCollider_UniverseFilter",
+          "DFFlagPerformanceControlCutMemoryBudgetInLowPower_IXP",
+          "DFFlagPerformanceControlForceComputeThrottleInLowPower_IXP",
+          "DFFlagTextChatAvailabilityStatusCounter_Staged",
+          "DFIntPerformanceControlLowPowerMemoryBudgetPercent_IXP",
+          "FFlagAppBloxConfirmationDialogConfirmVariant_Staged",
+          "FFlagAppChatReadMessageListFromSignalsStore_Staged",
+          "FFlagAppChatUseViewRecyclerMessageList_Staged",
+          "FFlagAvatarRulesPinRootPartSize2_UniverseFilter",
+          "FFlagAvatarSettingsBodyPartsCollidableOnDeathReappliesCollisions_UniverseFilter",
+          "FFlagAvatarSettingsCollidersCanonicalPartsOnly_UniverseFilter",
+          "FFlagAvatarSettingsCollidersSkipTools_UniverseFilter",
+          "FFlagAvatarSettingsConsistentColliderMass_UniverseFilter",
+          "FFlagAvatarSettingsConsistentGameplayUseCollider_UniverseFilter",
+          "FFlagAvatarSettingsDeathCollisionsAnyColliderLayout_UniverseFilter",
+          "FFlagAvatarSettingsHitbox_UniverseFilter",
+          "FFlagAvatarSettingsRemoveLegacyCollisionMode_UniverseFilter",
+          "FFlagAvatarSettingsSingleColliderAllStates_UniverseFilter",
+          "FFlagAvatarSettingsSingleColliderAnimatesByLegLength_UniverseFilter",
+          "FFlagAvatarSettingsSingleColliderBuoyancy_UniverseFilter",
+          "FFlagAvatarSettingsSingleColliderCanonicalStance_UniverseFilter",
+          "FFlagAvatarSettingsSingleColliderFloorAlignedCollider_UniverseFilter",
+          "FFlagAvatarSettingsSingleColliderFluidForces_UniverseFilter",
+          "FFlagAvatarSettingsSingleColliderJumpCeilingFromCollider_UniverseFilter",
+          "FFlagAvatarSettingsSingleColliderNotClimbableControllerManager_UniverseFilter",
+          "FFlagAvatarSettingsSingleColliderNotClimbable_UniverseFilter",
+          "FFlagAvatarSettingsSingleColliderShallowWaterExit_UniverseFilter",
+          "FFlagAvatarSettingsUsesAvatarColliderReappliesCollisions_UniverseFilter",
+          "FFlagAvatarSettingsWriteOverrides_UniverseFilter",
+          "FFlagFoundationFixTabsFitGap_Staged",
+          "FFlagFoundationFloatingElevationLayer_Staged",
+          "FFlagFoundationProviderStableEmptyTable_Staged",
+          "FFlagFoundationTooltipPressedOutside_Staged",
+          "FFlagFoundationViewMemoizationChanges_Staged",
+          "FFlagGraphicsVulkanExtendedDynamicState2_Staged",
+          "FFlagNapEvidenceImages_Staged",
+          "FFlagRemoveUnusedFriendCountRoduxSlice_Staged",
+          "FFlagRenderWebGpuTextureCompressionUnaligned_Staged",
+          "FFlagRenderWebGpuWaterNormalAGDecode_Staged",
+          "FFlagSchoolsShareSheetInviteRanking_Staged",
+          "FFlagSchoolsUniversalShareSheet_Staged",
+          "FFlagSimManualJointHelperSafety_Staged"
+        ],
+        "unchanged": 26663
+      }
+    },
+    "UniversalApp": {
+      "current": "3d8b4b5185473d1ac912276f7e6513f36001064d184c9d5cd896b6a85757fc9d",
+      "files": {
+        "added": [],
+        "changed": [
+          "instances.json",
+          "latest-asset.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 7
+      },
+      "previous": "0f819cab9dae7a186781f0f232b97eb9509333e5f400e0312d2ebc02644115a3",
+      "semantic": {
+        "localizations": [],
+        "sources": {
+          "added": [],
+          "changed": [],
+          "removed": [],
+          "unchanged": 0
+        }
+      }
+    }
+  },
+  "schemaVersion": 1
+}

@@ -103,30 +103,6 @@
             "avatar",
             "abilities"
           ],
-          "eventPath": "2026/09/08/23-42-52Z_datasets",
-          "evidencePath": "2026/09/08/23-42-52Z_datasets/changes.json",
-          "family": "LiveSettings",
-          "id": "397c74b86f983c261d778bc19adddc921ed5184593b07f0d269a9901a35603b4",
-          "key": "DFStringRbxAvatarAbilitiesStudioBeta2ContentUri_Staged",
-          "kind": "LiveSettings",
-          "observedAt": "2026-09-08T23:42:52.368Z",
-          "operation": "added",
-          "surface": "LiveSettings",
-          "target": "WindowsPlayer",
-          "tokens": [
-            "abilities",
-            "avatar",
-            "beta2",
-            "content",
-            "rbx",
-            "uri"
-          ]
-        },
-        {
-          "concepts": [
-            "avatar",
-            "abilities"
-          ],
           "eventPath": "2026/09/09/01-37-12Z_datasets",
           "evidencePath": "2026/09/09/01-37-12Z_datasets/changes.json",
           "family": "LiveSettings",
@@ -885,18 +861,10 @@
           ]
         }
       ],
-      "firstObservedAt": "2026-09-08T23:42:52.368Z",
+      "firstObservedAt": "2026-09-09T01:37:12.973Z",
       "id": "avatar-abilities",
       "lastObservedAt": "2026-12-05T01:03:34.294Z",
       "lifecycle": [
-        {
-          "observedAt": "2026-09-09T01:37:12.973Z",
-          "signalIds": [
-            "397c74b86f983c261d778bc19adddc921ed5184593b07f0d269a9901a35603b4",
-            "bcaac76c977f454532290c4a8aab9633283b7962155177b45e1e375e576b0e9c"
-          ],
-          "type": "staged-to-non-staged"
-        },
         {
           "observedAt": "2026-09-10T21:09:36.106Z",
           "signalIds": [
@@ -1392,52 +1360,6 @@
             "profile",
             "image"
           ],
-          "eventPath": "2026/09/08/23-42-52Z_datasets",
-          "evidencePath": "2026/09/08/23-42-52Z_datasets/changes.json",
-          "family": "LiveSettings",
-          "id": "1e068c36d590ed8bdfabe85cb4ea42bbd17dbe4fddea9a0aac8937cc188eb84d",
-          "key": "FFlagEditProfileImageV2Telemetry_Staged",
-          "kind": "LiveSettings",
-          "observedAt": "2026-09-08T23:42:52.368Z",
-          "operation": "added",
-          "surface": "LiveSettings",
-          "target": "WindowsPlayer",
-          "tokens": [
-            "edit",
-            "image",
-            "profile",
-            "telemetry"
-          ]
-        },
-        {
-          "concepts": [
-            "profile",
-            "image"
-          ],
-          "eventPath": "2026/09/08/23-42-52Z_datasets",
-          "evidencePath": "2026/09/08/23-42-52Z_datasets/changes.json",
-          "family": "LiveSettings",
-          "id": "a88aafcae0d244542aa964b8794a3249b86da2a9630abfe4e563294cbe5b0ba5",
-          "key": "FFlagEditProfileImageCameraControlBar_Staged",
-          "kind": "LiveSettings",
-          "observedAt": "2026-09-08T23:42:52.368Z",
-          "operation": "added",
-          "surface": "LiveSettings",
-          "target": "WindowsPlayer",
-          "tokens": [
-            "bar",
-            "camera",
-            "control",
-            "edit",
-            "image",
-            "profile"
-          ]
-        },
-        {
-          "concepts": [
-            "profile",
-            "image"
-          ],
           "eventPath": "2026/09/09/01-37-12Z_datasets",
           "evidencePath": "2026/09/09/01-37-12Z_datasets/changes.json",
           "family": "LiveSettings",
@@ -1855,26 +1777,10 @@
           ]
         }
       ],
-      "firstObservedAt": "2026-09-08T23:42:52.368Z",
+      "firstObservedAt": "2026-09-09T01:37:12.973Z",
       "id": "profile-image",
       "lastObservedAt": "2026-09-11T06:37:10.043Z",
       "lifecycle": [
-        {
-          "observedAt": "2026-09-09T01:37:12.973Z",
-          "signalIds": [
-            "1e068c36d590ed8bdfabe85cb4ea42bbd17dbe4fddea9a0aac8937cc188eb84d",
-            "3a9d47c0061047d9110a2c6a1bfe6db22f2f3dd3255748ac7b45c6ec376f1373"
-          ],
-          "type": "staged-to-non-staged"
-        },
-        {
-          "observedAt": "2026-09-09T01:37:12.973Z",
-          "signalIds": [
-            "a88aafcae0d244542aa964b8794a3249b86da2a9630abfe4e563294cbe5b0ba5",
-            "e3a0abc87f75ad815e77ba5e88ff9f391ca3fa7688a84c1dd77d3de7916430fb"
-          ],
-          "type": "staged-to-non-staged"
-        },
         {
           "observedAt": "2026-09-10T21:09:36.106Z",
           "signalIds": [
