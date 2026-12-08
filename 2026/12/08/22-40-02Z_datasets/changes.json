@@ -1,0 +1,167 @@
+{
+  "build": {
+    "engineRevision": 1,
+    "guid": "version-70bb79661b974de9",
+    "manifestFiles": 2864,
+    "packages": 22,
+    "version": "0.750.0.7502041"
+  },
+  "datasets": {
+    "LiveSettings": {
+      "current": "20d68b7ae54886c0489158a406e6272000d21e27efce6adddeab948779d50b3a",
+      "files": {
+        "added": [],
+        "changed": [
+          "current.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 0
+      },
+      "previous": "f7159b363cb4d799dae6f1f6eab286499fcdae54cc6d9dc50aa62e558baafcd3",
+      "semantic": {
+        "added": [
+          "DFFlagInitDeserializedChangePropertyItemFields_Staged",
+          "DFFlagRbxTransportWtDetachReadFix",
+          "DFFlagVoxelGridUpsampleSkipWrittenAvailableChunk_Staged",
+          "DFIntSlimRolloutHundredthPercent_Staged",
+          "FFlagAXCategoryTabFullRowTapArea",
+          "FFlagAXRobuxBalanceAndPhotoboothButtonOverMedia",
+          "FFlagAXSduiRecommendedTabSwitchRefresh",
+          "FFlagAXSkyboxFromBackgroundAsset_Staged",
+          "FFlagAXSpawnEffectTilesForSubscribers",
+          "FFlagAimKnownAssetCacheInFlightDedupe",
+          "FFlagCloudClientTitleBarInputCoordinates",
+          "FFlagDMCTWriteSharedValueRemoved_Staged",
+          "FFlagEditableImageDrawImageProjectedDefaultBlendTypes",
+          "FFlagEnableBaselineProfileVerification",
+          "FFlagEnableInterstitialAdDuringJoin3",
+          "FFlagExpChatStickyTabs5",
+          "FFlagFRMUniformParticlePoolLimits",
+          "FFlagFixAdornBoxCullingRadius_Staged",
+          "FFlagFixLeaderboardFocusError",
+          "FFlagFlyoutUseFoundationPrimaryNavItem",
+          "FFlagFoundationBaseMenuContentSizing_Staged",
+          "FFlagGen3dSceneGenSurface",
+          "FFlagLuaAppHomePagePLTDualLog_Staged",
+          "FFlagLuaAppItemImpressionsInteractionUuid",
+          "FFlagLuaAppSearchPillPersonalizedRecommendationsEntryPoint",
+          "FFlagObjExportBetaFeature",
+          "FFlagProfilePlatformTradeActionLabel_Staged",
+          "FFlagPromptsVideoSheetSupport",
+          "FFlagPurchasePromptVLOPAppUpsellSettingsEntryPoint_Staged",
+          "FFlagPurchasePromptVLOPUpsellSettingsEntryPoint_Staged",
+          "FFlagRbxTransportQuicListenerPacketTelemetry",
+          "FFlagRelayoutTextOnScaleChange_Staged",
+          "FFlagRemoveLeaveGameToHomePage_Staged",
+          "FFlagRenderMeshDecalKeepLod0Only_Staged",
+          "FFlagRenderOctreeRootEdgeToOutlier_Staged",
+          "FFlagSduiOptionSelectorSkipSelectedRefresh_Staged",
+          "FFlagServerAuthorityExactCFrameReplication_Staged",
+          "FFlagSettingsSnapshotUIScale_Staged",
+          "FFlagSimAeroCancelOnWorldTeardown_Staged",
+          "FFlagSimFixMidPhaseReprocessIteration",
+          "FFlagSplitPaneEnableStackVisibilityRules_Staged",
+          "FFlagStudioLocalPlaceArchiveWrite_Staged",
+          "FFlagTerrainQueryResolveSlotMaterial_Staged",
+          "FIntAXAutoplayAnimationFramingPaddingPercent",
+          "FIntAXAutoplayAnimationLengthTimeoutMs",
+          "FIntAXAutoplayCameraYawDegrees",
+          "FIntAXAutoplayCrossfadeMs",
+          "FIntAXAutoplayRequestedAnimationTimeoutMs",
+          "FIntAXAutoplayRowAdvanceDelayMs",
+          "FIntAXAutoplaySpinFramingPaddingPercent",
+          "FIntAXAutoplaySpinPeriodMs",
+          "FIntAXAutoplayStartDelayMs",
+          "FStringLuaAppCloudClientRobloxRealityName"
+        ],
+        "changed": [
+          {
+            "after": "721c0c3eaf9958ba6958c9bdb4caeecef595d4a5",
+            "before": "77d4e981b23742bba8cbb1b1915445aac22b9470",
+            "name": "DFStringFlagRepoGitHashDynamicString"
+          },
+          {
+            "after": "2026-12-08T22:39:30.955Z",
+            "before": "2026-12-08T20:49:12.864Z",
+            "name": "DFStringFlipTimeStampDynamicString"
+          },
+          {
+            "after": "True",
+            "before": "False",
+            "name": "FFlagFoundationPopoverContentAnchorFix"
+          },
+          {
+            "after": "1796320800,1796407200,1796493600,1796580000,1796666400,1796760000,1796839200",
+            "before": "1796320800,1796407200,1796493600,1796580000,1796666400",
+            "name": "FStringCampaignNewBadgeTimestamps"
+          },
+          {
+            "after": "721c0c3eaf9958ba6958c9bdb4caeecef595d4a5",
+            "before": "77d4e981b23742bba8cbb1b1915445aac22b9470",
+            "name": "FStringFlagRepoGitHashFastString"
+          },
+          {
+            "after": "2026-12-08T22:39:30.955Z",
+            "before": "2026-12-08T20:49:12.864Z",
+            "name": "FStringFlipTimeStampFastString"
+          }
+        ],
+        "removed": [
+          "DFFlagRbxTransportWtDetachReadFix_Staged",
+          "FFlagAXCategoryTabFullRowTapArea_Staged",
+          "FFlagAXRobuxBalanceAndPhotoboothButtonOverMedia_Staged",
+          "FFlagAXSduiRecommendedTabSwitchRefresh_Staged",
+          "FFlagAXSpawnEffectTilesForSubscribers_Staged",
+          "FFlagAimKnownAssetCacheInFlightDedupe_Staged",
+          "FFlagCloudClientTitleBarInputCoordinates_Staged",
+          "FFlagEditableImageDrawImageProjectedDefaultBlendTypes_Staged",
+          "FFlagEnableBaselineProfileVerification_Staged",
+          "FFlagEnableInterstitialAdDuringJoin3_Staged",
+          "FFlagExpChatStickyTabs5_Staged",
+          "FFlagFRMUniformParticlePoolLimits_Staged",
+          "FFlagFixLeaderboardFocusError_Staged",
+          "FFlagFlyoutUseFoundationPrimaryNavItem_Staged",
+          "FFlagFoundationPopoverContentAnchorFix_Staged",
+          "FFlagGen3dSceneGenSurface_Staged",
+          "FFlagLuaAppItemImpressionsInteractionUuid_Staged",
+          "FFlagLuaAppSearchPillPersonalizedRecommendationsEntryPoint_Staged",
+          "FFlagObjExportBetaFeature_Staged",
+          "FFlagPromptsVideoSheetSupport_Staged",
+          "FFlagRbxTransportQuicListenerPacketTelemetry_Staged",
+          "FFlagSimFixMidPhaseReprocessIteration_Staged",
+          "FIntAXAutoplayAnimationFramingPaddingPercent_Staged",
+          "FIntAXAutoplayAnimationLengthTimeoutMs_Staged",
+          "FIntAXAutoplayCameraYawDegrees_Staged",
+          "FIntAXAutoplayCrossfadeMs_Staged",
+          "FIntAXAutoplayRequestedAnimationTimeoutMs_Staged",
+          "FIntAXAutoplayRowAdvanceDelayMs_Staged",
+          "FIntAXAutoplaySpinFramingPaddingPercent_Staged",
+          "FIntAXAutoplaySpinPeriodMs_Staged",
+          "FIntAXAutoplayStartDelayMs_Staged",
+          "FStringCampaignNewBadgeTimestamps_Staged",
+          "FStringLuaAppCloudClientRobloxRealityName_Staged"
+        ],
+        "unchanged": 26798
+      }
+    },
+    "Web": {
+      "current": "a5753cdde44e6cac9b9ad59acd395aa0a4738d0c8b57674ecc3313a28239597b",
+      "files": {
+        "added": [],
+        "changed": [
+          "assets.json",
+          "js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Authentication.Login.js",
+          "js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Authentication.Login.js",
+          "js.rbxcdn.com/page-1/GameCarousel.js",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 221
+      },
+      "previous": "94851f3ebe1f6bf4523784f2ca9a163160fb20edf751bbd9f34e8e282597e00c",
+      "semantic": null
+    }
+  },
+  "schemaVersion": 1
+}

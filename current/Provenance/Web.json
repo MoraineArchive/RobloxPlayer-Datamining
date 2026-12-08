@@ -1,6 +1,6 @@
 {
   "hashes": {
-    "assets.json": "8b801b73d488fdea0baf4a72886721313df36a0039631cf389e017e7c2d0ed8e",
+    "assets.json": "c9cf234ed218467926d0db101cf212ff90c0b058fd802dd4994efed3f9458315",
     "js.rbxcdn.com/page-0/AccessManagementUpsell.js": "7a2795cd4a6595d6cdf824a5ec6518b89b887fdd09bab1186d84e315628e35e7",
     "js.rbxcdn.com/page-0/AccessManagementUpsellV2.js": "b05f0e026fe09da2ec1cb03b42e6cd8ec4c11fb5cb7cba1d1f4d65956062a7bf",
     "js.rbxcdn.com/page-0/AccountSwitcher.js": "63ece768d1897418a4c96168ec9151ae0a2c6dd36782c490a8625ad39315df71",
@@ -16,7 +16,7 @@
     "js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Authentication.AccountPicker.js": "a6d12a6ccfcba15ad47b4747ac4bcf245819a1eee5351246eb038b61a2903806",
     "js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Authentication.AccountSwitch.js": "11aaf82aaa86183f41d417f3f36ab8400af0f325f10948aa68b1129bbdb09500",
     "js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Authentication.Captcha.js": "1529a3576f5b0fda8f7d25f4340c9619c91c8d554206ae172a80da211758ec28",
-    "js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Authentication.Login.js": "fd9f68c40539b91c694ef0e1d465495a7824d245453b15b5545e5123397c6835",
+    "js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Authentication.Login.js": "5d8311f13c22add3ee8733e54060183d9343aae1fd1c84a3cdc3b4617a91513f",
     "js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Authentication.OneTimePasscode.js": "3ffb96c13d60d46603ae075e93a965d6fcb321010df5c99d39c64ef38f0c470d",
     "js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Authentication.SignUp.js": "e95205f74dd45da28e44fc9a4e52bfac2d0687c2bf1d63aa553dba27624ef9f9",
     "js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Authentication.TwoStepVerification.js": "bc4a3f596895df143e9bf950c9eba750ddcd219d8258bb889fa2f0cfc15dbef4",
@@ -122,7 +122,7 @@
     "js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Authentication.AccountPicker.js": "a6d12a6ccfcba15ad47b4747ac4bcf245819a1eee5351246eb038b61a2903806",
     "js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Authentication.AccountSwitch.js": "11aaf82aaa86183f41d417f3f36ab8400af0f325f10948aa68b1129bbdb09500",
     "js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Authentication.Captcha.js": "1529a3576f5b0fda8f7d25f4340c9619c91c8d554206ae172a80da211758ec28",
-    "js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Authentication.Login.js": "fd9f68c40539b91c694ef0e1d465495a7824d245453b15b5545e5123397c6835",
+    "js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Authentication.Login.js": "5d8311f13c22add3ee8733e54060183d9343aae1fd1c84a3cdc3b4617a91513f",
     "js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Authentication.LogoutModal.js": "ce3b4f68e145a29b1adaa4c76c10b51dcfb17c9ee9ccb2262aa4f8ce8c8453cb",
     "js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Authentication.OneTimePasscode.js": "3ffb96c13d60d46603ae075e93a965d6fcb321010df5c99d39c64ef38f0c470d",
     "js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Authentication.Passkey.js": "c5e7ba7dc5f85747c8f6974a97a0e86a63c1d486b950f6ad3a7d26155c2c91ca",
@@ -183,7 +183,7 @@
     "js.rbxcdn.com/page-1/EnvironmentUrls.js": "ec50a087f542394039382104715628b8a7dc8878194ce46fb051a20e3aa67cbd",
     "js.rbxcdn.com/page-1/Experimentation.js": "7c94d710cc1494d08c4d0a9a0bf9fb7d7ffc3b35c704f6688b176d3784c44e99",
     "js.rbxcdn.com/page-1/Footer.js": "24ff34896b8e157857e8af6cb6d5f59b124b3b4ae798fcad9b1ff676b87de984",
-    "js.rbxcdn.com/page-1/GameCarousel.js": "6a5fa2126de0239ddc81976978cad64b4f54b0dd03d91bc28a7d1539c1748f56",
+    "js.rbxcdn.com/page-1/GameCarousel.js": "4aa70b68c86dedd57877ea99a2e6b31867645ad6a2ae2c5f16925e8db6bbe19b",
     "js.rbxcdn.com/page-1/GameLaunch.js": "a5205bb49bb9d0d990d2d29ea4420703dd8926ebbe1e1479ea7565d6895e1ca8",
     "js.rbxcdn.com/page-1/GlobalPrivacyControlChecker.js": "50d99b89f6d7649bb410c4cf12a52cece115ae7a44f39ecf2c4692a53fe4f904",
     "js.rbxcdn.com/page-1/HeaderScripts.js": "219ad40bed18a6e0cfdd44724b36bf10e38019c1af3c286dd15b2555793d8a04",
@@ -221,15 +221,15 @@
     "js.rbxcdn.com/page-1/leanbase.js": "968a20eab1449bae7485d20d20a614f2a33b0515f27f143792b10cf4d700711e",
     "js.rbxcdn.com/page-1/page.js": "432095ee2a25a586d05e62c1917b10003e21c76a094c065faf79ba5259461c1c",
     "js.rbxcdn.com/page-1/pageEnd.js": "f012b1ce207e4335e26f2e2858c9ab776a2a39db9d99c2b7c33e5423a9faf474",
-    "metadata.json": "c505c7c5cf98a44e49d28e8a2539daac8449ba461ab036c64cc508553417b9a4",
+    "metadata.json": "32cf9d146dda5eb7d37b27a62b8d57cf780f2892e3a12521b75f3bd5c6adcc2c",
     "roblox.com/page-0/script-007.js": "a406bd97fed4ceb8954133f97a6d5c225b2f673606c5d439de4a910c83b4ecad",
     "roblox.com/page-1/script-007.js": "a406bd97fed4ceb8954133f97a6d5c225b2f673606c5d439de4a910c83b4ecad",
     "www.roblox.com/page-0/script-000.js": "f5641e111fbcbc519c8b140eed0015e4e6d0346d9a1b6e57959e3268de21653c",
     "www.roblox.com/page-1/script-000.js": "f5641e111fbcbc519c8b140eed0015e4e6d0346d9a1b6e57959e3268de21653c"
   },
-  "id": "94851f3ebe1f6bf4523784f2ca9a163160fb20edf751bbd9f34e8e282597e00c",
+  "id": "a5753cdde44e6cac9b9ad59acd395aa0a4738d0c8b57674ecc3313a28239597b",
   "observationMode": "live",
-  "observedAt": "2026-12-08T20:33:49.388Z",
+  "observedAt": "2026-12-08T22:40:02.260Z",
   "provenance": [
     {
       "bytes": 1919,
@@ -494,6 +494,12 @@
       "sha256": "fa423a385dc9549730f7ffca211fb6559b988756aa58dc4507ae368b9ae06b94",
       "sourceType": "official",
       "sourceUrl": "https://js.rbxcdn.com/39fc596fe35569666d5a3de2830296da4164ebf2ab50e1268b6f4617cb51ce43.js"
+    },
+    {
+      "bytes": 2082713,
+      "sha256": "4aa70b68c86dedd57877ea99a2e6b31867645ad6a2ae2c5f16925e8db6bbe19b",
+      "sourceType": "official",
+      "sourceUrl": "https://js.rbxcdn.com/3b535a1892c885308eb38224b1c494b9d0c4fafd473eac04da1e51cfbbff6db0-GameCarousel.js"
     },
     {
       "bytes": 13959,
@@ -904,12 +910,6 @@
       "sourceUrl": "https://js.rbxcdn.com/7bcf1c8bb974ef7d3fe8e0919cc567cbf4b8ded8032f1c71bdcf13eee36b4acc.js"
     },
     {
-      "bytes": 1992692,
-      "sha256": "6a5fa2126de0239ddc81976978cad64b4f54b0dd03d91bc28a7d1539c1748f56",
-      "sourceType": "official",
-      "sourceUrl": "https://js.rbxcdn.com/7c913e18f86b6d65d12b3f5585d0733eb90ec8a10d921f173fe3c82b7f5dd371-GameCarousel.js"
-    },
-    {
       "bytes": 1134,
       "sha256": "f4a5e85207307c5be4392b6b7d28d29a99591c493473ca8ede47c5a187803e1e",
       "sourceType": "official",
@@ -1138,16 +1138,16 @@
       "sourceUrl": "https://js.rbxcdn.com/a02f84d875285e8c0df04c38dccc3edf3c7c57c2ba99ae19018c6cc9d0ad67df-SduiLandingPage.js"
     },
     {
-      "bytes": 16845,
-      "sha256": "fd9f68c40539b91c694ef0e1d465495a7824d245453b15b5545e5123397c6835",
+      "bytes": 16973,
+      "sha256": "5d8311f13c22add3ee8733e54060183d9343aae1fd1c84a3cdc3b4617a91513f",
       "sourceType": "official",
-      "sourceUrl": "https://js.rbxcdn.com/a4b0c9da07a5fb32b884384b0599fba8162acb049588e3e16bac318aababc5a9.js"
+      "sourceUrl": "https://js.rbxcdn.com/a45a55a787d5170854690130eee8f9d1c9bffdd95e550f05930b9bf7d941a089.js"
     },
     {
-      "bytes": 16845,
-      "sha256": "fd9f68c40539b91c694ef0e1d465495a7824d245453b15b5545e5123397c6835",
+      "bytes": 16973,
+      "sha256": "5d8311f13c22add3ee8733e54060183d9343aae1fd1c84a3cdc3b4617a91513f",
       "sourceType": "official",
-      "sourceUrl": "https://js.rbxcdn.com/a4b0c9da07a5fb32b884384b0599fba8162acb049588e3e16bac318aababc5a9.js"
+      "sourceUrl": "https://js.rbxcdn.com/a45a55a787d5170854690130eee8f9d1c9bffdd95e550f05930b9bf7d941a089.js"
     },
     {
       "bytes": 1545,
@@ -1576,7 +1576,7 @@
       "sourceUrl": "https://www.roblox.com/js/utilities/bundleVerifier.js?v=d8be7ec8aee81a9acf17014aae64dd2e"
     }
   ],
-  "sequence": 257,
+  "sequence": 258,
   "status": "available",
   "summary": {
     "assets": 224,
