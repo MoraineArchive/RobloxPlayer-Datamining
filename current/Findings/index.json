@@ -12,30 +12,6 @@
             "avatar",
             "abilities"
           ],
-          "eventPath": "2026/09/09/23-33-55Z_build_version-c5aecda2245e4fae",
-          "evidencePath": "2026/09/09/23-33-55Z_build_version-c5aecda2245e4fae/changes.json",
-          "family": "Distribution",
-          "id": "48af078d275ef0b943d3b416153080b7ae663f9e5a621c3f68b395e8f34e321b",
-          "key": "content/avatar/abilities/AbilityManagerActor_justCoreAbilities.rbxm",
-          "kind": "files",
-          "observedAt": "2026-09-09T23:33:55.514Z",
-          "operation": "added",
-          "surface": "Build",
-          "target": "WindowsPlayer",
-          "tokens": [
-            "abilities",
-            "ability",
-            "actor",
-            "avatar",
-            "content",
-            "just"
-          ]
-        },
-        {
-          "concepts": [
-            "avatar",
-            "abilities"
-          ],
           "eventPath": "2026/09/10/17-52-40Z_datasets",
           "evidencePath": "2026/09/10/17-52-40Z_datasets/changes.json",
           "family": "LiveSettings",
@@ -772,11 +748,37 @@
             "rbx",
             "uri"
           ]
+        },
+        {
+          "after": "True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214;10781121847;10782241858;10781145414",
+          "before": "True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214;10781121847;10782241858",
+          "concepts": [
+            "avatar",
+            "abilities"
+          ],
+          "eventPath": "2026/12/09/02-25-56Z_datasets",
+          "evidencePath": "2026/12/09/02-25-56Z_datasets/changes.json",
+          "family": "LiveSettings",
+          "id": "e9874060391a8f9ea0021f4c97dcd1ecdc5acb6162254aa493c38d4ebfc0596b",
+          "key": "DFFlagAvatarAbilitiesUseStudioBeta2Asset_UniverseFilter",
+          "kind": "LiveSettings",
+          "observedAt": "2026-12-09T02:25:56.906Z",
+          "operation": "changed",
+          "surface": "LiveSettings",
+          "target": "WindowsPlayer",
+          "tokens": [
+            "abilities",
+            "asset",
+            "avatar",
+            "beta2",
+            "filter",
+            "universe"
+          ]
         }
       ],
-      "firstObservedAt": "2026-09-09T23:33:55.514Z",
+      "firstObservedAt": "2026-09-10T17:52:40.105Z",
       "id": "avatar-abilities",
-      "lastObservedAt": "2026-12-08T20:33:49.388Z",
+      "lastObservedAt": "2026-12-09T02:25:56.906Z",
       "lifecycle": [
         {
           "observedAt": "2026-09-10T21:09:36.106Z",
