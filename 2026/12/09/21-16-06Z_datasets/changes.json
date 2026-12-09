@@ -1,0 +1,208 @@
+{
+  "build": {
+    "engineRevision": 1,
+    "guid": "version-70bb79661b974de9",
+    "manifestFiles": 2864,
+    "packages": 22,
+    "version": "0.750.0.7502041"
+  },
+  "datasets": {
+    "LiveSettings": {
+      "current": "eb4a4f3628bbb31959ccd5be944463cc4284db61f78878ee69df7c42dc53e423",
+      "files": {
+        "added": [],
+        "changed": [
+          "current.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 0
+      },
+      "previous": "246e5bfa96acf804339facb8fe8fcbed3bb3a415ec09799a61312a314c93d7c0",
+      "semantic": {
+        "added": [
+          "DFFlagCLI241256",
+          "DFFlagEnableTeleportLifecycleClientEvents",
+          "DFFlagEnableTeleportLifecycleServerEvents",
+          "DFFlagFileMeshDataFacsRuntimeHardening",
+          "DFFlagGLBToRBXMParallelPngEncode",
+          "DFFlagGLBToRBXMUseConversionImport",
+          "DFFlagHumanoidApplyDescriptionNonUnityScaleTelemetry_Staged",
+          "DFFlagHumanoidBuildJointsSkipWithoutCharacter",
+          "DFFlagPinnedShortcutJoinOriginFromLocation",
+          "DFFlagPinnedShortcutLinkReportLocation",
+          "DFFlagQueueSubscribePollEnabled_UniverseFilter",
+          "DFFlagReadClientEngineVersion",
+          "DFFlagVoiceSdpCompressionAcceptClientSdpVoiceServerReadsTheSame_Staged",
+          "DFFlagWindowsPinShortcutStampLocation",
+          "DFIntJoinAdTimeoutSeconds",
+          "DFIntPredictedSpawnFocusJoinAdTimeoutSeconds",
+          "FFlagAXItemDetailsSduiDockedTitleCoversFade_Staged",
+          "FFlagAccountSwitchErrorSignIn_Staged",
+          "FFlagAnimGraphFeatureMatchContinueBlend",
+          "FFlagAppChatAlignCustomConversationListRowChevron",
+          "FFlagAtmosphereStartDistance",
+          "FFlagAvatarToolsSharedInputBlockerTextColor_Staged",
+          "FFlagCLI221822",
+          "FFlagDisableProfilePlayExperienceAction_IXP",
+          "FFlagEnableExperienceInviteCardJoinAnalytics",
+          "FFlagEnableNetworkChangeAgeTelemetryAnnotations2",
+          "FFlagEnableResumeExecutionForCallIos",
+          "FFlagExperienceInviteJoinConfirmation",
+          "FFlagFixD3D11NoCrashTextureCreate_Staged",
+          "FFlagFoundationBottomSheetInternalBackdrop",
+          "FFlagFoundationCenterSheetInternalBackdrop",
+          "FFlagFoundationDialogInternalBackdrop",
+          "FFlagFoundationSideSheetInternalBackdrop",
+          "FFlagFoundationSideSheetInternalDrawer",
+          "FFlagGameJoinCardSupportedActions_IXP",
+          "FFlagGraphicsD3D11OffscreenRendering",
+          "FFlagGraphicsD3D11ReleaseFix2",
+          "FFlagLayeredClothingEditorPreviewAfterGenerate_Staged",
+          "FFlagLayeredClothingEditorSyncToolbarButtonState_Staged",
+          "FFlagLuaAppEnableFlexibleFeatureTileVariants_Staged",
+          "FFlagMigrateGameJoinPlaySessionV2Telemetry_Staged",
+          "FFlagMobileGameJoinCardServerChatWithName_IXP",
+          "FFlagMomentsAvatarPostEmoteName_Staged",
+          "FFlagMomentsContextualMenuFocusNavigation_Staged",
+          "FFlagMomentsCreateMomentOutcomeEvents",
+          "FFlagMomentsDeleteCommentDisableRetry_Staged",
+          "FFlagMomentsToastOverlayAboveSheets_Staged",
+          "FFlagPresenceStoreRefetchOnClear_IXP",
+          "FFlagRakNetRejectIncomingWhenSlotsFull",
+          "FFlagRefetchTrialsAfterGamePassPurchase",
+          "FFlagReportClientEngineVersion_Staged",
+          "FFlagSlimDebugTintEnabled",
+          "FFlagSmoothClusterMortonRangeBinarySearch",
+          "FFlagSmoothClusterPrepareFastPath",
+          "FFlagSmoothClusterPrepareSubtreeCulling",
+          "FFlagStudioScriptEditorLocalizePrefixesAndSuffixes",
+          "FFlagTeamTestDebuggerGateServerAndReplication2",
+          "FFlagTexturePackOccMap",
+          "FFlagUIBlurBetaFeature",
+          "FFlagUIParticles2",
+          "FFlagVoiceChatSdpTemplateV2",
+          "FFlagWrapTextureTransferOptionalReferenceCage",
+          "FIntObjExportBetaFeatureRolloutPercent",
+          "FIntSmoothClusterPrepareSubtreeCullingLevel"
+        ],
+        "changed": [
+          {
+            "after": "True;10780551304;4746551561;9985198904;10780880040;10257599830;10781125465;10781233047;5005156422",
+            "before": "True;10780551304;4746551561;9985198904;10780880040;10257599830;10781125465;10781233047",
+            "name": "DFFlagQueueServiceEnabled_UniverseFilter"
+          },
+          {
+            "after": "False",
+            "before": "True",
+            "name": "DFFlagSlimRollout"
+          },
+          {
+            "after": "100",
+            "before": "10",
+            "name": "DFIntCSGPublishRolloutPlacePerMillion"
+          },
+          {
+            "after": "10000;136954310107221;105796526973604;95047916580305;120189115846709;124847392687570;75363643704406",
+            "before": "10000;136954310107221;105796526973604;95047916580305;124847392687570;75363643704406",
+            "name": "DFIntVideoMetricsClientHundredthsPercent_PlaceFilter"
+          },
+          {
+            "after": "10000;136954310107221;105796526973604;95047916580305;120189115846709;124847392687570;75363643704406",
+            "before": "10000;136954310107221;105796526973604;95047916580305;124847392687570;75363643704406",
+            "name": "DFIntVideoServiceMetricsEventstreamReportHundredthsPercent_PlaceFilter"
+          },
+          {
+            "after": "100;136954310107221;105796526973604;95047916580305;120189115846709",
+            "before": "100;136954310107221;105796526973604;95047916580305",
+            "name": "DFIntVideoStatsInfluxReportHundredthsPercent_PlaceFilter"
+          },
+          {
+            "after": "87ae815ebcde57e534deffea0e6b3745d700ad89",
+            "before": "1c2d5f2e23e94367ca668944c11e8a8571ed975c",
+            "name": "DFStringFlagRepoGitHashDynamicString"
+          },
+          {
+            "after": "2026-12-09T21:15:28.562Z",
+            "before": "2026-12-09T02:58:17.267Z",
+            "name": "DFStringFlipTimeStampDynamicString"
+          },
+          {
+            "after": "(hls,1,1080);105796526973604;136954310107221;95047916580305;120189115846709;94991053520125;75363643704406;124847392687570;116463962153167",
+            "before": "(hls,1,1080);105796526973604;136954310107221;95047916580305;94991053520125;75363643704406;124847392687570;116463962153167",
+            "name": "DFStringVideoAcrPriorityList_PlaceFilter"
+          },
+          {
+            "after": "1;Social.AddFriendsPage;Social.AddFriendsPage.FRPresenceUprank;567640634;dev_controlled",
+            "before": "1;Social.AddFriendsPage;Social.AddFriendsPage.FRPresenceUprank;1815915749;dev_controlled",
+            "name": "FFlagAddFriendsFriendRequestRowPresence_IXP"
+          },
+          {
+            "after": "1;Social.UserCTAs;Social.GameJoinCardBackendDrivenCTAs.V3;615072123;dev_controlled",
+            "before": "1;Social.UserCTAs;Social.JoinabilityCTAs.v2;1632304249;dev_controlled",
+            "name": "FFlagJoinUserCTAsIxpEnabled_IXP"
+          },
+          {
+            "after": "1;Social.UserCTAs;Social.GameJoinCardBackendDrivenCTAs.V3;615072123;dev_controlled",
+            "before": "1;Social.ViewFriendSortInGameFriends;Social.GameJoinCardBackendDrivenCTA.V2;313715188;dev_controlled",
+            "name": "FFlagJoinabilityCTARefactor_v4_IXP"
+          },
+          {
+            "after": "False",
+            "before": "True",
+            "name": "FFlagSlimDebugTintBetaFeature"
+          },
+          {
+            "after": "True",
+            "before": "False",
+            "name": "FFlagStudioContextSetterFallbackContextNoModules"
+          },
+          {
+            "after": "False",
+            "before": "True",
+            "name": "FFlagUIParticlesBetaFeature"
+          },
+          {
+            "after": "0",
+            "before": "10",
+            "name": "FIntLuaAppBacktraceErrorReportPercentage"
+          },
+          {
+            "after": "87ae815ebcde57e534deffea0e6b3745d700ad89",
+            "before": "1c2d5f2e23e94367ca668944c11e8a8571ed975c",
+            "name": "FStringFlagRepoGitHashFastString"
+          },
+          {
+            "after": "2026-12-09T21:15:28.562Z",
+            "before": "2026-12-09T02:58:17.267Z",
+            "name": "FStringFlipTimeStampFastString"
+          }
+        ],
+        "removed": [
+          "FFlagMigrateGameJoinPlaySessionV2Telemetry_IXP",
+          "FIntEnableDataModelChangeTrackingHundredthPercent_PlaceFilter"
+        ],
+        "unchanged": 26874
+      }
+    },
+    "Web": {
+      "current": "33269b9852245d4d5116e824f9b29a6197dcf22be7aaea1fafce00538a2e1ac3",
+      "files": {
+        "added": [],
+        "changed": [
+          "assets.json",
+          "js.rbxcdn.com/page-0/ItemPurchase.js",
+          "js.rbxcdn.com/page-0/ItemPurchaseUpsell.js",
+          "js.rbxcdn.com/page-1/ItemPurchase.js",
+          "js.rbxcdn.com/page-1/ItemPurchaseUpsell.js",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 218
+      },
+      "previous": "ff135508445c6c4a22a262f3dd18d70654c7cb00c829c5f7024d17d94dee477d",
+      "semantic": null
+    }
+  },
+  "schemaVersion": 1
+}
