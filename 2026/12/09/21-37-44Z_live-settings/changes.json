@@ -1,0 +1,65 @@
+{
+  "build": {
+    "engineRevision": 1,
+    "guid": "version-70bb79661b974de9",
+    "manifestFiles": 2864,
+    "packages": 22,
+    "version": "0.750.0.7502041"
+  },
+  "datasets": {
+    "LiveSettings": {
+      "current": "1bb4dbf4e3f26c9cedef0770ac9f06c6576cdd9458f632b85deccf53d10066ce",
+      "files": {
+        "added": [],
+        "changed": [
+          "current.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 0
+      },
+      "previous": "eb4a4f3628bbb31959ccd5be944463cc4284db61f78878ee69df7c42dc53e423",
+      "semantic": {
+        "added": [
+          "DFFlagHumanoidApplyDescriptionNonUnityScaleTelemetry",
+          "FFlagAXSpawnEffectTilesForSubscribers_Staged",
+          "FFlagAccountSwitchErrorSignIn",
+          "FFlagAvatarRulesCustomScaleKeepsFeetPlanted_Staged",
+          "FFlagFRMUseMemoryTierPolicy_Staged",
+          "FFlagRenderShadowLpmScaleSkipUnchanged_Staged",
+          "FFlagRenderShadowResolutionUseMemoryTierPolicy_Staged",
+          "FFlagRenderTextureManagerUseMemoryTierPolicy_Staged",
+          "FFlagTTranscoderNewFramework2_Staged"
+        ],
+        "changed": [
+          {
+            "after": "d55217eb5fd779f0d2e50008a554722700951c83",
+            "before": "87ae815ebcde57e534deffea0e6b3745d700ad89",
+            "name": "DFStringFlagRepoGitHashDynamicString"
+          },
+          {
+            "after": "2026-12-09T21:36:19.852Z",
+            "before": "2026-12-09T21:15:28.562Z",
+            "name": "DFStringFlipTimeStampDynamicString"
+          },
+          {
+            "after": "d55217eb5fd779f0d2e50008a554722700951c83",
+            "before": "87ae815ebcde57e534deffea0e6b3745d700ad89",
+            "name": "FStringFlagRepoGitHashFastString"
+          },
+          {
+            "after": "2026-12-09T21:36:19.852Z",
+            "before": "2026-12-09T21:15:28.562Z",
+            "name": "FStringFlipTimeStampFastString"
+          }
+        ],
+        "removed": [
+          "DFFlagHumanoidApplyDescriptionNonUnityScaleTelemetry_Staged",
+          "FFlagAccountSwitchErrorSignIn_Staged"
+        ],
+        "unchanged": 26950
+      }
+    }
+  },
+  "schemaVersion": 1
+}

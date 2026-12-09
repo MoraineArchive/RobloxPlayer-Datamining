@@ -1,27 +1,27 @@
 {
   "hashes": {
-    "current.json": "a26ea82c7f1739fdf3ae7d6cee502ad1fe0e4f2b60846ca82f2cea164be304b5",
-    "metadata.json": "cff1589f09ba16e50699600ecc84201c3195482e2bbaac390428efcea9595bde"
+    "current.json": "5d042cc404dfab1251ba15e8dba5a975f9eb9a713418593f9968af7359b591e2",
+    "metadata.json": "b16ce0818fd94fd114a86ab81057bb1f7d83921d65aeabd71c2d0f0d76a81d4d"
   },
-  "id": "eb4a4f3628bbb31959ccd5be944463cc4284db61f78878ee69df7c42dc53e423",
+  "id": "1bb4dbf4e3f26c9cedef0770ac9f06c6576cdd9458f632b85deccf53d10066ce",
   "observationMode": "live",
-  "observedAt": "2026-12-09T21:16:01.521Z",
+  "observedAt": "2026-12-09T21:37:44.856Z",
   "provenance": [
     {
-      "bytes": 1566879,
+      "bytes": 1567648,
       "reference": "https://raw.githubusercontent.com/MaximumADHD/Roblox-FFlag-Tracker/main/README.md",
-      "sha256": "d2b27a3463fc72228cb2faf1f23b6eb1ef8c576fc0d3778371beeef299092290",
+      "sha256": "596ad8e5a541b63bb6029a22f566f04870835618db1aaa3ee10d28863dbc0ead",
       "sourceType": "official",
       "sourceUrl": "https://clientsettings.roblox.com/v2/settings/application/PCDesktopClient"
     }
   ],
-  "sequence": 363,
+  "sequence": 364,
   "status": "available",
   "summary": {
     "application": "PCDesktopClient",
     "engineRevision": 1,
     "note": "Current public remotely served values, observed independently of executable version.",
-    "settings": 26956
+    "settings": 26963
   },
   "surface": "LiveSettings",
   "target": "WindowsPlayer"
