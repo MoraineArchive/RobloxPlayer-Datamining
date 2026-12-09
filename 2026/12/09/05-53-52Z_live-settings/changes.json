@@ -1,0 +1,68 @@
+{
+  "build": {
+    "engineRevision": 1,
+    "guid": "version-70bb79661b974de9",
+    "manifestFiles": 2864,
+    "packages": 22,
+    "version": "0.750.0.7502041"
+  },
+  "datasets": {
+    "LiveSettings": {
+      "current": "246e5bfa96acf804339facb8fe8fcbed3bb3a415ec09799a61312a314c93d7c0",
+      "files": {
+        "added": [],
+        "changed": [
+          "current.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 0
+      },
+      "previous": "f7e0ebca027a169c72e58aa04a532b95f49968418073eb125fdf130b78e64bb9",
+      "semantic": {
+        "added": [
+          "FFlagAXInspectAndBuyAvatarBackground",
+          "FFlagMetricKitExitReason",
+          "FFlagPeoplePageAvatarBackground",
+          "FIntPerformanceControlCrashMetricPostProcessingAlgorithmType2"
+        ],
+        "changed": [
+          {
+            "after": "1c2d5f2e23e94367ca668944c11e8a8571ed975c",
+            "before": "6cb6a94eee6b0e7504654fd907b01cadea9a5034",
+            "name": "DFStringFlagRepoGitHashDynamicString"
+          },
+          {
+            "after": "2026-12-09T02:58:17.267Z",
+            "before": "2026-12-09T02:22:47.340Z",
+            "name": "DFStringFlipTimeStampDynamicString"
+          },
+          {
+            "after": "False",
+            "before": "True",
+            "name": "FFlagStudioContextSetterFallbackContextNoModules"
+          },
+          {
+            "after": "1c2d5f2e23e94367ca668944c11e8a8571ed975c",
+            "before": "6cb6a94eee6b0e7504654fd907b01cadea9a5034",
+            "name": "FStringFlagRepoGitHashFastString"
+          },
+          {
+            "after": "2026-12-09T02:58:17.267Z",
+            "before": "2026-12-09T02:22:47.340Z",
+            "name": "FStringFlipTimeStampFastString"
+          }
+        ],
+        "removed": [
+          "FFlagAXInspectAndBuyAvatarBackground_Staged",
+          "FFlagMetricKitExitReason_Staged",
+          "FFlagPeoplePageAvatarBackground_Staged",
+          "FFlagStudioContextSetterFallbackContextNoModules_Staged",
+          "FIntPerformanceControlCrashMetricPostProcessingAlgorithmType2_Staged"
+        ],
+        "unchanged": 26885
+      }
+    }
+  },
+  "schemaVersion": 1
+}
