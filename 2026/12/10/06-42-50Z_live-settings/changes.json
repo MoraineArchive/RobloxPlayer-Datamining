@@ -1,0 +1,180 @@
+{
+  "build": {
+    "engineRevision": 1,
+    "guid": "version-70bb79661b974de9",
+    "manifestFiles": 2864,
+    "packages": 22,
+    "version": "0.750.0.7502041"
+  },
+  "datasets": {
+    "LiveSettings": {
+      "current": "96eaef525e3f55c66868b4a52ca058cd628f2d67a6e0c0ef20bfa845f0bfe2c4",
+      "files": {
+        "added": [],
+        "changed": [
+          "current.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 0
+      },
+      "previous": "96737a621d99b01dec5e3c40b62d0a884116cf763d27fa7e939c26b1d0910599",
+      "semantic": {
+        "added": [
+          "DFFlagBoundConnectionInfoToString",
+          "DFFlagBuildRigKeepPartsAliveDuringJointBuild",
+          "DFFlagCreateMeshPartAsyncReadRuntimeContentOffDataModelThread",
+          "DFFlagHttpReportRequestResultDatacenterId",
+          "DFFlagModerationResultLabelRouting",
+          "DFFlagRbxTransportDummyClientDisablePing",
+          "DFFlagRccEnforceSinglePlaceUniversePerProcess",
+          "DFFlagRespectAttributeChangedSignalCreate",
+          "DFFlagSendELFTelemetryInPlayerConfigurer",
+          "DFFlagSimSkipNotifyVisuallyMovedNoGraphics",
+          "DFFlagXboxNonBlockingJoinFailureHandlers",
+          "FFlagAlignSideSheetWindowCloseRight_IXP",
+          "FFlagAnimationRigReserveJointColumns",
+          "FFlagAppChatLeaveMenuHandoffToSideSheet_IXP",
+          "FFlagAppLifecycleStateCrashAnnotationEnabled",
+          "FFlagAssetDeliveryRepresentationSmallParseArena",
+          "FFlagAvatarR15PlusNestedAttachmentScaling",
+          "FFlagAvatarRulesCustomScaleKeepsFeetPlanted",
+          "FFlagBuildRigLegMatchRequiresSameSegments",
+          "FFlagDMCTMetadataIncludeEnrollmentId",
+          "FFlagEnableCallCard2_IXP",
+          "FFlagEnableSideSheet10_IXP",
+          "FFlagEnableTiltLoadingScreen5_IXP",
+          "FFlagEnableVesta2_IXP",
+          "FFlagFCCompositeTextureColorUpdate",
+          "FFlagFRMUseMemoryTierPolicy",
+          "FFlagFixD3D11NoCrashTextureCreate",
+          "FFlagFlyoutRemoveLegacyMoreGridItemClick",
+          "FFlagFriendsCallingCallEndedSnackbar2_IXP",
+          "FFlagFriendsCallingCallPip_DEV4_IXP",
+          "FFlagFriendsCallingCallVolumeSlider_IXP",
+          "FFlagIntegrityCheckedProcessorCacheSessionId",
+          "FFlagJoinDataItemV2ReserveInstanceInfos",
+          "FFlagKeepSideSheetOpenBesideMenu_IXP",
+          "FFlagLayeredClothingEditorBlockUncagedClothing",
+          "FFlagLocalStorageReserveStoreJsonCapacity2",
+          "FFlagLuaAppAllowNoCtaGameOneByTwoTiles",
+          "FFlagLuaAppDropUnsupportedTwoByOneAdLinks",
+          "FFlagMomentsAvatarPostEmoteName",
+          "FFlagPeekViewFixFullHeightLayoutRace",
+          "FFlagProfileCompletionReplaceOnFetch",
+          "FFlagPropagateOwnerActorCache",
+          "FFlagRenderEditableImageFairScheduling",
+          "FFlagRenderShadowLpmScaleSkipUnchanged",
+          "FFlagRenderShadowResolutionUseMemoryTierPolicy",
+          "FFlagRenderTextureManagerUseMemoryTierPolicy",
+          "FFlagReportClientEngineVersion",
+          "FFlagServerVersionIncludesArchitecture",
+          "FFlagShowSwitchServerButton4_IXP",
+          "FFlagSideSheetEmphasizeLeave_IXP",
+          "FFlagSideSheetOpenPeoplePage2_IXP",
+          "FFlagSlimRefPartNormClientSupport",
+          "FFlagStylingMetricsIterateInstanceCountsInPlace",
+          "FFlagTiltLoadingScreenDelayCancelButton_IXP",
+          "FFlagWrapLayerClearTempReferenceOnReferenceMeshSet",
+          "FIntAppLaunchViewportTelemetryThrottleHundredthsPercent",
+          "FIntSplitPaneViewChangeTelemetryThrottleHundredthsPercent"
+        ],
+        "changed": [
+          {
+            "after": "True;10780551304;4746551561;9985198904;10780880040;10257599830;10781125465;10781233047;5005156422;10783429236",
+            "before": "True;10780551304;4746551561;9985198904;10780880040;10257599830;10781125465;10781233047;5005156422",
+            "name": "DFFlagQueueServiceEnabled_UniverseFilter"
+          },
+          {
+            "after": "e47ae7bb8e2e71bc5e73ca10c6d067d10cf3ca28",
+            "before": "d7d357b6446af5e8813e739a04cd8d0777779c0f",
+            "name": "DFStringFlagRepoGitHashDynamicString"
+          },
+          {
+            "after": "2026-12-10T04:02:23.101Z",
+            "before": "2026-12-09T22:46:05.473Z",
+            "name": "DFStringFlipTimeStampDynamicString"
+          },
+          {
+            "after": "False",
+            "before": "True",
+            "name": "FFlagFoundationPopoverContentAnchorFix"
+          },
+          {
+            "after": "1;Experience.Menu;Interactivity.LoadingScreen.TiltDesign.4-1796857735931;1186434958;flagbank",
+            "before": "1;Experience.Menu;Interactivity.LoadingScreen.TiltDesign.3;161030618;flagbank",
+            "name": "FFlagLoadingScreenControlMilestones_IXP"
+          },
+          {
+            "after": "1;Experience.Menu;Interactivity.LoadingScreen.TiltDesign.4-1796857735931;1186434958;flagbank",
+            "before": "1;Experience.Menu;Interactivity.LoadingScreen.TiltDesign.3;161030618;flagbank",
+            "name": "FFlagLoadingScreenMilestones2_IXP"
+          },
+          {
+            "after": "1;Experience.Menu;Experience.Menu.ProjectRose.SideSheet.4;2129606494;flagbank",
+            "before": "1;Experience.Menu;Experience.Menu.ProjectRose.SideSheet.3;1353521755;flagbank",
+            "name": "FFlagPeopleListButtonOverflow_IXP"
+          },
+          {
+            "after": "False",
+            "before": "True",
+            "name": "FFlagPeoplePageAvatarBackground"
+          },
+          {
+            "after": "1;Experience.Menu;Interactivity.LoadingScreen.TiltDesign.4-1796857735931;1186434958;flagbank",
+            "before": "1;Experience.Menu;Interactivity.LoadingScreen.TiltDesign.3;161030618;flagbank",
+            "name": "FFlagTiltLoadingScreenEnterExitHold3_IXP"
+          },
+          {
+            "after": "1;Experience.Menu;Interactivity.LoadingScreen.TiltDesign.4-1796857735931;1186434958;flagbank",
+            "before": "1;Experience.Menu;Interactivity.LoadingScreen.TiltDesign.3;161030618;flagbank",
+            "name": "FIntLoadingScreenMilestonesSampleRate2_IXP"
+          },
+          {
+            "after": "32000000",
+            "before": "9999999999",
+            "name": "FIntQuicInitialMaxStreamDataUni"
+          },
+          {
+            "after": "e47ae7bb8e2e71bc5e73ca10c6d067d10cf3ca28",
+            "before": "d7d357b6446af5e8813e739a04cd8d0777779c0f",
+            "name": "FStringFlagRepoGitHashFastString"
+          },
+          {
+            "after": "2026-12-10T04:02:23.101Z",
+            "before": "2026-12-09T22:46:05.473Z",
+            "name": "FStringFlipTimeStampFastString"
+          }
+        ],
+        "removed": [
+          "DFFlagBuildRigKeepPartsAliveDuringJointBuild_Staged",
+          "DFFlagModerationResultLabelRouting_Staged",
+          "DFFlagRccEnforceSinglePlaceUniversePerProcess_Staged",
+          "DFFlagRespectAttributeChangedSignalCreate_Staged",
+          "DFFlagSimSkipNotifyVisuallyMovedNoGraphics_Staged",
+          "DFFlagXboxNonBlockingJoinFailureHandlers_Staged",
+          "FFlagAXSpawnEffectTilesForSubscribers_Staged",
+          "FFlagAvatarRulesCustomScaleKeepsFeetPlanted_Staged",
+          "FFlagBuildRigLegMatchRequiresSameSegments_Staged",
+          "FFlagDMCTMetadataIncludeEnrollmentId_Staged",
+          "FFlagFRMUseMemoryTierPolicy_Staged",
+          "FFlagFixD3D11NoCrashTextureCreate_Staged",
+          "FFlagLayeredClothingEditorBlockUncagedClothing_Staged",
+          "FFlagMomentsAvatarPostEmoteName_Staged",
+          "FFlagPeekViewFixFullHeightLayoutRace_Staged",
+          "FFlagPeoplePageAvatarBackground_Staged",
+          "FFlagPropagateOwnerActorCache_Staged",
+          "FFlagRenderShadowLpmScaleSkipUnchanged_Staged",
+          "FFlagRenderShadowResolutionUseMemoryTierPolicy_Staged",
+          "FFlagRenderTextureManagerUseMemoryTierPolicy_Staged",
+          "FFlagReportClientEngineVersion_Staged",
+          "FFlagServerVersionIncludesArchitecture_Staged",
+          "FFlagTTranscoderNewFramework2_Staged",
+          "FIntQuicInitialMaxStreamDataUni_Staged"
+        ],
+        "unchanged": 26940
+      }
+    }
+  },
+  "schemaVersion": 1
+}
