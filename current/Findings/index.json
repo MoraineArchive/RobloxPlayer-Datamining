@@ -711,11 +711,63 @@
             "filter",
             "universe"
           ]
+        },
+        {
+          "after": "rbxassetid://89505726960983",
+          "before": "rbxassetid://116306238329286",
+          "concepts": [
+            "avatar",
+            "abilities"
+          ],
+          "eventPath": "2026/12/10/23-57-04Z_datasets",
+          "evidencePath": "2026/12/10/23-57-04Z_datasets/changes.json",
+          "family": "LiveSettings",
+          "id": "506ef42b6c8d8689d7b7e2afd3f39b24d4e1c3519eaa514abd55c78129937c11",
+          "key": "DFStringRbxAvatarAbilitiesStudioBeta2ContentUri",
+          "kind": "LiveSettings",
+          "observedAt": "2026-12-10T23:57:04.773Z",
+          "operation": "changed",
+          "surface": "LiveSettings",
+          "target": "WindowsPlayer",
+          "tokens": [
+            "abilities",
+            "avatar",
+            "beta2",
+            "content",
+            "rbx",
+            "uri"
+          ]
+        },
+        {
+          "after": "True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10782241858;10768492546;10761698214;10781145414;10781121847;10783333614",
+          "before": "True;10139630272;10770019413;10769634303;10769786660;10769920376;10769888690;10769922255;10769928435;10770723134;10770582633;10769909775;10769924064;10771975609;10774805165;10768492546;10761698214;10781121847;10782241858;10781145414",
+          "concepts": [
+            "avatar",
+            "abilities"
+          ],
+          "eventPath": "2026/12/10/23-57-04Z_datasets",
+          "evidencePath": "2026/12/10/23-57-04Z_datasets/changes.json",
+          "family": "LiveSettings",
+          "id": "bd76df9a3311c8c96c6ddaa0f2a150b19deb0d65309ccefccd26d61b5ea31704",
+          "key": "DFFlagAvatarAbilitiesUseStudioBeta2Asset_UniverseFilter",
+          "kind": "LiveSettings",
+          "observedAt": "2026-12-10T23:57:04.773Z",
+          "operation": "changed",
+          "surface": "LiveSettings",
+          "target": "WindowsPlayer",
+          "tokens": [
+            "abilities",
+            "asset",
+            "avatar",
+            "beta2",
+            "filter",
+            "universe"
+          ]
         }
       ],
       "firstObservedAt": "2026-10-01T01:38:10.321Z",
       "id": "avatar-abilities",
-      "lastObservedAt": "2026-12-09T02:25:56.906Z",
+      "lastObservedAt": "2026-12-10T23:57:04.773Z",
       "lifecycle": [
         {
           "observedAt": "2026-11-05T23:53:07.085Z",
