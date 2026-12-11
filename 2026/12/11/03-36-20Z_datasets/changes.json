@@ -1,0 +1,140 @@
+{
+  "build": {
+    "engineRevision": 1,
+    "guid": "version-70bb79661b974de9",
+    "manifestFiles": 2864,
+    "packages": 22,
+    "version": "0.750.0.7502041"
+  },
+  "datasets": {
+    "LiveSettings": {
+      "current": "bbb5cb4e6d12b7497360e40f07c70476b2554c027813a3c20952bc34032bee5b",
+      "files": {
+        "added": [],
+        "changed": [
+          "current.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 0
+      },
+      "previous": "fd52a078617db1234a81c3533d65c736aae8395cc3ed7752960501fcaf3139e9",
+      "semantic": {
+        "added": [
+          "DFFlagCrashUploadToSentryXboxEnabled",
+          "DFFlagDMRecorderCancelIdleDelayedRecordings",
+          "DFFlagImageBmpFixBitfieldMaskShifts",
+          "DFIntCrashUploadToSentryXboxPercentage",
+          "DFIntXboxUploadCrashToSentryHttpTimeoutMilliSec",
+          "FFlagAddFriendsUseSharedFriendRequestContextInfo",
+          "FFlagAppChatStartChattingSubtitle",
+          "FFlagAssetProviderCdnPollableHttpRequest",
+          "FFlagAssetProviderInsertContextOptionalServerPlaceId",
+          "FFlagAssetProviderSetHandleOnAssetResponse",
+          "FFlagAudioDeviceInputEnableCalling_IXP",
+          "FFlagCrashAttributeEngineContextGuid",
+          "FFlagCreatorParamAmbientOcclusionIntensity",
+          "FFlagDMRecorderDelayInitialReads2",
+          "FFlagEnableSettingsTelemetry",
+          "FFlagEnableSettingsTelemetryPointsBackend",
+          "FFlagExpChatExpressionTrayRecoverFromSendError",
+          "FFlagExpChatFriendsTabFewFriendsUserExposure",
+          "FFlagFixBillboardTextLayoutAfterZeroSize",
+          "FFlagFriendsChatSuggestedUsersXSmallRows",
+          "FFlagFriendsChatUseViewRecyclerConversationList",
+          "FFlagFriendsStoresRealtimeListener",
+          "FFlagSduiComponentListReuseByEntryIndex",
+          "FFlagSentryUtpEnvironmentEnabled",
+          "FFlagShopRobuxTermsDisclosure",
+          "FFlagSimFixSolverConfigShortSteps",
+          "FFlagSlimLoadBalancerAmortizeRebuild",
+          "FFlagSlimLoadBalancerPromoteDemote",
+          "FFlagStudioQMessageBoxDialogManagerMigration",
+          "FFlagUnifyConsoleSettingsPage9",
+          "FFlagUserListClientRowProps",
+          "FFlagUserListXSmallRow",
+          "FStringAXCycloramaFallbackAssetId",
+          "FStringLogReporterSentryDsn",
+          "FStringMomentsFeedMuteIxpLayer"
+        ],
+        "changed": [
+          {
+            "after": "53b3bbf751b9aff2af5fbfbc8d04725bb24b25c9",
+            "before": "ca2eebc0bf1de99d7952dbafbc295735465881bf",
+            "name": "DFStringFlagRepoGitHashDynamicString"
+          },
+          {
+            "after": "2026-12-11T03:08:56.874Z",
+            "before": "2026-12-10T23:54:24.717Z",
+            "name": "DFStringFlipTimeStampDynamicString"
+          },
+          {
+            "after": "True",
+            "before": "False",
+            "name": "FFlagSlimLoadBalancerCommon3"
+          },
+          {
+            "after": "True",
+            "before": "False",
+            "name": "FFlagStudioLocalPlaceArchiveWrite"
+          },
+          {
+            "after": "53b3bbf751b9aff2af5fbfbc8d04725bb24b25c9",
+            "before": "ca2eebc0bf1de99d7952dbafbc295735465881bf",
+            "name": "FStringFlagRepoGitHashFastString"
+          },
+          {
+            "after": "2026-12-11T03:08:56.874Z",
+            "before": "2026-12-10T23:54:24.717Z",
+            "name": "FStringFlipTimeStampFastString"
+          }
+        ],
+        "removed": [
+          "DFFlagImageBmpFixBitfieldMaskShifts_Staged",
+          "FFlagAddFriendsUseSharedFriendRequestContextInfo_Staged",
+          "FFlagAppChatStartChattingSubtitle_Staged",
+          "FFlagAssetProviderInsertContextOptionalServerPlaceId_Staged",
+          "FFlagAssetProviderSetHandleOnAssetResponse_Staged",
+          "FFlagCreatorParamAmbientOcclusionIntensity_Staged",
+          "FFlagEnableSettingsTelemetryPointsBackend_Staged",
+          "FFlagEnableSettingsTelemetry_Staged",
+          "FFlagExpChatExpressionTrayRecoverFromSendError_Staged",
+          "FFlagExpChatFriendsTabFewFriendsUserExposure_Staged",
+          "FFlagFixBillboardTextLayoutAfterZeroSize_Staged",
+          "FFlagFriendsChatSuggestedUsersXSmallRows_Staged",
+          "FFlagFriendsChatUseViewRecyclerConversationList_Staged",
+          "FFlagFriendsStoresRealtimeListener_Staged",
+          "FFlagSimFixSolverConfigShortSteps_Staged",
+          "FFlagSlimLoadBalancerAmortizeRebuild_Staged",
+          "FFlagSlimLoadBalancerPromoteDemote_Staged",
+          "FFlagStudioLocalPlaceArchiveWrite_Staged",
+          "FFlagStudioQMessageBoxDialogManagerMigration_Staged",
+          "FFlagUnifyConsoleSettingsPage9_Staged",
+          "FFlagUserListClientRowProps_Staged",
+          "FFlagUserListXSmallRow_Staged",
+          "FStringAXCycloramaFallbackAssetId_Staged",
+          "FStringMomentsFeedMuteIxpLayer_Staged"
+        ],
+        "unchanged": 27095
+      }
+    },
+    "Web": {
+      "current": "a38c1332091591ff700ce1265b374f2b69b174d43159cadc6581abd6b9accbc2",
+      "files": {
+        "added": [],
+        "changed": [
+          "assets.json",
+          "js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Authentication.SignUp.js",
+          "js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.AccountSettings.js",
+          "js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.AccountSettings.js",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 219
+      },
+      "previous": "4e53d2b79de1578a38fcca9d4c28f1fa1d65eb5b768f4c5caf345f213aed599e",
+      "semantic": null
+    }
+  },
+  "schemaVersion": 1
+}
