@@ -1,0 +1,162 @@
+{
+  "build": {
+    "engineRevision": 1,
+    "guid": "version-70bb79661b974de9",
+    "manifestFiles": 2864,
+    "packages": 22,
+    "version": "0.750.0.7502041"
+  },
+  "datasets": {
+    "FastVariables": {
+      "current": "b1c3d33053fa60fedbcab837ddf4d4fa5e123dc9a3d8f07ef3d30086a9bb50ec",
+      "files": {
+        "added": [],
+        "changed": [
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 3
+      },
+      "previous": "113d954780b6108058b7b9d6ebb5ac3cc78a88d76ab27fdd794e76f853387456",
+      "semantic": {
+        "variables": {
+          "added": [],
+          "changed": [],
+          "removed": [],
+          "unchanged": 31
+        }
+      }
+    },
+    "InExperience": {
+      "current": "656c51281587b03deb3b465b72267150b6bf9b6c18dcbac9690bc7fcae1f0f32",
+      "files": {
+        "added": [],
+        "changed": [
+          "instances.json",
+          "latest-asset.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 10
+      },
+      "previous": "5c7612c320bd003839b5cf6fff817e10f2906d8c4f9418e9666ea39802d0e19d",
+      "semantic": {
+        "localizations": [],
+        "sources": {
+          "added": [],
+          "changed": [],
+          "removed": [],
+          "unchanged": 0
+        }
+      }
+    },
+    "LiveSettings": {
+      "current": "222360d6286de702886dabce00836af93f8234f5c544f964186fef87982705d4",
+      "files": {
+        "added": [],
+        "changed": [
+          "current.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 0
+      },
+      "previous": "61a87da8aec77cbd3eb178262820f049b3c9b1a2cb21520971c9e85c7681a4fa",
+      "semantic": {
+        "added": [
+          "FFlagAbuseReportListTabsV6",
+          "FFlagAutomaticReverbWarmStart",
+          "FFlagEnableCdnRetry",
+          "FFlagGameItemDetailsBuyGamePassVoteMessage",
+          "FFlagGameItemDetailsHideErrorSnackbarIcon",
+          "FFlagLuaAppInterstitialAdBadgeAfterFonts",
+          "FFlagLuaAppInterstitialAdEndCard2Dev",
+          "FFlagLuaAppInterstitialAdMeasurementSentCounter",
+          "FFlagLuaAppInterstitialAdPlayerR2Dev",
+          "FFlagLuaAppInterstitialAdPlusUpsellDev",
+          "FFlagLuaAppInterstitialAdPlusUpsellForAll"
+        ],
+        "changed": [
+          {
+            "after": "69ae1ce14835c88c8c2cacc51add16c1102d18ee",
+            "before": "3c4df7b5bb735e20cc85cca5c7a5777d25eff920",
+            "name": "DFStringFlagRepoGitHashDynamicString"
+          },
+          {
+            "after": "2026-12-12T06:45:08.341Z",
+            "before": "2026-12-11T21:28:26.737Z",
+            "name": "DFStringFlipTimeStampDynamicString"
+          },
+          {
+            "after": "False",
+            "before": "True",
+            "name": "FFlagSimAeroCancelOnWorldTeardown"
+          },
+          {
+            "after": "69ae1ce14835c88c8c2cacc51add16c1102d18ee",
+            "before": "3c4df7b5bb735e20cc85cca5c7a5777d25eff920",
+            "name": "FStringFlagRepoGitHashFastString"
+          },
+          {
+            "after": "2026-12-12T06:45:08.341Z",
+            "before": "2026-12-11T21:28:26.737Z",
+            "name": "FStringFlipTimeStampFastString"
+          }
+        ],
+        "removed": [
+          "FFlagAutomaticReverbWarmStart_Staged",
+          "FFlagEnableCdnRetry_Staged",
+          "FFlagGameItemDetailsBuyGamePassVoteMessage_Staged",
+          "FFlagGameItemDetailsHideErrorSnackbarIcon_Staged"
+        ],
+        "unchanged": 27173
+      }
+    },
+    "UniversalApp": {
+      "current": "21be453509fc4ab63bb47561668cde81ff908915c4cdcd04345440b079ee7e6f",
+      "files": {
+        "added": [],
+        "changed": [
+          "instances.json",
+          "latest-asset.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 8
+      },
+      "previous": "e5ad0aef1ff28c09910fba1567488a82af1ed7f7c8b366c95a3c151713a7734a",
+      "semantic": {
+        "localizations": [],
+        "sources": {
+          "added": [],
+          "changed": [],
+          "removed": [],
+          "unchanged": 0
+        }
+      }
+    },
+    "Web": {
+      "current": "2600b480eeb84da9805f2b570cd518c00a2aa643c31520a7eb0fbda4a906f492",
+      "files": {
+        "added": [],
+        "changed": [
+          "assets.json",
+          "js.rbxcdn.com/page-0/Builder.js",
+          "js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.AccountSettings.js",
+          "js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.VerificationUpsell.js",
+          "js.rbxcdn.com/page-0/GameLaunch.js",
+          "js.rbxcdn.com/page-1/Builder.js",
+          "js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.AccountSettings.js",
+          "js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.VerificationUpsell.js",
+          "js.rbxcdn.com/page-1/GameLaunch.js",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 214
+      },
+      "previous": "acc631d4285572f54fc0a599eee86e2ebd451403f348b4dd3282dc7623f8cd40",
+      "semantic": null
+    }
+  },
+  "schemaVersion": 1
+}

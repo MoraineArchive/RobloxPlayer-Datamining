@@ -2,9 +2,9 @@
   "observationMode": "live",
   "provenance": [
     {
-      "bytes": 1582345,
+      "bytes": 1582332,
       "reference": "https://raw.githubusercontent.com/MaximumADHD/Roblox-FFlag-Tracker/main/README.md",
-      "sha256": "afdce8b87c4c5b831106a9a44fed075ab5d7c81f683a1285365eb0dcb17a142b",
+      "sha256": "ea44361ad9926a8a1193449831f4c17d4a4d46e6573d598ee013116c2d1443e6",
       "sourceType": "official",
       "sourceUrl": "https://clientsettings.roblox.com/v2/settings/application/PCDesktopClient"
     }
@@ -14,7 +14,7 @@
     "application": "PCDesktopClient",
     "engineRevision": 1,
     "note": "Current public remotely served values, observed independently of executable version.",
-    "settings": 27182
+    "settings": 27189
   },
   "target": "WindowsPlayer"
 }
