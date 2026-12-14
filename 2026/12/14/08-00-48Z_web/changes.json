@@ -1,0 +1,27 @@
+{
+  "build": {
+    "engineRevision": 1,
+    "guid": "version-70bb79661b974de9",
+    "manifestFiles": 2864,
+    "packages": 22,
+    "version": "0.750.0.7502041"
+  },
+  "datasets": {
+    "Web": {
+      "current": "0b208b72b42a3eb66146b88458dd70ab1e268ff17768e0f0c3f67b80570d0c48",
+      "files": {
+        "added": [],
+        "changed": [
+          "assets.json",
+          "js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Purchasing.RedeemGameCard.js",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 221
+      },
+      "previous": "2600b480eeb84da9805f2b570cd518c00a2aa643c31520a7eb0fbda4a906f492",
+      "semantic": null
+    }
+  },
+  "schemaVersion": 1
+}

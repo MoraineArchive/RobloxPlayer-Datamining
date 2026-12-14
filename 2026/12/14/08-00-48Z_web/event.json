@@ -1,0 +1,23 @@
+{
+  "archivePath": "2026/12/14/08-00-48Z_web",
+  "commit": {
+    "body": "Web files          +0 ~2 -0",
+    "subject": "14 December 2026 - Web update"
+  },
+  "findings": {
+    "new": 0,
+    "updated": 0
+  },
+  "guid": "version-70bb79661b974de9",
+  "id": "0ed072c1874cf101beba54a1aa0768ee045cdd30d4a016303f48f7b60056e1fe",
+  "observedAt": "2026-12-14T08:00:48.276Z",
+  "product": "Player",
+  "schemaVersion": 1,
+  "surfaces": [
+    "Web"
+  ],
+  "target": "WindowsPlayer",
+  "type": "web.changed",
+  "upstreamChange": true,
+  "version": "0.750.0.7502041"
+}
