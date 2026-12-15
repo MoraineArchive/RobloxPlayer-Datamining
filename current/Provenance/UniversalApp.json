@@ -1,20 +1,19 @@
 {
   "hashes": {
-    "PatchRoot/CoreScripts/Assets.txt": "14acd80250bc8268a194f0535463c4d72bf036805649018a18d49cc3a9009ae2",
+    "PatchRoot/CoreScripts/Assets.txt": "e8e30c6ba859bb145d5564bd6bb9b00c3ede5f727e4f0717ccd00b6738b25c00",
     "PatchRoot/DataModelInstances/CorePackages/Packages/_Index/Resources/Resources/.luaurc.txt": "f0b3dd3cd533e9cd2446ba7555c1e66335d853c322625a0de96bf366f368ab05",
     "PatchRoot/DataModelInstances/CorePackages/Packages/_Index/Signals/Signals/.luaurc.txt": "f0b3dd3cd533e9cd2446ba7555c1e66335d853c322625a0de96bf366f368ab05",
     "PatchRoot/DataModelInstances/CorePackages/Packages/_Index/SignalsExperimental/SignalsExperimental/.luaurc.txt": "f0b3dd3cd533e9cd2446ba7555c1e66335d853c322625a0de96bf366f368ab05",
-    "PatchRoot/DataModelInstances/CorePackages/Packages/_Index/SignalsFlags/SignalsFlags/.luaurc.txt": "f0b3dd3cd533e9cd2446ba7555c1e66335d853c322625a0de96bf366f368ab05",
     "PatchRoot/DataModelInstances/CorePackages/Packages/_Index/SignalsReact/SignalsReact/.luaurc.txt": "f0b3dd3cd533e9cd2446ba7555c1e66335d853c322625a0de96bf366f368ab05",
     "PatchRoot/DataModelInstances/CorePackages/Packages/_Index/SignalsScheduler/SignalsScheduler/.luaurc.txt": "f0b3dd3cd533e9cd2446ba7555c1e66335d853c322625a0de96bf366f368ab05",
-    "instances.json": "f039366d648385731f1e658d662e752e685974deac295d9a1aa18d039dcdf19d",
-    "latest-asset.json": "2caa0898bc9621faf7bcbe5577380d3f7d5026a1d3c93996b18c3e6e4e6da5b6",
-    "metadata.json": "ae3adad4d50a39c39099ca7b10baedab0ceb89bd9a08494aef2aaf3e5815cc02",
+    "instances.json": "57163589e98879fc1d7b48ff1ce7e13c6ed696758311b39ca52c6395d94a4758",
+    "latest-asset.json": "0d00ed34cbcd26498c61b51b2ccd49ba7ac986bdbe57c9003556034b9fa2122e",
+    "metadata.json": "26324164a1cab4f64ee3662475a90e3b9c61a410a254c324a51a00ed8af9fd18",
     "ota-config.json": "ebd8e4a2a4225362a7749b00d813e90d8d874926016251fb41962b6d4733702e"
   },
-  "id": "7c78519e9ad54eb045a8e7f9f001506583897b359a0352c525dbff008cb8b4e6",
+  "id": "e5a25b3bc2b8e4bbfc8b78ce764332140ddf66fb865702142f4875d0e421c313",
   "observationMode": "live",
-  "observedAt": "2026-12-14T22:14:31.329Z",
+  "observedAt": "2026-12-15T05:18:26.660Z",
   "provenance": [
     {
       "bytes": 42908,
@@ -24,24 +23,24 @@
       "sourceUrl": "https://clientsettingscdn.roblox.com/v2/ota-version/WindowsPlayer?version=0.750.0.7502041&tag=Release&name=app-patch-universal-app"
     },
     {
-      "bytes": 17238378,
+      "bytes": 17077316,
       "derivedFrom": "UniversalApp.rbxm",
-      "sha256": "b8eabb1e5ba1e0d344b809fe53bf428e683a5ae04bdf5c421cddf31e9bae4f13",
+      "sha256": "d7ca253101444d3839567347b7b7ba2a5a908b44d4222d8e944ae5da96a788cd",
       "sourceType": "derived-official",
-      "sourceUrl": "https://assetdelivery.roblox.com/v1/asset/?id=118593852151835&version=19511"
+      "sourceUrl": "https://assetdelivery.roblox.com/v1/asset/?id=118593852151835&version=19565"
     }
   ],
-  "sequence": 205,
+  "sequence": 206,
   "status": "partial",
   "summary": {
     "assetId": "118593852151835",
-    "assetVersion": "19511",
+    "assetVersion": "19565",
     "configuredAssetVersion": "19054",
     "engineRevision": 1,
-    "instances": 5431,
+    "instances": 5487,
     "localizationFiles": 0,
     "sources": 0,
-    "unreadableScripts": 4786
+    "unreadableScripts": 4831
   },
   "surface": "UniversalApp",
   "target": "WindowsPlayer"
