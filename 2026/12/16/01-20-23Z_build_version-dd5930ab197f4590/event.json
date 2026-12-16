@@ -1,0 +1,28 @@
+{
+  "archivePath": "2026/12/16/01-20-23Z_build_version-dd5930ab197f4590",
+  "commit": {
+    "body": "Build files        +0 ~3 -0\nLuaPackages files  +2 ~10 -0\nNative files       +0 ~8 -0\nFastVariables files +0 ~2 -0\nLiveSettings files +0 ~1 -0\nWeb files          +0 ~28 -0\nPackages           +0 ~11 -0\nFiles              +1 ~19 -1\nLuaPackages sources +0 ~0 -0\nFastVariables      +0 ~30 -1\nLiveSettings       +165 ~24 -4",
+    "subject": "16 December 2026 - Build 0.751.0.7511591 (version-dd5930ab197f4590)"
+  },
+  "findings": {
+    "new": 0,
+    "updated": 1
+  },
+  "guid": "version-dd5930ab197f4590",
+  "id": "fce3a5222116217f53d0bb45f811bb9c1305c4e387c1e2354fab03f57a5f8a18",
+  "observedAt": "2026-12-16T01:20:23.314Z",
+  "product": "Player",
+  "schemaVersion": 1,
+  "surfaces": [
+    "Build",
+    "LuaPackages",
+    "Native",
+    "FastVariables",
+    "LiveSettings",
+    "Web"
+  ],
+  "target": "WindowsPlayer",
+  "type": "build.changed",
+  "upstreamChange": true,
+  "version": "0.751.0.7511591"
+}

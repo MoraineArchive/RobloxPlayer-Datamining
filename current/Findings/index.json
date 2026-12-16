@@ -763,11 +763,37 @@
             "filter",
             "universe"
           ]
+        },
+        {
+          "after": "rbxassetid://132792145179191",
+          "before": "rbxassetid://89505726960983",
+          "concepts": [
+            "avatar",
+            "abilities"
+          ],
+          "eventPath": "2026/12/16/01-20-23Z_build_version-dd5930ab197f4590",
+          "evidencePath": "2026/12/16/01-20-23Z_build_version-dd5930ab197f4590/changes.json",
+          "family": "LiveSettings",
+          "id": "3806f94a91fbd9baa93a95311b5c319fb4202e3aeb7f74f43ebc4b3d327b2c66",
+          "key": "DFStringRbxAvatarAbilitiesStudioBeta2ContentUri",
+          "kind": "LiveSettings",
+          "observedAt": "2026-12-16T01:20:23.314Z",
+          "operation": "changed",
+          "surface": "LiveSettings",
+          "target": "WindowsPlayer",
+          "tokens": [
+            "abilities",
+            "avatar",
+            "beta2",
+            "content",
+            "rbx",
+            "uri"
+          ]
         }
       ],
       "firstObservedAt": "2026-10-01T01:38:10.321Z",
       "id": "avatar-abilities",
-      "lastObservedAt": "2026-12-10T23:57:04.773Z",
+      "lastObservedAt": "2026-12-16T01:20:23.314Z",
       "lifecycle": [
         {
           "observedAt": "2026-11-05T23:53:07.085Z",
