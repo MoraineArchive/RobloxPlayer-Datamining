@@ -1,0 +1,147 @@
+{
+  "build": {
+    "engineRevision": 1,
+    "guid": "version-dd5930ab197f4590",
+    "manifestFiles": 2864,
+    "packages": 22,
+    "version": "0.751.0.7511591"
+  },
+  "datasets": {
+    "LiveSettings": {
+      "current": "a839a4520ca8a01413279b5ae66fd643ad02ede82130af2b7d61523f159a1245",
+      "files": {
+        "added": [],
+        "changed": [
+          "current.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 0
+      },
+      "previous": "ad7490ef8230dd09678ffab788d6284bc0fa87a81bfdd5e0cf1339a85cbe4222",
+      "semantic": {
+        "added": [
+          "DFFlagCli246211",
+          "DFFlagCli246211b",
+          "DFFlagDMCTComputeTeardownGateLogOnly_Staged",
+          "DFFlagMaskTeleportEventIdTo53Bits_Staged",
+          "DFFlagRbxTransportAllowTokenlessConnection_Staged",
+          "DFFlagRbxTransportConnectionMigrationTelemetry",
+          "DFFlagSerializationServiceValueForAllScripts",
+          "DFFlagThumbnailTextureCoverCrop_Staged",
+          "DFFlagUIStrokeClampTransparency",
+          "DFIntCSGPublishRolloutPlacePerMillion_Staged",
+          "DFIntDMCTSessionCostSummaryHundredthsPercent_Staged",
+          "DFIntDMCTTeardownDetailTelemetryHundredthsPercent_Staged",
+          "DFIntPerformanceControlBinaryThrottleMaxSampleDtMs_Staged",
+          "DFIntPerformanceControlBinaryThrottleMaxSampleRatioHundredths_Staged",
+          "DFIntPerformanceControlBinaryThrottleStartupGraceSeconds_Staged",
+          "DFIntRbxTransportConnectionMigrationTelemetryThrottleHundredthsPercent",
+          "DFIntVoiceCallRtcStatsHundredthsPercentage_IXP",
+          "DFIntVoiceCallRtcStatsIntervalMs_IXP",
+          "FFlagAbuseReportLinkIconNonBreakingSpace_Staged",
+          "FFlagAcousticSimulationSafeWorkQueue_Staged",
+          "FFlagBuildExperienceFTUXChipSendGuidance_Staged",
+          "FFlagDMCTComputeTeardownGate_Staged",
+          "FFlagDMCTCostTelemetry2_Staged",
+          "FFlagDMCTTeardownFpsTelemetry_Staged",
+          "FFlagDMCTTeardownOutcomeReporting_Staged",
+          "FFlagDMCTTelemetryDataModelKind_Staged",
+          "FFlagDMCTTelemetryFpsCap_Staged",
+          "FFlagFoundationBadgeOverMediaAdaptive_Staged",
+          "FFlagLuaAppCheckboxFeedbackFormTextBoxSpacing_Staged",
+          "FFlagLuaAppNotInterestedFeedbackShuffleOptions_Staged",
+          "FFlagLuauBufferVectorFastcalls_Staged",
+          "FFlagLuauCodegenBufferMergeStrict_Staged",
+          "FFlagLuauCodegenDseResultTags_Staged",
+          "FFlagLuauCodegenDseStackRange_Staged",
+          "FFlagLuauCodegenFastcallArgumentLiveness_Staged",
+          "FFlagLuauCodegenNamecallCheckCounts_Staged",
+          "FFlagLuauCodegenNoCondFallbacks_Staged",
+          "FFlagLuauCodegenNoStringLenSink_Staged",
+          "FFlagLuauCodegenSkipShareForCoverage_Staged",
+          "FFlagLuauCodegenTruthyRestore_Staged",
+          "FFlagLuauCodegenTypeofVersionTracking_Staged",
+          "FFlagLuauCodegenUseLinkedReg_Staged",
+          "FFlagLuauCodegenVmRegEffects_Staged",
+          "FFlagLuauCompileTableFoldConditionLocals_Staged",
+          "FFlagMomentsPreloadVideoPlayerInstance_Staged",
+          "FFlagPerformanceControlBinaryThrottleEnabled_Staged",
+          "FFlagPluginErrorReportingIgnoreListedErrorsWithEmptyStack_Staged",
+          "FFlagRbxTransportSessionMigrationMetrics_Staged",
+          "FFlagRenameHelpToControls_Staged",
+          "FFlagSduiOptionSelectorRowSkipLoadingImpressions_Staged",
+          "FFlagSoundMemoryDataSumDuplicates_Staged",
+          "FFlagSpotlightAndTakeoverAppDeeplinksEnabled2_Staged",
+          "FFlagStudioPlayServerScreenshotCapture_Staged",
+          "FFlagVideoPlayerPreloadAsync_Staged",
+          "FFlagVoiceCallingWebRTCEventTelemetry_IXP",
+          "FIntAppChatMessageListV2OverscanRows_Staged",
+          "FStringCloudClientPopAllowlist_Staged",
+          "FStringPerformanceControlBinaryThrottleTunables_Staged"
+        ],
+        "changed": [
+          {
+            "after": "True;6241394935;4666414595;4504561701;7339682753;1511883870;10767621216;10771928551",
+            "before": "True;6241394935",
+            "name": "DFFlagDataStoreGetAsyncSendUseCacheHeader2_UniverseFilter"
+          },
+          {
+            "after": "200",
+            "before": "60",
+            "name": "DFIntCreateAssetAsyncStudioRateLimit"
+          },
+          {
+            "after": "AIDiffRequestSizeStat,Android-AppStartup-Launch-To-Home-Time,AntiBot-BotCountV1,AutocompleteACSuggestAccuracyRate,AutocompleteFragmentACSuccessfulRate,AutocompleteKeyPressToACMenuActivate,AutocompleteKeyPressToACMenuActivateControl,AutocompleteKeyPressToACMenuActivateTreatment,AutocompleteKeyPressToACMenuUpdate,AutocompleteKeyPressToACMenuUpdateControl,AutocompleteKeyPressToACMenuUpdateTreatment,AutocompleteTotalRequestBetweenActivateToAccept,BTLayer_Memory,BTLayer_ResponseTime_Failure,BTLayer_ResponseTime_Success,ClientAvgFrm_Android,ClientAvgFrm_Durango,ClientAvgFrm_OSX,ClientAvgFrm_PlayStation,ClientAvgFrm_Win32,ClientAvgFrm_iOS,ClientDataPing,ClientFPS,ClientFPS_Android,ClientFPS_Durango,ClientFPS_OSX,ClientFPS_PlayStation,ClientFPS_Win32,ClientFPS_iOS,ClientMechanismsAddedDuringGameplay,ClientMechanismsRemovedDuringGameplay,ClientPercentAssembliesAwake,ClientPercentAssembliesSleepChecking,ClientPercentAssembliesSleeping,ClientPhysicsEnvSpeed,ClientPhysicsFPS,ClientPing,ClientRenderPresent_Android,ClientRenderPresent_Durango,ClientRenderPresent_OSX,ClientRenderPresent_PlayStation,ClientRenderPresent_Win32,ClientRenderPresent_iOS,ClientUnthrottledWorldStepFrac_Android,ClientUnthrottledWorldStepFrac_iOS,DynamicVariableReloadSuccess-GoogleAndroidApp,HTTPAccumulatedBytes-Win32,HTTPAccumulatedNonCachedBytes-Win32,Luau.GC.Linux.CoreScript.10MB.AssistFrameTimeMs,Luau.GC.Linux.CoreScript.10MB.FrameTimeMs",
+            "before": "AIDiffRequestSizeStat,Android-AppStartup-Launch-To-Home-Time,AntiBot-BotCountV1,AutocompleteACSuggestAccuracyRate,AutocompleteFragmentACSuccessfulRate,AutocompleteKeyPressToACMenuActivate,AutocompleteKeyPressToACMenuActivateControl,AutocompleteKeyPressToACMenuActivateTreatment,AutocompleteKeyPressToACMenuUpdate,AutocompleteKeyPressToACMenuUpdateControl,AutocompleteKeyPressToACMenuUpdateTreatment,AutocompleteTotalRequestBetweenActivateToAccept,BTLayer_Memory,BTLayer_ResponseTime_Failure,BTLayer_ResponseTime_Success,ClientAvgFrm_Android,ClientAvgFrm_Durango,ClientAvgFrm_OSX,ClientAvgFrm_PlayStation,ClientAvgFrm_Win32,ClientAvgFrm_iOS,ClientDataPing,ClientFPS,ClientFPS_Android,ClientFPS_Durango,ClientFPS_OSX,ClientFPS_PlayStation,ClientFPS_Win32,ClientFPS_iOS,ClientMechanismsAddedDuringGameplay,ClientMechanismsRemovedDuringGameplay,ClientPercentAssembliesAwake,ClientPercentAssembliesSleepChecking,ClientPercentAssembliesSleeping,ClientPhysicsEnvSpeed,ClientPhysicsFPS,ClientPing,ClientRenderPresent_Android,ClientRenderPresent_Durango,ClientRenderPresent_OSX,ClientRenderPresent_PlayStation,ClientRenderPresent_Win32,ClientRenderPresent_iOS,ClientUnthrottledWorldStepFrac_Android,ClientUnthrottledWorldStepFrac_iOS",
+            "name": "DFStringDeprecateLegacyTelemetryStatsDenyListAM"
+          },
+          {
+            "after": "NetworkServer_DataPing_Country_Unknown,NetworkServer_DataRakPingDiff_PlayerTier_0,NetworkServer_MTU,NetworkServer_MTU_Country_Unknown,NetworkServer_MTU_PlayerTier_0,NetworkServer_RakNetIgnoredPercent,NetworkServer_RakNetIgnoredPercent_PlayerTier_0,NetworkServer_RakNetResendMsgLen,NetworkServer_RakNetResendMsgLen_PlayerTier_0,NetworkServer_RakNetResentPercent,NetworkServer_RakNetResentPercent_PlayerTier_0,NetworkServer_UDataRakPingDiff,NetworkServer_UDataRakPingDiff_PlayerTier_0,NetworkServer_UnreliableDataPing_PlayerTier_0,NetworkServer_allQueueLength_PlayerTier_0,NetworkServer_allQueuesLeftoverLength_PlayerTier_0,NetworkServer_avgPacketWaitInDeserializeQueueMs_PlayerTier_0,NetworkServer_avgPacketWaitInProcessQueueMs_PlayerTier_0,NetworkServer_highPriorityPendingItemsQueueLength,NetworkServer_highPriorityPendingItemsQueueLength_PlayerTier_0,NetworkServer_instantPhysicsReplicationRatio_PlayerTier_0,RCC_Soap_GetAllJobsEx,RCC_Soap_GetStatus,RCC_Soap_GetStatus_25774,RCC_Soap_GetStatus_25817,RCC_Soap_GetStatus_455,ServerSimulationToFBAvgLatency_Ms,ServerSimulationToFBAvgLatency_Ms_PlayerTier_0,TrackPlayerTextScraping_QueueExceededCount,UserProfilesRequestSuccessAfterRetry",
+            "before": "UserProfilesRequestSuccessAfterRetry",
+            "name": "DFStringDeprecateLegacyTelemetryStatsDenyListNZ"
+          },
+          {
+            "after": "1a5ae65b5bba0c4f01436d92f2503827661d6a5f",
+            "before": "ab5d95e8e5e120b7cd35e45cd5faec66c141126e",
+            "name": "DFStringFlagRepoGitHashDynamicString"
+          },
+          {
+            "after": "2026-12-16T18:48:32.262Z",
+            "before": "2026-12-16T09:02:37.834Z",
+            "name": "DFStringFlipTimeStampDynamicString"
+          },
+          {
+            "after": "1a5ae65b5bba0c4f01436d92f2503827661d6a5f",
+            "before": "ab5d95e8e5e120b7cd35e45cd5faec66c141126e",
+            "name": "FStringFlagRepoGitHashFastString"
+          },
+          {
+            "after": "2026-12-16T18:48:32.262Z",
+            "before": "2026-12-16T09:02:37.834Z",
+            "name": "FStringFlipTimeStampFastString"
+          }
+        ],
+        "removed": [],
+        "unchanged": 27468
+      }
+    },
+    "Web": {
+      "current": "24a64ccf46c159c613e8e66ff697b820b50d0fe96b0ba55abb4083bd57214e63",
+      "files": {
+        "added": [],
+        "changed": [
+          "assets.json",
+          "js.rbxcdn.com/page-0/Sentry.js",
+          "js.rbxcdn.com/page-1/Sentry.js",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 220
+      },
+      "previous": "c3eb4633e5c2be5a7713eaa16de1302db353f0e2cba300363642c4b911410b63",
+      "semantic": null
+    }
+  },
+  "schemaVersion": 1
+}
