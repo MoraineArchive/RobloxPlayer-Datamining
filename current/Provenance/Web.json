@@ -1,6 +1,6 @@
 {
   "hashes": {
-    "assets.json": "d4f9c66f442458a8d7cf9ee6c19ef160f6bf64f91e5f36b3a4bf5abd5d22752f",
+    "assets.json": "e9b79f0b1ad5b48af0c45d67178eaa783589d38574ad4d74463a34b2f710be4f",
     "js.rbxcdn.com/page-0/AccessManagementUpsell.js": "7a2795cd4a6595d6cdf824a5ec6518b89b887fdd09bab1186d84e315628e35e7",
     "js.rbxcdn.com/page-0/AccessManagementUpsellV2.js": "69095220c2c8660fdc0096e366f9ee6f400a7f28750ced63ccab546a5c97ddf9",
     "js.rbxcdn.com/page-0/AccountSwitcher.js": "9108e2f048f2a797438baf9399532adfe9b724738a2a0935d997c32ac8e5bd26",
@@ -105,7 +105,7 @@
     "js.rbxcdn.com/page-0/intl-polyfill.js": "a7dd794c75f85587f4ffbdf22698a934ea068cb1263d0585b38a6dd13a447eb9",
     "js.rbxcdn.com/page-0/leanbase.js": "f55ce107e3a2191086561efffccb8fa0b61d44f45ae677fab7de06e6ab6604e4",
     "js.rbxcdn.com/page-0/page.js": "84de2e282b246fba5df56719a89c706a053b0d437699a00320994912578b5b15",
-    "js.rbxcdn.com/page-0/pageEnd.js": "4485b9bd6e8430ad9cab409464a21434c8505deef04087bcfaffaafe3fca6fce",
+    "js.rbxcdn.com/page-0/pageEnd.js": "7e3ce48e0f954d74f632db9e1c474ea16f31cd2b9b0df034d242a8ad76b6167d",
     "js.rbxcdn.com/page-1/AccessManagementUpsell.js": "7a2795cd4a6595d6cdf824a5ec6518b89b887fdd09bab1186d84e315628e35e7",
     "js.rbxcdn.com/page-1/AccessManagementUpsellV2.js": "69095220c2c8660fdc0096e366f9ee6f400a7f28750ced63ccab546a5c97ddf9",
     "js.rbxcdn.com/page-1/AccountSwitcher.js": "9108e2f048f2a797438baf9399532adfe9b724738a2a0935d997c32ac8e5bd26",
@@ -218,16 +218,16 @@
     "js.rbxcdn.com/page-1/intl-polyfill.js": "a7dd794c75f85587f4ffbdf22698a934ea068cb1263d0585b38a6dd13a447eb9",
     "js.rbxcdn.com/page-1/leanbase.js": "968a20eab1449bae7485d20d20a614f2a33b0515f27f143792b10cf4d700711e",
     "js.rbxcdn.com/page-1/page.js": "432095ee2a25a586d05e62c1917b10003e21c76a094c065faf79ba5259461c1c",
-    "js.rbxcdn.com/page-1/pageEnd.js": "1adc43640fe568f7ffd29fc073d1a2fa07b5dcb40ef43b92e7453e5b7003d97b",
-    "metadata.json": "5b9a680cc918aaaa98f5ecae8c0c2a3b96bd3459b8acc65176ab03effc0123dd",
+    "js.rbxcdn.com/page-1/pageEnd.js": "0d5d0f91a3f5c1b85d6e2c84e85b7691161cdcb04149331825e27cfe0e9e8f98",
+    "metadata.json": "e7b6f8f87e73448ae4a856241839e645f29b0c1547d5586224a14af24de70c2b",
     "roblox.com/page-0/script-007.js": "a406bd97fed4ceb8954133f97a6d5c225b2f673606c5d439de4a910c83b4ecad",
     "roblox.com/page-1/script-007.js": "a406bd97fed4ceb8954133f97a6d5c225b2f673606c5d439de4a910c83b4ecad",
     "www.roblox.com/page-0/script-000.js": "f5641e111fbcbc519c8b140eed0015e4e6d0346d9a1b6e57959e3268de21653c",
     "www.roblox.com/page-1/script-000.js": "f5641e111fbcbc519c8b140eed0015e4e6d0346d9a1b6e57959e3268de21653c"
   },
-  "id": "ad1a5988533d38466b86ca0d98155e10a338b3baced0d3727eed138dded0c154",
+  "id": "c3eb4633e5c2be5a7713eaa16de1302db353f0e2cba300363642c4b911410b63",
   "observationMode": "live",
-  "observedAt": "2026-12-16T01:20:23.314Z",
+  "observedAt": "2026-12-16T07:57:30.732Z",
   "provenance": [
     {
       "bytes": 14007,
@@ -584,12 +584,6 @@
       "sourceUrl": "https://js.rbxcdn.com/401ff9abba9fe7c2e6fe19224003bc6ed6e1f6af7a5dd439001ce65cb0674795.js"
     },
     {
-      "bytes": 222791,
-      "sha256": "1adc43640fe568f7ffd29fc073d1a2fa07b5dcb40ef43b92e7453e5b7003d97b",
-      "sourceType": "official",
-      "sourceUrl": "https://js.rbxcdn.com/412d6c21c8b2165b99ada3935b4edfe9.js"
-    },
-    {
       "bytes": 1545,
       "sha256": "7b31476c52c38dcc430cfd884a547f8f96b0629fcf8d2144a3cd3fed1996cdd3",
       "sourceType": "official",
@@ -648,6 +642,12 @@
       "sha256": "16e270c694d63452ceab6e36e48781a1d8ad5a049c3a81ca2e4c8747c38e3474",
       "sourceType": "official",
       "sourceUrl": "https://js.rbxcdn.com/4bae454bf5dab3028073fea1e91b6f19.js"
+    },
+    {
+      "bytes": 222789,
+      "sha256": "0d5d0f91a3f5c1b85d6e2c84e85b7691161cdcb04149331825e27cfe0e9e8f98",
+      "sourceType": "official",
+      "sourceUrl": "https://js.rbxcdn.com/4c865391a5f73a24b586f3f21d97e566.js"
     },
     {
       "bytes": 5554,
@@ -882,6 +882,12 @@
       "sha256": "07c8f5eab3ded2ba45d8c5e8914e42fb196c90e45d68efcd2db8b5cb58d27756",
       "sourceType": "official",
       "sourceUrl": "https://js.rbxcdn.com/730fcbf0eba6dd82de9b0029e157627f023e6f448059c5b4c6a4f356222b3ac0.js"
+    },
+    {
+      "bytes": 212832,
+      "sha256": "7e3ce48e0f954d74f632db9e1c474ea16f31cd2b9b0df034d242a8ad76b6167d",
+      "sourceType": "official",
+      "sourceUrl": "https://js.rbxcdn.com/75fdd9cfab3b5b811f371cb3d0eb45cb.js"
     },
     {
       "bytes": 982,
@@ -1232,12 +1238,6 @@
       "sourceUrl": "https://js.rbxcdn.com/b9796ea7983f6d73db40cdbbb06c1b6e2011c9958e67ecd9e4e02ba266800954.js"
     },
     {
-      "bytes": 212834,
-      "sha256": "4485b9bd6e8430ad9cab409464a21434c8505deef04087bcfaffaafe3fca6fce",
-      "sourceType": "official",
-      "sourceUrl": "https://js.rbxcdn.com/c01611a455c92f5eae99d63daaef9e84.js"
-    },
-    {
       "bytes": 2049739,
       "sha256": "1f6601cdb4e31ae8d0d32f1ee87842aa977ee6f5d8c237c8bd83c099b807c1b5",
       "sourceType": "official",
@@ -1562,7 +1562,7 @@
       "sourceUrl": "https://www.roblox.com/js/utilities/bundleVerifier.js?v=d8be7ec8aee81a9acf17014aae64dd2e"
     }
   ],
-  "sequence": 269,
+  "sequence": 270,
   "status": "available",
   "summary": {
     "assets": 222,

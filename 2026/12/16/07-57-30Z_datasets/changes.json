@@ -1,0 +1,112 @@
+{
+  "build": {
+    "engineRevision": 1,
+    "guid": "version-dd5930ab197f4590",
+    "manifestFiles": 2864,
+    "packages": 22,
+    "version": "0.751.0.7511591"
+  },
+  "datasets": {
+    "LiveSettings": {
+      "current": "1be2cc27f92fa03cec726efd50a7022a14bae3c61d797f39f14fc0d4b0fc89d8",
+      "files": {
+        "added": [],
+        "changed": [
+          "current.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 0
+      },
+      "previous": "2a47d24a8835f0fc59bd51dc4fd58e7595ff6901a273bddc77e25e3be0882500",
+      "semantic": {
+        "added": [
+          "FFlagACEFixEulerTangents",
+          "FFlagACEKeepBakedSegmentEndpoints",
+          "FFlagCoordinateFrameStringableFromString",
+          "FFlagEnableWindowsDesktopNotificationTitle",
+          "FFlagFloatCurveKeyNewOptionalInterpolation",
+          "FFlagHarmonyDeveloperMemorySignal",
+          "FFlagLuaStartPageBuildSealBadgeIcon",
+          "FFlagParallelLuauWorkerStack1MiB",
+          "FFlagPerformanceControlComputePrimaryCapTargetFps",
+          "FFlagPurchasePromptFixDidMountSetShown",
+          "FFlagRCCPerJobMemoryLimits",
+          "FFlagRemoveVideoThumbnailLegacyCounter",
+          "FFlagRenameHelpToControls",
+          "FFlagSentryUrlFromFlagsEnabled",
+          "FFlagSimFixLeftHandedJointCFrames_Staged",
+          "FFlagSimFixLeftHandedPartCFrames_Staged",
+          "FFlagTTIEventStreamPlaySessionContext",
+          "FIntRCCPerJobMemoryShadowTelemetryThrottleHundredthsPercent",
+          "FStringCrashUploadToSentryMacPlayerMinidumpUrl",
+          "FStringCrashUploadToSentryMacStudioMinidumpUrl",
+          "FStringCrashUploadToSentryWindowsPlayerMinidumpUrl",
+          "FStringCrashUploadToSentryWindowsStudioMinidumpUrl"
+        ],
+        "changed": [
+          {
+            "after": "269a2e680178a6c423f1070cd41b7237e703d57e",
+            "before": "cacb2ed9e60a88ddf0d45e5b6fc2f845f5d87438",
+            "name": "DFStringFlagRepoGitHashDynamicString"
+          },
+          {
+            "after": "2026-12-16T06:04:27.676Z",
+            "before": "2026-12-16T01:32:45.689Z",
+            "name": "DFStringFlipTimeStampDynamicString"
+          },
+          {
+            "after": "269a2e680178a6c423f1070cd41b7237e703d57e",
+            "before": "cacb2ed9e60a88ddf0d45e5b6fc2f845f5d87438",
+            "name": "FStringFlagRepoGitHashFastString"
+          },
+          {
+            "after": "2026-12-16T06:04:27.676Z",
+            "before": "2026-12-16T01:32:45.689Z",
+            "name": "FStringFlipTimeStampFastString"
+          }
+        ],
+        "removed": [
+          "FFlagACEFixEulerTangents_Staged",
+          "FFlagACEKeepBakedSegmentEndpoints_Staged",
+          "FFlagCoordinateFrameStringableFromString_Staged",
+          "FFlagEnableWindowsDesktopNotificationTitle_Staged",
+          "FFlagFloatCurveKeyNewOptionalInterpolation_Staged",
+          "FFlagHarmonyDeveloperMemorySignal_Staged",
+          "FFlagLuaStartPageBuildSealBadgeIcon_Staged",
+          "FFlagParallelLuauWorkerStack1MiB_Staged",
+          "FFlagPerformanceControlComputePrimaryCapTargetFps_Staged",
+          "FFlagPurchasePromptFixDidMountSetShown_Staged",
+          "FFlagRCCPerJobMemoryLimits_Staged",
+          "FFlagRemoveVideoThumbnailLegacyCounter_Staged",
+          "FFlagRenameHelpToControls_Staged",
+          "FFlagSentryUrlFromFlagsEnabled_Staged",
+          "FFlagTTIEventStreamPlaySessionContext_Staged",
+          "FIntRCCPerJobMemoryShadowTelemetryThrottleHundredthsPercent_Staged",
+          "FStringCrashUploadToSentryMacPlayerMinidumpUrl_Staged",
+          "FStringCrashUploadToSentryMacStudioMinidumpUrl_Staged",
+          "FStringCrashUploadToSentryWindowsPlayerMinidumpUrl_Staged",
+          "FStringCrashUploadToSentryWindowsStudioMinidumpUrl_Staged"
+        ],
+        "unchanged": 27452
+      }
+    },
+    "Web": {
+      "current": "c3eb4633e5c2be5a7713eaa16de1302db353f0e2cba300363642c4b911410b63",
+      "files": {
+        "added": [],
+        "changed": [
+          "assets.json",
+          "js.rbxcdn.com/page-0/pageEnd.js",
+          "js.rbxcdn.com/page-1/pageEnd.js",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 220
+      },
+      "previous": "ad1a5988533d38466b86ca0d98155e10a338b3baced0d3727eed138dded0c154",
+      "semantic": null
+    }
+  },
+  "schemaVersion": 1
+}
