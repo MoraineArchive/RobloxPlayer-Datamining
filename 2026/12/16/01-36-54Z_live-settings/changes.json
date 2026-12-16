@@ -1,0 +1,56 @@
+{
+  "build": {
+    "engineRevision": 1,
+    "guid": "version-dd5930ab197f4590",
+    "manifestFiles": 2864,
+    "packages": 22,
+    "version": "0.751.0.7511591"
+  },
+  "datasets": {
+    "LiveSettings": {
+      "current": "2a47d24a8835f0fc59bd51dc4fd58e7595ff6901a273bddc77e25e3be0882500",
+      "files": {
+        "added": [],
+        "changed": [
+          "current.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 0
+      },
+      "previous": "7ffc28f0b520bb155ec671368a29ade377d06b7560cef61a9063dc1959930d32",
+      "semantic": {
+        "added": [
+          "DFFlagVoiceChatCullingReliableDataChannel"
+        ],
+        "changed": [
+          {
+            "after": "cacb2ed9e60a88ddf0d45e5b6fc2f845f5d87438",
+            "before": "b8b25afc006b95896705e1f4898666fd84006f9b",
+            "name": "DFStringFlagRepoGitHashDynamicString"
+          },
+          {
+            "after": "2026-12-16T01:32:45.689Z",
+            "before": "2026-12-16T01:27:56.099Z",
+            "name": "DFStringFlipTimeStampDynamicString"
+          },
+          {
+            "after": "cacb2ed9e60a88ddf0d45e5b6fc2f845f5d87438",
+            "before": "b8b25afc006b95896705e1f4898666fd84006f9b",
+            "name": "FStringFlagRepoGitHashFastString"
+          },
+          {
+            "after": "2026-12-16T01:32:45.689Z",
+            "before": "2026-12-16T01:27:56.099Z",
+            "name": "FStringFlipTimeStampFastString"
+          }
+        ],
+        "removed": [
+          "DFFlagVoiceChatCullingReliableDataChannel_Staged"
+        ],
+        "unchanged": 27471
+      }
+    }
+  },
+  "schemaVersion": 1
+}
