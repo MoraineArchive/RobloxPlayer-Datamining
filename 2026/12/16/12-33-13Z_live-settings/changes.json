@@ -1,0 +1,65 @@
+{
+  "build": {
+    "engineRevision": 1,
+    "guid": "version-dd5930ab197f4590",
+    "manifestFiles": 2864,
+    "packages": 22,
+    "version": "0.751.0.7511591"
+  },
+  "datasets": {
+    "LiveSettings": {
+      "current": "ad7490ef8230dd09678ffab788d6284bc0fa87a81bfdd5e0cf1339a85cbe4222",
+      "files": {
+        "added": [],
+        "changed": [
+          "current.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 0
+      },
+      "previous": "1be2cc27f92fa03cec726efd50a7022a14bae3c61d797f39f14fc0d4b0fc89d8",
+      "semantic": {
+        "added": [],
+        "changed": [
+          {
+            "after": "ab5d95e8e5e120b7cd35e45cd5faec66c141126e",
+            "before": "269a2e680178a6c423f1070cd41b7237e703d57e",
+            "name": "DFStringFlagRepoGitHashDynamicString"
+          },
+          {
+            "after": "2026-12-16T09:02:37.834Z",
+            "before": "2026-12-16T06:04:27.676Z",
+            "name": "DFStringFlipTimeStampDynamicString"
+          },
+          {
+            "after": "False",
+            "before": "True",
+            "name": "FFlagSimFixLeftHandedJointCFrames"
+          },
+          {
+            "after": "False",
+            "before": "True",
+            "name": "FFlagSimFixLeftHandedPartCFrames"
+          },
+          {
+            "after": "ab5d95e8e5e120b7cd35e45cd5faec66c141126e",
+            "before": "269a2e680178a6c423f1070cd41b7237e703d57e",
+            "name": "FStringFlagRepoGitHashFastString"
+          },
+          {
+            "after": "2026-12-16T09:02:37.834Z",
+            "before": "2026-12-16T06:04:27.676Z",
+            "name": "FStringFlipTimeStampFastString"
+          }
+        ],
+        "removed": [
+          "FFlagSimFixLeftHandedJointCFrames_Staged",
+          "FFlagSimFixLeftHandedPartCFrames_Staged"
+        ],
+        "unchanged": 27470
+      }
+    }
+  },
+  "schemaVersion": 1
+}
