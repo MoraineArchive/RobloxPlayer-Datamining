@@ -1,0 +1,94 @@
+{
+  "build": {
+    "engineRevision": 1,
+    "guid": "version-dd5930ab197f4590",
+    "manifestFiles": 2864,
+    "packages": 22,
+    "version": "0.751.0.7511591"
+  },
+  "datasets": {
+    "LiveSettings": {
+      "current": "2432b0f43f4745f2ed46c41a98169cd521ec285dc3241a653e271c48f792dca4",
+      "files": {
+        "added": [],
+        "changed": [
+          "current.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 0
+      },
+      "previous": "ba5b44157b461b89583a76fd1668a243266151dd1ea175923d91a1dd527b95fc",
+      "semantic": {
+        "added": [
+          "FFlagAvatarReadBundledScriptsViaAssetReader",
+          "FFlagSduiImageShareFunnelTelemetry",
+          "FFlagSduiImageShareLinkFallback",
+          "FFlagSnapScrollFocusNavInput",
+          "FFlagSnapScrollInputModeSwitchFix"
+        ],
+        "changed": [
+          {
+            "after": "983b55a05ccdef7fd485def8482ba118780f8fb0",
+            "before": "6a02a9d7fbf36b2e61ee0f601c86a86a424021be",
+            "name": "DFStringFlagRepoGitHashDynamicString"
+          },
+          {
+            "after": "2026-12-17T02:43:12.426Z",
+            "before": "2026-12-17T02:28:07.062Z",
+            "name": "DFStringFlipTimeStampDynamicString"
+          },
+          {
+            "after": "983b55a05ccdef7fd485def8482ba118780f8fb0",
+            "before": "6a02a9d7fbf36b2e61ee0f601c86a86a424021be",
+            "name": "FStringFlagRepoGitHashFastString"
+          },
+          {
+            "after": "2026-12-17T02:43:12.426Z",
+            "before": "2026-12-17T02:28:07.062Z",
+            "name": "FStringFlipTimeStampFastString"
+          }
+        ],
+        "removed": [
+          "FFlagAvatarReadBundledScriptsViaAssetReader_Staged",
+          "FFlagSduiImageShareFunnelTelemetry_Staged",
+          "FFlagSduiImageShareLinkFallback_Staged",
+          "FFlagSnapScrollFocusNavInput_Staged",
+          "FFlagSnapScrollInputModeSwitchFix_Staged"
+        ],
+        "unchanged": 27673
+      }
+    },
+    "Web": {
+      "current": "9b2e255c02d60d4bc235e1355e0fc488d5215febb7f321ebb9b8a96adf1fe550",
+      "files": {
+        "added": [
+          "js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.SduiLandingPage.js",
+          "js.rbxcdn.com/page-0/PromptsOrchestrator.js",
+          "js.rbxcdn.com/page-0/SduiLandingPage.js"
+        ],
+        "changed": [
+          "assets.json",
+          "js.rbxcdn.com/page-0/pageEnd.js",
+          "metadata.json"
+        ],
+        "removed": [
+          "js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Authentication.LogoutModal.js",
+          "js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Authentication.Passkey.js",
+          "js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.Recommendations.js",
+          "js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.ShopDialog.js",
+          "js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Purchasing.RedeemGameCard.js",
+          "js.rbxcdn.com/page-0/Navigation.js",
+          "js.rbxcdn.com/page-0/PresenceRegistration.js",
+          "js.rbxcdn.com/page-0/ReactLanding.js",
+          "js.rbxcdn.com/page-0/SearchLandingPage.js",
+          "js.rbxcdn.com/page-0/UserProfiles.js"
+        ],
+        "unchanged": 218
+      },
+      "previous": "6eddce53fd6cc58907fa54ff752e114afa467ca9a7f9e7f894e473cc818eced3",
+      "semantic": null
+    }
+  },
+  "schemaVersion": 1
+}
