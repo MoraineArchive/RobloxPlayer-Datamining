@@ -1,0 +1,157 @@
+{
+  "build": {
+    "engineRevision": 1,
+    "guid": "version-dd5930ab197f4590",
+    "manifestFiles": 2864,
+    "packages": 22,
+    "version": "0.751.0.7511591"
+  },
+  "datasets": {
+    "LiveSettings": {
+      "current": "3f94ae8666e845acce0f3b771090f1632b2a5b316b8d480c399bce553adda73c",
+      "files": {
+        "added": [],
+        "changed": [
+          "current.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 0
+      },
+      "previous": "784a05b57cc19f5c30f56fb619dfa6021a3bdb6e37b93f36cb01eab71b3cc52a",
+      "semantic": {
+        "added": [
+          "DFFlagCLI241467_Staged",
+          "DFFlagCLI241539_Staged",
+          "DFFlagCLI241702Fix",
+          "DFFlagEnableAuthService",
+          "DFFlagEnableAuthServiceTelemetry",
+          "DFFlagRccDataModelCloseSavePlaceId",
+          "DFFlagStudioSkipSelectionHighlightOutsideWorkspace",
+          "DFFlagVideoCMCDPreserveVideoType_Staged",
+          "DFIntAuthServicePromptEventHundredthsPercentage",
+          "DFIntDeferredRbxmDownloadRetrySleepMs",
+          "DFIntNumConcurrentBatchRefreshWorkflowsPerAssetProviderInstance_Staged",
+          "DFIntTelemetryBatchRequestByteSizeThreshold_Staged",
+          "FFlagAXPersonalizedRecommendationsEmotesTab_Staged",
+          "FFlagAttenuationCurveSuppressNaNAndStableSort",
+          "FFlagAvatarBackgroundThumbnailUseClickTexture",
+          "FFlagBuildChatAttachPhotos",
+          "FFlagBuildChatPasteAsAttachment4",
+          "FFlagCLI242073Fix_Staged",
+          "FFlagEnableGameplayPopLatencyOverlayForAdmins_Staged",
+          "FFlagExperienceInviteCardFollowInviter",
+          "FFlagFRMUniformParticlePoolLimits_Staged",
+          "FFlagFmodAAudioInputNoLowLatency_Staged",
+          "FFlagFmodFixSurroundPanUnderflow_Staged",
+          "FFlagFoundationShareTokenSets_Staged",
+          "FFlagFoundationSliderAutoSizeFix",
+          "FFlagGCJobTunableReuseMemoryCurve_Staged",
+          "FFlagGameplayPopOverlay2_Staged",
+          "FFlagHttpServerDrainHandlersOnRemove",
+          "FFlagLocServicePerformanceTelemetryBatching_Staged",
+          "FFlagLogBtidIxpReadyTimeAtAuthEntry_Staged",
+          "FFlagLuaAppSduiHomeAutoRefreshFailureBackoff",
+          "FFlagLuaAppSduiHomeTtiMilestones",
+          "FFlagMomentsInExperienceShareBroadcast_Staged",
+          "FFlagMomentsPostFeedbackShare_Staged",
+          "FFlagMomentsPostOutcomeShareAnalytics_Staged",
+          "FFlagRenderScreenshotRequestIntake2_Staged",
+          "FFlagSerializeSoundOutputOpenClose_Staged",
+          "FFlagSoundShimInRangeUsesRolloffScale_Staged",
+          "FFlagUFRSupportDisclaimerVariant_IXP",
+          "FFlagUIBloxShareDerivedStyleTokens_Staged",
+          "FFlagVideoFrameSamplerValidateSampleTimes_Staged",
+          "FFlagViewRecyclerReact085_Staged",
+          "FFlagVirtualInputSendTouch",
+          "FFlagWebClientRenderQueryParams_Staged",
+          "FIntHomeThumbnailPrefetchMaxEntriesPerSort_Staged",
+          "FIntHomeThumbnailPrefetchMaxEntries_Staged",
+          "FIntTexturePackShadowUploadPropertySetsHundredthPercent_Staged",
+          "FStringProactiveVoiceNudgeCopyVariant_IXP",
+          "FStringProactiveVoiceTimeoutCopyVariant_IXP"
+        ],
+        "changed": [
+          {
+            "after": "False",
+            "before": "True",
+            "name": "DFFlagDMCTComputeTeardownGateLogOnly"
+          },
+          {
+            "after": "6",
+            "before": "3",
+            "name": "DFIntDeferredRbxmDownloadRetryAttempts"
+          },
+          {
+            "after": "bf3b507ff08e7f4d91283547ef0c9ab2b12788f6",
+            "before": "b67a854a0264252f85d79495296c8bc0f8532bcb",
+            "name": "DFStringFlagRepoGitHashDynamicString"
+          },
+          {
+            "after": "2026-12-17T20:49:19.399Z",
+            "before": "2026-12-17T18:57:25.159Z",
+            "name": "DFStringFlipTimeStampDynamicString"
+          },
+          {
+            "after": "True",
+            "before": "False",
+            "name": "FFlagBuildExperienceUnreadService"
+          },
+          {
+            "after": "False",
+            "before": "True",
+            "name": "FFlagHelpPageGamepadScroll"
+          },
+          {
+            "after": "bf3b507ff08e7f4d91283547ef0c9ab2b12788f6",
+            "before": "b67a854a0264252f85d79495296c8bc0f8532bcb",
+            "name": "FStringFlagRepoGitHashFastString"
+          },
+          {
+            "after": "2026-12-17T20:49:19.399Z",
+            "before": "2026-12-17T18:57:25.159Z",
+            "name": "FStringFlipTimeStampFastString"
+          }
+        ],
+        "removed": [
+          "DFFlagDMCTComputeTeardownGateLogOnly_Staged",
+          "DFFlagEnableAuthServiceTelemetry_Staged",
+          "DFFlagEnableAuthService_Staged",
+          "DFIntAuthServicePromptEventHundredthsPercentage_Staged",
+          "DFIntDeferredRbxmDownloadRetryAttempts_Staged",
+          "DFIntDeferredRbxmDownloadRetrySleepMs_Staged",
+          "FFlagAttenuationCurveSuppressNaNAndStableSort_Staged",
+          "FFlagAvatarBackgroundThumbnailUseClickTexture_Staged",
+          "FFlagBuildChatAttachPhotos_Staged",
+          "FFlagBuildChatPasteAsAttachment4_Staged",
+          "FFlagBuildExperienceUnreadService_Staged",
+          "FFlagExperienceInviteCardFollowInviter_Staged",
+          "FFlagFoundationSliderAutoSizeFix_Staged",
+          "FFlagHelpPageGamepadScroll_Staged",
+          "FFlagHttpServerDrainHandlersOnRemove_Staged",
+          "FFlagLuaAppSduiHomeAutoRefreshFailureBackoff_Staged",
+          "FFlagLuaAppSduiHomeTtiMilestones_Staged",
+          "FIntHomeThumbnailPrefetchMaxEntriesPerSort_IXP",
+          "FIntHomeThumbnailPrefetchMaxEntries_IXP"
+        ],
+        "unchanged": 27671
+      }
+    },
+    "Web": {
+      "current": "cb72be560c60c472cc29516d16b83bc7e9c88face05a685531a70162587dcd90",
+      "files": {
+        "added": [],
+        "changed": [
+          "assets.json",
+          "js.rbxcdn.com/page-1/Navigation.js",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 221
+      },
+      "previous": "6d652825ac77a18aa330f08427f495ea990b193e0d3bb483adf62fafb28f30c4",
+      "semantic": null
+    }
+  },
+  "schemaVersion": 1
+}

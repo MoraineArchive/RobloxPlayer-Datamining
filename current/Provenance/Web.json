@@ -1,6 +1,6 @@
 {
   "hashes": {
-    "assets.json": "e589d2ced52798f48237cba4cc84ef5cc5eb837acd89192b41c6956df55739d6",
+    "assets.json": "59a5dda999df07380ccc907beb472317212f22b10054967c820a330a9f8ba4b4",
     "js.rbxcdn.com/page-0/AccessManagementUpsell.js": "7a2795cd4a6595d6cdf824a5ec6518b89b887fdd09bab1186d84e315628e35e7",
     "js.rbxcdn.com/page-0/AccessManagementUpsellV2.js": "6b2200427eaf30f5daf14955585d38a01512b97c80e2dc4a71869b63e6a332e0",
     "js.rbxcdn.com/page-0/AccountSwitcher.js": "9108e2f048f2a797438baf9399532adfe9b724738a2a0935d997c32ac8e5bd26",
@@ -192,7 +192,7 @@
     "js.rbxcdn.com/page-1/ItemPurchase.js": "69dc1e996e64b70eaab9548f7c6f92166362f917ebd83a9175c3e091928f9199",
     "js.rbxcdn.com/page-1/ItemPurchaseUpsell.js": "3b4589f604a232a735b2c8dbecabf63793abe05dcf777f9606818bc0f9aa3bd6",
     "js.rbxcdn.com/page-1/Linkify.js": "b30c20b3a8be968ab25a05f2969065a6573751cd7e49a54a6494a9f068eca8d1",
-    "js.rbxcdn.com/page-1/Navigation.js": "a9ac88c911d8ee8671e0359f73b0e126f64563bc6148af7423eb5efbb989bcf9",
+    "js.rbxcdn.com/page-1/Navigation.js": "ca67010053d77e8e44a5914e22c6d2ce8830d4eb0c8113a4ae575801a8c39942",
     "js.rbxcdn.com/page-1/PeopleList.js": "abb4c4bf9f757063bd85c3685afd3cec75818afc44e9477855332d8efa84fb4f",
     "js.rbxcdn.com/page-1/Polyfill.js": "ae0945ff9401d253a42d7a81861f471605c2cda2f6fadd7fc6fb36a1279d392a",
     "js.rbxcdn.com/page-1/PresenceStatus.js": "e00c4c3263782491d998a9f4de0fbfc2b2780d157297099d8baa34df68aef161",
@@ -219,15 +219,15 @@
     "js.rbxcdn.com/page-1/leanbase.js": "968a20eab1449bae7485d20d20a614f2a33b0515f27f143792b10cf4d700711e",
     "js.rbxcdn.com/page-1/page.js": "432095ee2a25a586d05e62c1917b10003e21c76a094c065faf79ba5259461c1c",
     "js.rbxcdn.com/page-1/pageEnd.js": "0d5d0f91a3f5c1b85d6e2c84e85b7691161cdcb04149331825e27cfe0e9e8f98",
-    "metadata.json": "38a76d045863e5193e3a8e620d8e172d1de38cca5a7c27b49d63707ff8b99f2a",
+    "metadata.json": "a28b36e54dd1ebc9f034a81e972c90f5b29e1ffcdbb19da02b43b32f54449fba",
     "roblox.com/page-0/script-007.js": "a406bd97fed4ceb8954133f97a6d5c225b2f673606c5d439de4a910c83b4ecad",
     "roblox.com/page-1/script-007.js": "a406bd97fed4ceb8954133f97a6d5c225b2f673606c5d439de4a910c83b4ecad",
     "www.roblox.com/page-0/script-000.js": "f5641e111fbcbc519c8b140eed0015e4e6d0346d9a1b6e57959e3268de21653c",
     "www.roblox.com/page-1/script-000.js": "f5641e111fbcbc519c8b140eed0015e4e6d0346d9a1b6e57959e3268de21653c"
   },
-  "id": "6d652825ac77a18aa330f08427f495ea990b193e0d3bb483adf62fafb28f30c4",
+  "id": "cb72be560c60c472cc29516d16b83bc7e9c88face05a685531a70162587dcd90",
   "observationMode": "live",
-  "observedAt": "2026-12-17T18:57:49.745Z",
+  "observedAt": "2026-12-17T20:51:00.656Z",
   "provenance": [
     {
       "bytes": 385215,
@@ -1076,12 +1076,6 @@
       "sourceUrl": "https://js.rbxcdn.com/91949ca310de66377f8e5c0cfab7880cca42e5c1eaac63972ed95c40c2a406dc-CrossTabCommunication.js"
     },
     {
-      "bytes": 1074118,
-      "sha256": "a9ac88c911d8ee8671e0359f73b0e126f64563bc6148af7423eb5efbb989bcf9",
-      "sourceType": "official",
-      "sourceUrl": "https://js.rbxcdn.com/933eb9bcab49ceccebf2df71cf490caa2702f9de07633375359293b7dececaed-Navigation.js"
-    },
-    {
       "bytes": 503,
       "sha256": "ff243ce99943cd71e1506665e011a800867fd5a8ac481ae9730eadaae1f06b23",
       "sourceType": "official",
@@ -1164,6 +1158,12 @@
       "sha256": "03471ec72f906da5ebccd72d7f1e043d8e73fd2f4764e940638b0de6559922ec",
       "sourceType": "official",
       "sourceUrl": "https://js.rbxcdn.com/b1eec88f581c575b721433689f5e4e1b5b47ec1df1bfbe5595660480ba2b104c-React.js"
+    },
+    {
+      "bytes": 1080096,
+      "sha256": "ca67010053d77e8e44a5914e22c6d2ce8830d4eb0c8113a4ae575801a8c39942",
+      "sourceType": "official",
+      "sourceUrl": "https://js.rbxcdn.com/b387298d9ee2e706ec0c7d8c695c39e78802d0270bdc187cebfd6fb8180a3f23-Navigation.js"
     },
     {
       "bytes": 490,
@@ -1562,7 +1562,7 @@
       "sourceUrl": "https://www.roblox.com/js/utilities/bundleVerifier.js?v=d8be7ec8aee81a9acf17014aae64dd2e"
     }
   ],
-  "sequence": 276,
+  "sequence": 277,
   "status": "available",
   "summary": {
     "assets": 222,
