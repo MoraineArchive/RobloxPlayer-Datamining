@@ -1,0 +1,111 @@
+{
+  "build": {
+    "engineRevision": 1,
+    "guid": "version-dd5930ab197f4590",
+    "manifestFiles": 2864,
+    "packages": 22,
+    "version": "0.751.0.7511591"
+  },
+  "datasets": {
+    "LiveSettings": {
+      "current": "784a05b57cc19f5c30f56fb619dfa6021a3bdb6e37b93f36cb01eab71b3cc52a",
+      "files": {
+        "added": [],
+        "changed": [
+          "current.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 0
+      },
+      "previous": "cae014fbe20c81bd8c47230d7175f0cd14b2249bb49ee4c7164a66a8f7817817",
+      "semantic": {
+        "added": [
+          "DFFlagDMCTComputeTeardownGateLogOnly_Staged",
+          "DFFlagEnableAuthServiceTelemetry_Staged",
+          "DFFlagEnableAuthService_Staged",
+          "DFIntAuthServicePromptEventHundredthsPercentage_Staged",
+          "DFIntDeferredRbxmDownloadRetryAttempts_Staged",
+          "DFIntDeferredRbxmDownloadRetrySleepMs_Staged",
+          "FFlagAttenuationCurveSuppressNaNAndStableSort_Staged",
+          "FFlagAvatarBackgroundThumbnailUseClickTexture_Staged",
+          "FFlagBuildChatAttachPhotos_Staged",
+          "FFlagBuildChatPasteAsAttachment4_Staged",
+          "FFlagBuildExperienceUnreadService_Staged",
+          "FFlagExperienceInviteCardFollowInviter_Staged",
+          "FFlagFoundationSliderAutoSizeFix_Staged",
+          "FFlagHelpPageGamepadScroll_Staged",
+          "FFlagHttpServerDrainHandlersOnRemove_Staged",
+          "FFlagLuaAppSduiHomeAutoRefreshFailureBackoff_Staged",
+          "FFlagLuaAppSduiHomeTtiMilestones_Staged",
+          "FFlagRccSelectTicketKeysByServiceRegion_Staged",
+          "FFlagSocialCarouselInGamePlayIcon2_IXP"
+        ],
+        "changed": [
+          {
+            "after": "1797534600;119319574401111;133470009013038;107778070777162;80978566387592",
+            "before": "1797462600;119319574401111;133470009013038;107778070777162;80978566387592",
+            "name": "DFIntLoadTestStartTimeUnix_PlaceFilter"
+          },
+          {
+            "after": "5;119319574401111;133470009013038;107778070777162;80978566387592",
+            "before": "10;119319574401111;133470009013038;107778070777162;80978566387592",
+            "name": "DFIntProductInfoBatchingMaxSize_PlaceFilter"
+          },
+          {
+            "after": "108;119319574401111;133470009013038;107778070777162;80978566387592",
+            "before": "149;119319574401111;133470009013038;107778070777162;80978566387592",
+            "name": "DFIntRobloxTelemetryLoadTestEndV2ThrottleHundredthsPercent_PlaceFilter"
+          },
+          {
+            "after": "108;119319574401111;133470009013038;107778070777162;80978566387592",
+            "before": "149;119319574401111;133470009013038;107778070777162;80978566387592",
+            "name": "DFIntRobloxTelemetryLoadTestStartThrottleHundredthsPercent_PlaceFilter"
+          },
+          {
+            "after": "b67a854a0264252f85d79495296c8bc0f8532bcb",
+            "before": "c095e45d1bf8a75af3e9a841463c46f2bb37db69",
+            "name": "DFStringFlagRepoGitHashDynamicString"
+          },
+          {
+            "after": "2026-12-17T18:57:25.159Z",
+            "before": "2026-12-17T03:02:45.461Z",
+            "name": "DFStringFlipTimeStampDynamicString"
+          },
+          {
+            "after": "b67a854a0264252f85d79495296c8bc0f8532bcb",
+            "before": "c095e45d1bf8a75af3e9a841463c46f2bb37db69",
+            "name": "FStringFlagRepoGitHashFastString"
+          },
+          {
+            "after": "2026-12-17T18:57:25.159Z",
+            "before": "2026-12-17T03:02:45.461Z",
+            "name": "FStringFlipTimeStampFastString"
+          }
+        ],
+        "removed": [
+          "DFFlagSimCrashOnNoBroadphaseCollider_PlaceFilter",
+          "FFlagAXItemCardComponentsMemoExposure_IXP",
+          "FFlagPlayerListPersistVisibility_IXP"
+        ],
+        "unchanged": 27671
+      }
+    },
+    "Web": {
+      "current": "6d652825ac77a18aa330f08427f495ea990b193e0d3bb483adf62fafb28f30c4",
+      "files": {
+        "added": [],
+        "changed": [
+          "assets.json",
+          "js.rbxcdn.com/page-1/Navigation.js",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 221
+      },
+      "previous": "9b2e255c02d60d4bc235e1355e0fc488d5215febb7f321ebb9b8a96adf1fe550",
+      "semantic": null
+    }
+  },
+  "schemaVersion": 1
+}
