@@ -1,0 +1,128 @@
+{
+  "build": {
+    "engineRevision": 1,
+    "guid": "version-dd5930ab197f4590",
+    "manifestFiles": 2864,
+    "packages": 22,
+    "version": "0.751.0.7511591"
+  },
+  "datasets": {
+    "LiveSettings": {
+      "current": "ffdf0dc4941e60c2ab9264dc244df6d04f3e069741aab2d74a83faa61442b93c",
+      "files": {
+        "added": [],
+        "changed": [
+          "current.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 0
+      },
+      "previous": "7629c4b3c71cc58cd9b79ed7da504673d28798f62a748428970f0d67ecd458c3",
+      "semantic": {
+        "added": [
+          "DFFlagCLI241422",
+          "DFIntDeferredRbxmDownloadFetchTimeoutMs_Staged",
+          "DFIntFriendsCallingAudioQualityCaptureDelayMaxMs_Staged",
+          "DFIntFriendsCallingAudioQualityCaptureDelayMinMs_Staged",
+          "DFIntMCPCaptureRetentionSeconds_Staged",
+          "FFlagAXPersonalizedRecommendationsEmotesTab",
+          "FFlagBuildExperienceChainOfThought2_Staged",
+          "FFlagCLI242080_Staged",
+          "FFlagEnableGameplayPopLatencyOverlayForAdmins",
+          "FFlagFRMCullPixelsMainViewHighQL_Staged",
+          "FFlagFRMLockstepIncludeMsaa4x_Staged",
+          "FFlagFmodFixSurroundPanUnderflow",
+          "FFlagFoundationShareTokenSets",
+          "FFlagGCJobTunableReuseMemoryCurve",
+          "FFlagGameplayPopOverlay2",
+          "FFlagLocServicePerformanceTelemetryBatching",
+          "FFlagMomentsInExperienceShareBroadcast",
+          "FFlagMomentsPostFeedbackShare",
+          "FFlagMomentsPostOutcomeShareAnalytics",
+          "FFlagSduiPreloadImageClientHint_Staged",
+          "FFlagSerializeSoundOutputOpenClose",
+          "FFlagSimAdaptiveTimestepSolverBodyData_Staged",
+          "FFlagSocialTabsPageDockedPanelSafeArea2_Staged",
+          "FFlagSoundShimInRangeUsesRolloffScale",
+          "FFlagUIBloxShareDerivedStyleTokens",
+          "FFlagVideoFrameSamplerValidateSampleTimes",
+          "FFlagWebClientRenderQueryParams",
+          "FIntHomeThumbnailPrefetchMaxEntries",
+          "FIntHomeThumbnailPrefetchMaxEntriesPerSort",
+          "FStringLibMpHtmlAssetsBaseUrl_Staged"
+        ],
+        "changed": [
+          {
+            "after": "3d4da40adbc58abf22cde0188d455de5d01f38f6",
+            "before": "c231f11cb33d585fca6d085e623c46e841a68f90",
+            "name": "DFStringFlagRepoGitHashDynamicString"
+          },
+          {
+            "after": "2026-12-17T22:43:15.986Z",
+            "before": "2026-12-17T21:28:40.562Z",
+            "name": "DFStringFlipTimeStampDynamicString"
+          },
+          {
+            "after": "True",
+            "before": "False",
+            "name": "FFlagFRMUniformParticlePoolLimits"
+          },
+          {
+            "after": "10000",
+            "before": "0",
+            "name": "FIntTexturePackShadowUploadPropertySetsHundredthPercent"
+          },
+          {
+            "after": "3d4da40adbc58abf22cde0188d455de5d01f38f6",
+            "before": "c231f11cb33d585fca6d085e623c46e841a68f90",
+            "name": "FStringFlagRepoGitHashFastString"
+          },
+          {
+            "after": "2026-12-17T22:43:15.986Z",
+            "before": "2026-12-17T21:28:40.562Z",
+            "name": "FStringFlipTimeStampFastString"
+          }
+        ],
+        "removed": [
+          "FFlagAXPersonalizedRecommendationsEmotesTab_Staged",
+          "FFlagEnableGameplayPopLatencyOverlayForAdmins_Staged",
+          "FFlagFRMUniformParticlePoolLimits_Staged",
+          "FFlagFmodFixSurroundPanUnderflow_Staged",
+          "FFlagFoundationShareTokenSets_Staged",
+          "FFlagGCJobTunableReuseMemoryCurve_Staged",
+          "FFlagGameplayPopOverlay2_Staged",
+          "FFlagLocServicePerformanceTelemetryBatching_Staged",
+          "FFlagMomentsInExperienceShareBroadcast_Staged",
+          "FFlagMomentsPostFeedbackShare_Staged",
+          "FFlagMomentsPostOutcomeShareAnalytics_Staged",
+          "FFlagSerializeSoundOutputOpenClose_Staged",
+          "FFlagSoundShimInRangeUsesRolloffScale_Staged",
+          "FFlagUIBloxShareDerivedStyleTokens_Staged",
+          "FFlagVideoFrameSamplerValidateSampleTimes_Staged",
+          "FFlagWebClientRenderQueryParams_Staged",
+          "FIntHomeThumbnailPrefetchMaxEntriesPerSort_Staged",
+          "FIntHomeThumbnailPrefetchMaxEntries_Staged",
+          "FIntTexturePackShadowUploadPropertySetsHundredthPercent_Staged"
+        ],
+        "unchanged": 27704
+      }
+    },
+    "Web": {
+      "current": "3b6c8517fa6afbb9d46edb2b20182567a25a15d2a1d620fb526c7c9e6e86ad9f",
+      "files": {
+        "added": [],
+        "changed": [
+          "assets.json",
+          "js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.BuyRobux.js",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 221
+      },
+      "previous": "16c13771d67d5dd7c283cbdf6f007f3e66901b92b28d0891c68619a8a69ad316",
+      "semantic": null
+    }
+  },
+  "schemaVersion": 1
+}

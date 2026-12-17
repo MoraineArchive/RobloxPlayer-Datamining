@@ -2,9 +2,9 @@
 
 # Latest Roblox Player Datamining
 
-**Observed:** 17/12/2026, 22:29:08 CET (21:29:08 UTC)
+**Observed:** 17/12/2026, 23:43:47 CET (22:43:47 UTC)
 
-**Event:** [`2026/12/17/21-29-08Z_datasets/`](2026/12/17/21-29-08Z_datasets/)
+**Event:** [`2026/12/17/22-43-47Z_datasets/`](2026/12/17/22-43-47Z_datasets/)
 
 **Build:** [`0.751.0.7511591`](current/Build/version.json)
 
@@ -15,7 +15,7 @@
 ```text
 LiveSettings files +0 ~1 -0
 Web files          +0 ~2 -0
-LiveSettings       +1 ~4 -1
+LiveSettings       +30 ~6 -19
 ```
 
 File counts describe canonical files. Nested semantic rows describe values or API/source records inside those files.
@@ -24,4 +24,4 @@ File counts describe canonical files. Nested semantic rows describe values or AP
 
 No correlated findings for this event.
 
-See the [summary](2026/12/17/21-29-08Z_datasets/summary.md), [diff](2026/12/17/21-29-08Z_datasets/diff.md), [findings](2026/12/17/21-29-08Z_datasets/findings.md), and [changes.json](2026/12/17/21-29-08Z_datasets/changes.json).
+See the [summary](2026/12/17/22-43-47Z_datasets/summary.md), [diff](2026/12/17/22-43-47Z_datasets/diff.md), [findings](2026/12/17/22-43-47Z_datasets/findings.md), and [changes.json](2026/12/17/22-43-47Z_datasets/changes.json).
