@@ -1,0 +1,85 @@
+{
+  "build": {
+    "engineRevision": 1,
+    "guid": "version-dd5930ab197f4590",
+    "manifestFiles": 2864,
+    "packages": 22,
+    "version": "0.751.0.7511591"
+  },
+  "datasets": {
+    "LiveSettings": {
+      "current": "d695878bd5977a0cb4ce5e4701fc7c36a1d193a4f29395c805314e45880f1d0c",
+      "files": {
+        "added": [],
+        "changed": [
+          "current.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 0
+      },
+      "previous": "3f94ae8666e845acce0f3b771090f1632b2a5b316b8d480c399bce553adda73c",
+      "semantic": {
+        "added": [
+          "DFFlagCLI241467",
+          "DFFlagCLI241539",
+          "DFFlagVideoCMCDPreserveVideoType",
+          "DFIntTelemetryBatchRequestByteSizeThreshold",
+          "FFlagAdsSkipRaycastOnFailedVisibilityCheck_Staged",
+          "FFlagCLI242073Fix",
+          "FFlagFmodAAudioInputNoLowLatency",
+          "FFlagMomentsPostFeedback2_IXP",
+          "FFlagRccSelectTicketKeysByServiceRegion",
+          "FFlagRenderScreenshotRequestIntake2",
+          "FFlagViewRecyclerReact085"
+        ],
+        "changed": [
+          {
+            "after": "True;388;416;25502;26143;425;25960;25853;25851",
+            "before": "True;388;416;25502;26143;425;25960;25853",
+            "name": "DFFlagDebugDynamicRCCMemoryLimitsIgnoreContainerLimit_DataCenterFilter"
+          },
+          {
+            "after": "2",
+            "before": "5",
+            "name": "DFIntNumConcurrentBatchRefreshWorkflowsPerAssetProviderInstance"
+          },
+          {
+            "after": "395610888fdbeb7fc4675e3498aa5c7f3629a979",
+            "before": "bf3b507ff08e7f4d91283547ef0c9ab2b12788f6",
+            "name": "DFStringFlagRepoGitHashDynamicString"
+          },
+          {
+            "after": "2026-12-17T21:18:21.491Z",
+            "before": "2026-12-17T20:49:19.399Z",
+            "name": "DFStringFlipTimeStampDynamicString"
+          },
+          {
+            "after": "395610888fdbeb7fc4675e3498aa5c7f3629a979",
+            "before": "bf3b507ff08e7f4d91283547ef0c9ab2b12788f6",
+            "name": "FStringFlagRepoGitHashFastString"
+          },
+          {
+            "after": "2026-12-17T21:18:21.491Z",
+            "before": "2026-12-17T20:49:19.399Z",
+            "name": "FStringFlipTimeStampFastString"
+          }
+        ],
+        "removed": [
+          "DFFlagCLI241467_Staged",
+          "DFFlagCLI241539_Staged",
+          "DFFlagVideoCMCDPreserveVideoType_Staged",
+          "DFIntNumConcurrentBatchRefreshWorkflowsPerAssetProviderInstance_Staged",
+          "DFIntTelemetryBatchRequestByteSizeThreshold_Staged",
+          "FFlagCLI242073Fix_Staged",
+          "FFlagFmodAAudioInputNoLowLatency_Staged",
+          "FFlagRccSelectTicketKeysByServiceRegion_Staged",
+          "FFlagRenderScreenshotRequestIntake2_Staged",
+          "FFlagViewRecyclerReact085_Staged"
+        ],
+        "unchanged": 27712
+      }
+    }
+  },
+  "schemaVersion": 1
+}

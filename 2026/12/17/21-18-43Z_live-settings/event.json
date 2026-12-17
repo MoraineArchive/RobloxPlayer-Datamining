@@ -1,0 +1,23 @@
+{
+  "archivePath": "2026/12/17/21-18-43Z_live-settings",
+  "commit": {
+    "body": "LiveSettings files +0 ~1 -0\nLiveSettings       +11 ~6 -10",
+    "subject": "17 December 2026 - LIVE settings update"
+  },
+  "findings": {
+    "new": 0,
+    "updated": 0
+  },
+  "guid": "version-dd5930ab197f4590",
+  "id": "77aa0a5b4583d714ae906c423bc04c33b7afd3911b1d49817a34e4e5fa8ab412",
+  "observedAt": "2026-12-17T21:18:43.075Z",
+  "product": "Player",
+  "schemaVersion": 1,
+  "surfaces": [
+    "LiveSettings"
+  ],
+  "target": "WindowsPlayer",
+  "type": "live-settings.changed",
+  "upstreamChange": true,
+  "version": "0.751.0.7511591"
+}
