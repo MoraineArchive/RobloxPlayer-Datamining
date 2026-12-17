@@ -1,0 +1,58 @@
+{
+  "build": {
+    "engineRevision": 1,
+    "guid": "version-dd5930ab197f4590",
+    "manifestFiles": 2864,
+    "packages": 22,
+    "version": "0.751.0.7511591"
+  },
+  "datasets": {
+    "LiveSettings": {
+      "current": "df79940ca8c2f6356c658de5cf66b09effb8ed162d3620d2b4c2d3a220a67b04",
+      "files": {
+        "added": [],
+        "changed": [
+          "current.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 0
+      },
+      "previous": "2432b0f43f4745f2ed46c41a98169cd521ec285dc3241a653e271c48f792dca4",
+      "semantic": {
+        "added": [
+          "FFlagLuauBufferVectorLibrary",
+          "FFlagSimSpatialHashGridIndexRangeFix"
+        ],
+        "changed": [
+          {
+            "after": "738c2bf9ee4045f59bbfcae01b769d717b42caf8",
+            "before": "983b55a05ccdef7fd485def8482ba118780f8fb0",
+            "name": "DFStringFlagRepoGitHashDynamicString"
+          },
+          {
+            "after": "2026-12-17T02:51:35.753Z",
+            "before": "2026-12-17T02:43:12.426Z",
+            "name": "DFStringFlipTimeStampDynamicString"
+          },
+          {
+            "after": "738c2bf9ee4045f59bbfcae01b769d717b42caf8",
+            "before": "983b55a05ccdef7fd485def8482ba118780f8fb0",
+            "name": "FStringFlagRepoGitHashFastString"
+          },
+          {
+            "after": "2026-12-17T02:51:35.753Z",
+            "before": "2026-12-17T02:43:12.426Z",
+            "name": "FStringFlipTimeStampFastString"
+          }
+        ],
+        "removed": [
+          "FFlagLuauBufferVectorLibrary_Staged",
+          "FFlagSimSpatialHashGridIndexRangeFix_Staged"
+        ],
+        "unchanged": 27676
+      }
+    }
+  },
+  "schemaVersion": 1
+}
