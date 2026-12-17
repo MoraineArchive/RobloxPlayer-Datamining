@@ -3,26 +3,26 @@
     "AmdPowerXpressRequestHighPerformance",
     "NvOptimusEnablement"
   ],
-  "fileBytes": 150101456,
-  "imageSize": 169844736,
+  "fileBytes": 150098896,
+  "imageSize": 160911360,
   "imports": [
     "RobloxPlayerBeta.dll"
   ],
   "machine": 34404,
-  "peTimestamp": 4029664455,
+  "peTimestamp": 457118602,
   "sections": [
     {
       "characteristics": 32,
       "name": ".text",
       "rawOffset": 1536,
-      "rawSize": 110332928,
+      "rawSize": 110330880,
       "virtualAddress": 4096,
-      "virtualSize": 110332812
+      "virtualSize": 110330460
     },
     {
       "characteristics": 1610612768,
       "name": ".rodata",
-      "rawOffset": 110334464,
+      "rawOffset": 110332416,
       "rawSize": 2560,
       "virtualAddress": 110338048,
       "virtualSize": 2288
@@ -30,106 +30,106 @@
     {
       "characteristics": 1073741888,
       "name": ".rdata",
-      "rawOffset": 110337024,
+      "rawOffset": 110334976,
       "rawSize": 30822912,
       "virtualAddress": 110342144,
-      "virtualSize": 30822810
+      "virtualSize": 30822532
     },
     {
       "characteristics": 3221225536,
       "name": ".data",
-      "rawOffset": 141159936,
+      "rawOffset": 141157888,
       "rawSize": 3577344,
       "virtualAddress": 141168640,
-      "virtualSize": 23296400
+      "virtualSize": 14362460
     },
     {
       "characteristics": 1073741888,
       "name": "",
-      "rawOffset": 144737280,
-      "rawSize": 3283456,
-      "virtualAddress": 164466688,
-      "virtualSize": 3283440
+      "rawOffset": 144735232,
+      "rawSize": 3282944,
+      "virtualAddress": 155533312,
+      "virtualSize": 3282924
     },
     {
       "characteristics": 3221225536,
       "name": ".didat",
-      "rawOffset": 148020736,
+      "rawOffset": 148018176,
       "rawSize": 512,
-      "virtualAddress": 167751680,
+      "virtualAddress": 158818304,
       "virtualSize": 376
     },
     {
       "characteristics": 3221225536,
       "name": "CPADinfo",
-      "rawOffset": 148021248,
+      "rawOffset": 148018688,
       "rawSize": 512,
-      "virtualAddress": 167755776,
+      "virtualAddress": 158822400,
       "virtualSize": 56
     },
     {
       "characteristics": 1073741888,
       "name": "_RDATA",
-      "rawOffset": 148021760,
+      "rawOffset": 148019200,
       "rawSize": 1024,
-      "virtualAddress": 167759872,
+      "virtualAddress": 158826496,
       "virtualSize": 560
     },
     {
       "characteristics": 1073741888,
       "name": "ls",
-      "rawOffset": 148022784,
+      "rawOffset": 148020224,
       "rawSize": 137216,
-      "virtualAddress": 167763968,
-      "virtualSize": 136960
+      "virtualAddress": 158830592,
+      "virtualSize": 136928
     },
     {
       "characteristics": 3254779968,
       "name": ".xbld",
-      "rawOffset": 148160000,
+      "rawOffset": 148157440,
       "rawSize": 512,
-      "virtualAddress": 167903232,
+      "virtualAddress": 158969856,
       "virtualSize": 445
     },
     {
       "characteristics": 3221225536,
       "name": ".rsrc",
-      "rawOffset": 148160512,
+      "rawOffset": 148157952,
       "rawSize": 761344,
-      "virtualAddress": 167907328,
+      "virtualAddress": 158973952,
       "virtualSize": 761016
     },
     {
       "characteristics": 1107296320,
       "name": ".reloc",
-      "rawOffset": 148921856,
+      "rawOffset": 148919296,
       "rawSize": 1167360,
-      "virtualAddress": 168669184,
-      "virtualSize": 1166908
+      "virtualAddress": 159735808,
+      "virtualSize": 1166896
     },
     {
       "characteristics": 3221225536,
       "name": "tempest",
-      "rawOffset": 150089216,
+      "rawOffset": 150086656,
       "rawSize": 512,
-      "virtualAddress": 169836544,
+      "virtualAddress": 160903168,
       "virtualSize": 20
     },
     {
       "characteristics": 3221225536,
       "name": ".byfron",
-      "rawOffset": 150089728,
+      "rawOffset": 150087168,
       "rawSize": 1024,
-      "virtualAddress": 169840640,
+      "virtualAddress": 160907264,
       "virtualSize": 594
     }
   ],
-  "sha256": "8fbf84d07d0477768f37842d9b947b56daadd5c5af112cb15a5f81fa5c3d1f5b",
+  "sha256": "19eac8f830837a0f9cd2b966131bf9e59309b68c784d3bd69616d23228e815ff",
   "signing": {
     "certificates": [
       {
         "revision": 512,
-        "sha256": "35e789901aec763daced2c561587b853663d6a8bd704b81f6bba108edf84c019",
+        "sha256": "d6af48a55f6f07ed27d49048eac5bc82f117d3a79da9be70ef1fce5380abd4d9",
         "size": 10704,
         "type": 2
       }
@@ -140,8 +140,8 @@
   "versionResource": {
     "fileFlags": 0,
     "fileType": 1,
-    "fileVersion": "0.751.0.40487",
-    "productVersion": "0.751.0.40487"
+    "fileVersion": "0.751.0.40490",
+    "productVersion": "0.751.0.40490"
   },
   "warnings": []
 }

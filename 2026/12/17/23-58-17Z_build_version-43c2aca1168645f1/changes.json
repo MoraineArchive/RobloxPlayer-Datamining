@@ -1,0 +1,336 @@
+{
+  "build": {
+    "engineRevision": 1,
+    "guid": "version-43c2aca1168645f1",
+    "manifestFiles": 2864,
+    "packages": 22,
+    "version": "0.751.0.7511594"
+  },
+  "datasets": {
+    "Build": {
+      "current": "f2a43ca787ca8287ac8f2fe51c0ac9b74fa134e06979dc1ff93dba74631fad36",
+      "files": {
+        "added": [],
+        "changed": [
+          "FileManifest.json",
+          "Packages.json",
+          "metadata.json",
+          "version.json"
+        ],
+        "removed": [],
+        "unchanged": 0
+      },
+      "previous": "4260030fa96571f503d4b90f532beeb53c1b058bdac9dbfe9f8cfab0e65366e3",
+      "semantic": {
+        "files": {
+          "added": [],
+          "changed": [
+            "ExtraContent/models/CrossExpVoiceDataModelPatch/CrossExpVoiceDataModelPatch.rbxm",
+            "ExtraContent/models/InExperience/InExperience.rbxm",
+            "ExtraContent/models/InExperience/InExperience_checksum",
+            "ExtraContent/models/UniversalApp/UniversalApp.rbxm",
+            "ExtraContent/models/UniversalApp/UniversalApp_checksum",
+            "RobloxCrashHandler.exe",
+            "RobloxPlayerBeta.dll",
+            "RobloxPlayerBeta.exe",
+            "content/configs/InExperiencePatchConfig/InExperiencePatchConfig.json",
+            "content/configs/UniversalAppPatchConfig/UniversalAppPatchConfig.json"
+          ],
+          "removed": [],
+          "unchanged": 2854
+        },
+        "packages": {
+          "added": [],
+          "changed": [
+            {
+              "after": {
+                "checksum": "844a61f9074fb66297bb51c3f9a4f457",
+                "compressedSize": 144393692,
+                "name": "RobloxApp.zip",
+                "uncompressedSize": 182209067
+              },
+              "before": {
+                "checksum": "8b26d046e8044fc19ce50a9fdaaf12a7",
+                "compressedSize": 144236594,
+                "name": "RobloxApp.zip",
+                "uncompressedSize": 181872171
+              },
+              "name": "RobloxApp.zip"
+            },
+            {
+              "after": {
+                "checksum": "4a39ca77763aebfa54caf424c6ecf1d8",
+                "compressedSize": 13890000,
+                "name": "RobloxPlayerInstaller.exe",
+                "uncompressedSize": 13890000
+              },
+              "before": {
+                "checksum": "b765e782fd526dd5953a2bbdb7f042a1",
+                "compressedSize": 13890000,
+                "name": "RobloxPlayerInstaller.exe",
+                "uncompressedSize": 13890000
+              },
+              "name": "RobloxPlayerInstaller.exe"
+            },
+            {
+              "after": {
+                "checksum": "adc78bf5e613ab966a26bc21e58b2175",
+                "compressedSize": 83405,
+                "name": "WebView2.zip",
+                "uncompressedSize": 166000
+              },
+              "before": {
+                "checksum": "1ad253e69bc95a950a5b69505e0aebaa",
+                "compressedSize": 83405,
+                "name": "WebView2.zip",
+                "uncompressedSize": 166000
+              },
+              "name": "WebView2.zip"
+            },
+            {
+              "after": {
+                "checksum": "a3677d0158f604d42b190038dadd000f",
+                "compressedSize": 307060,
+                "name": "content-configs.zip",
+                "uncompressedSize": 1807100
+              },
+              "before": {
+                "checksum": "06a47db4e3db12ee098f891b6b6cdd47",
+                "compressedSize": 307059,
+                "name": "content-configs.zip",
+                "uncompressedSize": 1807100
+              },
+              "name": "content-configs.zip"
+            },
+            {
+              "after": {
+                "checksum": "451ef16fd674a3419e43eca0ccc6eda5",
+                "compressedSize": 31634452,
+                "name": "extracontent-models.zip",
+                "uncompressedSize": 31712513
+              },
+              "before": {
+                "checksum": "aec50c80d76f27545a7b0d1c4eb4d94b",
+                "compressedSize": 31634458,
+                "name": "extracontent-models.zip",
+                "uncompressedSize": 31712412
+              },
+              "name": "extracontent-models.zip"
+            },
+            {
+              "after": {
+                "checksum": "893b7958397d053846cfc8b047e171a6",
+                "compressedSize": 142498,
+                "name": "ssl.zip",
+                "uncompressedSize": 248842
+              },
+              "before": {
+                "checksum": "b3802c85ec9028e3dd175303ad38e66d",
+                "compressedSize": 142498,
+                "name": "ssl.zip",
+                "uncompressedSize": 248842
+              },
+              "name": "ssl.zip"
+            }
+          ],
+          "removed": [],
+          "unchanged": 16
+        }
+      }
+    },
+    "FastVariables": {
+      "current": "d978f26cac4d9a6295fdaeec4ca9b3ab48ba594530a604cd0b10505ffb416fb5",
+      "files": {
+        "added": [],
+        "changed": [
+          "combined.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 2
+      },
+      "previous": "8e4c82f38c637bcf283ff174b3ebd5661ac518ed7b283bea1ed706dc2e56bfd5",
+      "semantic": {
+        "variables": {
+          "added": [],
+          "changed": [
+            "C++:DFFlagSoundServiceMockOutputDevices",
+            "C++:DFIntGameNetLocalSpaceMaxSendIndex",
+            "C++:DFIntIpv6ConnectAttemptCount",
+            "C++:DFIntIpv6ConnectTimeoutMs",
+            "C++:DFStringVideoUsageLabelAllowlistCsv",
+            "C++:FFlagAvatarCreationServiceMockSelfieInput",
+            "C++:FFlagCollectionServiceTagAddedRemovedOnInstanceSignals",
+            "C++:FFlagDebugEnableLocalAppUpdateChecks",
+            "C++:FFlagDebugEnableTestCoordinatorService",
+            "C++:FFlagDebugEnableTestServiceDeterministicCapture",
+            "C++:FFlagDebugEnableTestServiceVideoCapture",
+            "C++:FFlagDebugUTPController",
+            "C++:FFlagFeatureMatchingEnabled",
+            "C++:FFlagFeatureMatchingSearchEnabled",
+            "C++:FFlagLCQualityValidation",
+            "C++:FFlagLDP1124PluginIdentityHandle",
+            "C++:FFlagLuauExpressionReferencesMethod",
+            "C++:FFlagPerformanceControlHarmonyMemoryPressureCallbackEnabled",
+            "C++:FFlagUGCValidateCurveAnimationRenderedFrames",
+            "C++:FFlagUGCValidateInstanceTreesEquivalent",
+            "C++:FFlagUGCValidatePropertiesSensible",
+            "C++:FFlagUGCValidateSerializeExcludeCollisionPhysics",
+            "C++:FFlagVideoCaptureServiceMockInput",
+            "C++:FFlagVoiceUseWebRTCSession",
+            "C++:FStringDebugRenderingTestVideoCapturePath",
+            "C++:FStringDebugUTPLauncherWebSocketUri",
+            "C++:FStringLogReporterSentryDsn",
+            "C++:FStringPerformanceControlIncludedTunables",
+            "C++:FStringSlimTranscoderResourcePath",
+            "C++:FStringTextureTranscodeRollout"
+          ],
+          "removed": [],
+          "unchanged": 0
+        }
+      }
+    },
+    "LiveSettings": {
+      "current": "fde3390d024b1cc7a79a407b4195477cc3a8486ffa7c666d5e81ec476d9e018d",
+      "files": {
+        "added": [],
+        "changed": [
+          "current.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 0
+      },
+      "previous": "ffdf0dc4941e60c2ab9264dc244df6d04f3e069741aab2d74a83faa61442b93c",
+      "semantic": {
+        "added": [
+          "DFFlagPopLatencyProbeIpv6_IXP",
+          "DFIntBatchWorkflowRefreshMaxWaitMs_Staged",
+          "DFIntBatchWorkflowRefreshMinWaitMs_Staged",
+          "DFIntFriendsCallingAudioQualityCaptureDelayMaxMs",
+          "DFIntFriendsCallingAudioQualityCaptureDelayMinMs",
+          "DFIntMCPCaptureRetentionSeconds",
+          "DFIntPopLatencyProbeWarmupBursts_IXP",
+          "FFlagAdsSkipRaycastOnFailedVisibilityCheck",
+          "FFlagFRMCullPixelsMainViewHighQL",
+          "FFlagFRMLockstepIncludeMsaa4x",
+          "FFlagHarmonyMemoryPressureApi_UniverseFilter",
+          "FFlagMetalBatchPresentTelemetry_Staged",
+          "FFlagSocialTabsPageDockedPanelSafeArea2",
+          "FStringCrashUploadToSentryAndroidMinidumpUrl_Staged"
+        ],
+        "changed": [
+          {
+            "after": "310000",
+            "before": "199930",
+            "name": "DFIntDeferredRbxmDownloadFetchTimeoutMs"
+          },
+          {
+            "after": "dbe6f4924e465b9da9f7a9c88d2397a6f04b70bf",
+            "before": "3d4da40adbc58abf22cde0188d455de5d01f38f6",
+            "name": "DFStringFlagRepoGitHashDynamicString"
+          },
+          {
+            "after": "2026-12-17T23:55:01.968Z",
+            "before": "2026-12-17T22:43:15.986Z",
+            "name": "DFStringFlipTimeStampDynamicString"
+          },
+          {
+            "after": "True;SteadyState;10;15;Rollout;100;30;SteadyState;100;75;Promote;2026-12-17T23:16:30",
+            "before": "True;SteadyState;10;30;Revert;2026-12-17T22:34:10",
+            "name": "FFlagSimAdaptiveTimestepSolverBodyData_Staged"
+          },
+          {
+            "after": "dbe6f4924e465b9da9f7a9c88d2397a6f04b70bf",
+            "before": "3d4da40adbc58abf22cde0188d455de5d01f38f6",
+            "name": "FStringFlagRepoGitHashFastString"
+          },
+          {
+            "after": "2026-12-17T23:55:01.968Z",
+            "before": "2026-12-17T22:43:15.986Z",
+            "name": "FStringFlipTimeStampFastString"
+          },
+          {
+            "after": "https://client-assets.roblox.com/scripts/libmp/",
+            "before": "https://assets.create.roblox.com/assets/scripts/libmp/10072026/",
+            "name": "FStringLibMpHtmlAssetsBaseUrl"
+          }
+        ],
+        "removed": [
+          "DFIntDeferredRbxmDownloadFetchTimeoutMs_Staged",
+          "DFIntFriendsCallingAudioQualityCaptureDelayMaxMs_Staged",
+          "DFIntFriendsCallingAudioQualityCaptureDelayMinMs_Staged",
+          "DFIntMCPCaptureRetentionSeconds_Staged",
+          "FFlagAdsSkipRaycastOnFailedVisibilityCheck_Staged",
+          "FFlagFRMCullPixelsMainViewHighQL_Staged",
+          "FFlagFRMLockstepIncludeMsaa4x_Staged",
+          "FFlagSocialTabsPageDockedPanelSafeArea2_Staged",
+          "FStringLibMpHtmlAssetsBaseUrl_Staged"
+        ],
+        "unchanged": 27724
+      }
+    },
+    "LuaPackages": {
+      "current": "fa76ffe71d7a927cabcc393a9031ba381f0954302f115991fc165f4e1358d30d",
+      "files": {
+        "added": [],
+        "changed": [
+          "content-configs/InExperiencePatchConfig/InExperiencePatchConfig.json",
+          "content-configs/UniversalAppPatchConfig/UniversalAppPatchConfig.json",
+          "extracontent-models/CrossExpVoiceDataModelPatch/CrossExpVoiceDataModelPatch/instances.json",
+          "extracontent-models/InExperience/InExperience/instances.json",
+          "extracontent-models/UniversalApp/UniversalApp/instances.json",
+          "index.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 100
+      },
+      "previous": "9a123080a58199d3a917a0e2b8aa8048f75410274b77c462068f00ad318f95ae",
+      "semantic": {
+        "localizations": [],
+        "sources": {
+          "added": [],
+          "changed": [],
+          "removed": [],
+          "unchanged": 0
+        }
+      }
+    },
+    "Native": {
+      "current": "675789ec113d795021f5c718c2bfccdecfe12fdeac9cbeb33006e41b594b2519",
+      "files": {
+        "added": [],
+        "changed": [
+          "metadata.json",
+          "pe.json",
+          "strings/ascii.txt",
+          "strings/identifiers.txt",
+          "strings/utf16.txt",
+          "strings/utf8.txt"
+        ],
+        "removed": [],
+        "unchanged": 8
+      },
+      "previous": "7494d615ffcfd9ebe059cb5425f02a97834132d23b15d8a533352c546a71755c",
+      "semantic": null
+    },
+    "Web": {
+      "current": "a90e8f3ab64c4d3ca9a53f3bd0705d446108f5df067b313dacdf174f640933d0",
+      "files": {
+        "added": [],
+        "changed": [
+          "assets.json",
+          "js.rbxcdn.com/page-0/CoreUtilities.js",
+          "js.rbxcdn.com/page-1/CoreUtilities.js",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 220
+      },
+      "previous": "3b6c8517fa6afbb9d46edb2b20182567a25a15d2a1d620fb526c7c9e6e86ad9f",
+      "semantic": null
+    }
+  },
+  "schemaVersion": 1
+}

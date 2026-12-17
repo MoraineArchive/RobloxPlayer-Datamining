@@ -2,51 +2,51 @@
   "observationMode": "live",
   "provenance": [
     {
-      "buildGuid": "version-dd5930ab197f4590",
-      "bytes": 307059,
+      "buildGuid": "version-43c2aca1168645f1",
+      "bytes": 307060,
       "derivedFrom": "content-configs.zip",
-      "sha256": "7fb0d33be1a3caa89f1152317b6d94ab6831e929efcda3fad9c7cb967fb3f83f",
+      "sha256": "4a1d840ce684729d04d86b7d11c83bc6d8a3456a380b029413573ea97e1c54f6",
       "sourceType": "derived-official",
-      "sourceUrl": "https://setup.rbxcdn.com/version-dd5930ab197f4590-content-configs.zip"
+      "sourceUrl": "https://setup.rbxcdn.com/version-43c2aca1168645f1-content-configs.zip"
     },
     {
-      "buildGuid": "version-dd5930ab197f4590",
+      "buildGuid": "version-43c2aca1168645f1",
       "bytes": 620166,
       "derivedFrom": "content-models.zip",
       "sha256": "bd9d84b18399042e0478ccdc989081d48a82279a498b36efaa197a317e01df76",
       "sourceType": "derived-official",
-      "sourceUrl": "https://setup.rbxcdn.com/version-dd5930ab197f4590-content-models.zip"
+      "sourceUrl": "https://setup.rbxcdn.com/version-43c2aca1168645f1-content-models.zip"
     },
     {
-      "buildGuid": "version-dd5930ab197f4590",
+      "buildGuid": "version-43c2aca1168645f1",
       "bytes": 2784087,
       "derivedFrom": "extracontent-luapackages.zip",
       "sha256": "bd2fe42ce20da5fcf5823788b8bd0ad70d24c992720872c952e50c435616cdfb",
       "sourceType": "derived-official",
-      "sourceUrl": "https://setup.rbxcdn.com/version-dd5930ab197f4590-extracontent-luapackages.zip"
+      "sourceUrl": "https://setup.rbxcdn.com/version-43c2aca1168645f1-extracontent-luapackages.zip"
     },
     {
-      "buildGuid": "version-dd5930ab197f4590",
-      "bytes": 31634458,
+      "buildGuid": "version-43c2aca1168645f1",
+      "bytes": 31634452,
       "derivedFrom": "extracontent-models.zip",
-      "sha256": "bb38f6a61d8c141d6fee6735574886e1e30a10accb58d141aefc6ca53f837492",
+      "sha256": "b15a95e50167350f2fa717a5036279ad16cf64eb993f4185179e8f61d3621430",
       "sourceType": "derived-official",
-      "sourceUrl": "https://setup.rbxcdn.com/version-dd5930ab197f4590-extracontent-models.zip"
+      "sourceUrl": "https://setup.rbxcdn.com/version-43c2aca1168645f1-extracontent-models.zip"
     },
     {
-      "buildGuid": "version-dd5930ab197f4590",
+      "buildGuid": "version-43c2aca1168645f1",
       "bytes": 599851,
       "derivedFrom": "extracontent-translations.zip",
       "sha256": "8f7a11dd205835f032e64cf2dde927b5a2825937e55b1672e2c0b1cc65c681a7",
       "sourceType": "derived-official",
-      "sourceUrl": "https://setup.rbxcdn.com/version-dd5930ab197f4590-extracontent-translations.zip"
+      "sourceUrl": "https://setup.rbxcdn.com/version-43c2aca1168645f1-extracontent-translations.zip"
     }
   ],
   "reason": "Some distributed models contain bytecode rather than original script source.",
   "status": "partial",
   "summary": {
     "engineRevision": 1,
-    "guid": "version-dd5930ab197f4590",
+    "guid": "version-43c2aca1168645f1",
     "localizationFiles": 29,
     "models": 16,
     "packages": 5,
