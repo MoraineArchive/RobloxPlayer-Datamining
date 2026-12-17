@@ -1,0 +1,24 @@
+{
+  "archivePath": "2026/12/17/02-31-37Z_datasets",
+  "commit": {
+    "body": "LiveSettings files +0 ~1 -0\nWeb files          +10 ~2 -3\nLiveSettings       +32 ~7 -34",
+    "subject": "17 December 2026 - Datamining update"
+  },
+  "findings": {
+    "new": 0,
+    "updated": 0
+  },
+  "guid": "version-dd5930ab197f4590",
+  "id": "759859fc6f18f45454eb24524ac9f863d79bede00a027de929f245ad2c3a8f45",
+  "observedAt": "2026-12-17T02:31:37.357Z",
+  "product": "Player",
+  "schemaVersion": 1,
+  "surfaces": [
+    "LiveSettings",
+    "Web"
+  ],
+  "target": "WindowsPlayer",
+  "type": "datasets.changed",
+  "upstreamChange": true,
+  "version": "0.751.0.7511591"
+}

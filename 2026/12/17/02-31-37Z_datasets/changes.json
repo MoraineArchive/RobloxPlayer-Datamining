@@ -1,0 +1,165 @@
+{
+  "build": {
+    "engineRevision": 1,
+    "guid": "version-dd5930ab197f4590",
+    "manifestFiles": 2864,
+    "packages": 22,
+    "version": "0.751.0.7511591"
+  },
+  "datasets": {
+    "LiveSettings": {
+      "current": "ba5b44157b461b89583a76fd1668a243266151dd1ea175923d91a1dd527b95fc",
+      "files": {
+        "added": [],
+        "changed": [
+          "current.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 0
+      },
+      "previous": "06eccd654df017f56a72b7c1ab2afefeaf915b7ffc766a65b3d8a03028a3e147",
+      "semantic": {
+        "added": [
+          "DFFlagAnimRigLabelDedupe",
+          "DFFlagCLI240100",
+          "DFFlagCLI241487",
+          "DFFlagFriendsCallingAudioQualityCaptureEnabled",
+          "DFFlagHttpServiceBlockRawIpLiterals2",
+          "DFFlagRbxTransportDummyServerIgnorePings",
+          "DFIntFriendsCallingAudioQualitySampleRateThousandths",
+          "DFIntHarmonyMemorySignalThrottleHundredthsPercent",
+          "FFlagBuildChatKeepSentImagePreviews",
+          "FFlagBuildExperienceComposerFtuxDictationLayout",
+          "FFlagCrashMetricFloorAtDefaultMemoryBuffer",
+          "FFlagDMCTComputeTeardownEnabled",
+          "FFlagDisableLegacyReportToDiag",
+          "FFlagFixCLI241477",
+          "FFlagFixCLI243883",
+          "FFlagGraphicsGLErrorOnBeginFrame",
+          "FFlagGraphicsVulkanVideoMemoryFromHeaps",
+          "FFlagGuiServiceSelectionRenderWeakCapture",
+          "FFlagLuaAppInterstitialAdViewableFrameCap",
+          "FFlagPreferIpv6WhenFaster_IXP",
+          "FFlagSimBufferZoneExpansionPolicyFromHost",
+          "FFlagSimDataRegistryFixes",
+          "FFlagSimRaycastBatchFullLaneMask",
+          "FFlagSimRemoveSRBRefreshDependencyOnBody2",
+          "FFlagSimWorldCachedServerAuthority",
+          "FFlagSlimLoadBalancerUseMemoryTierPolicy",
+          "FFlagStartupMessagePassOsVersionParams",
+          "FFlagUniverseRateLimitBypassEnabled",
+          "FFlagUseRbxTransportClient3_IXP",
+          "FFlagVulkanAllocatorTrackDeviceMemory",
+          "FIntDestroyLuaAppV2ThresholdMB",
+          "FStringRenderWebGpuMsaaDenyList"
+        ],
+        "changed": [
+          {
+            "after": "6a02a9d7fbf36b2e61ee0f601c86a86a424021be",
+            "before": "6f7aed9956c355ee09d04dc65da94cf29248d61d",
+            "name": "DFStringFlagRepoGitHashDynamicString"
+          },
+          {
+            "after": "2026-12-17T02:28:07.062Z",
+            "before": "2026-12-17T00:48:05.501Z",
+            "name": "DFStringFlipTimeStampDynamicString"
+          },
+          {
+            "after": "False",
+            "before": "True",
+            "name": "FFlagAuroraScriptPreventUpload"
+          },
+          {
+            "after": "False",
+            "before": "True",
+            "name": "FFlagEnableSubTabOverride"
+          },
+          {
+            "after": "6a02a9d7fbf36b2e61ee0f601c86a86a424021be",
+            "before": "6f7aed9956c355ee09d04dc65da94cf29248d61d",
+            "name": "FStringFlagRepoGitHashFastString"
+          },
+          {
+            "after": "2026-12-17T02:28:07.062Z",
+            "before": "2026-12-17T00:48:05.501Z",
+            "name": "FStringFlipTimeStampFastString"
+          },
+          {
+            "after": "Social.ConnectionsHub,App.AppPerf.Regression,AvatarMarketplace.SearchPageWidgetPlatform,AvatarMarketplace.Sorts,Consoles.App,DesignSystem.Font,ExperienceDetailPage.EnableSubscriptionPurchase,Growth.Notifications.GameInviteMenu,Notification.Toast,PlayerApp.GameJoin.UX,PlayerApp.HomepageUpsell.PhoneVerificationEntry,PlayerApp.HomePageUpsell.VNGApp,PlayerApp.Logout,PlayerApp.OmniSearchResultsPage.UX.Exposure,PlayerApp.PhoneVerification.Android,PlayerApp.PhoneVerification.iOS,Revenue.UA.Gamepass.RobuxUpsell,Universality.AppNav,Social.ProfileViewSocialLinks,Social.JoinGameCardViewProfile,HomePage.UpsellCard,AvatarMarketplace.WidgetPlatformSorts,Universality.FoundationColors,Universality.AppNav.2,AvatarExperience.UA.ActionBarView,Universality.MorePage,UniversalApp.MoreLayout.Exposure,Experience.Menu.Settings.Exposure,PlayerApp.HomePage.UX.TileLayer,Social.FriendsCarouselAddFriendsEntry,Social.PartyRollout,PlayerApp.HomePage.UX.WholePageRanking,Social.PartyVoice,PlatformExcellence.Consoles.Features,ProfileQRCodeScannerLayer,AvatarExperience.UA.SearchView,Social.ViewFriendSortInGameFriends,Social.AppChat,Social.CommunityProfileView,UIEcosystem.User,InExperience.Performance,CreatorSuccess.VirtualEvents,ContactImporter.DevicePermissionNeededModal.Exposure,PlayerApp.ConsoleAndVR.HomePage.UX.TileLayer,PlayerApp.Homepage.Serving.SDUI,Experience.Menu.VR,UIEcosystem.User.Migration,User.Communication.ConsoleVoice,Social.RM,Party.Coordination.ExperienceJoin2,PlayerApp.GameDetailsPage.Exposure,CoreServices.Thumbnail.ServeThumbnailsFromEdge,Experience.Menu.HelpPage.Exposure,Social.ProfilePeekView.Secondary,Economy.DeveloperMonetization.EdpVirtualProductsRanking,Universality.MorePage.Access,Party.ConversationPage,Party.PartySheet,Party.LandingPage,Party.EntryPoint,Party.Toast,Party.Push,PlayerApp.Badges.Exposure,Party.Coordination.UnifyCoplay,Social.SelfUserProfileCompletion,PartySchedule,AvatarMarketplace.TimedOption,ExperienceChat.SystemMessages,Portal.UniverseChat.NewInputBar-1781035962,AvatarExperience.UA.AllViews.Secondary,P13N.TopCharts.ChartsMigration,Social.MomentsMigration,Discovery.Homepage.NotInterestedCoachmark.Exposure,Ads.RewardedAds.PlayWithRewardBeta.Android,PlayerApp.Homepage.Serving.Evidence,PlayerApp.Homepage.Serving.EvidenceV2,Party.Coordination.ExperienceJoin3,PlayerApp.SearchResultsPage.PowerSearch,UniversalApp.PageLoad,UniverseChat.PresetChatAutocomplete,UniversalApp.SettingsRootPage,Ads.GamePreviewVideo,User.Communication.JoinGame.HasChatAccess.UserId,Economy.DeveloperMonetization.EdpStorePreview,Economy.DeveloperMonetization.UnifiedGameItemRanking,Economy.DeveloperMonetization.Omnisearch,AvatarMarketplace.RelevanceRecommendations",
+            "before": "Social.ConnectionsHub,App.AppPerf.Regression,AvatarMarketplace.SearchPageWidgetPlatform,AvatarMarketplace.Sorts,Consoles.App,DesignSystem.Font,ExperienceDetailPage.EnableSubscriptionPurchase,Growth.Notifications.GameInviteMenu,Notification.Toast,PlayerApp.GameJoin.UX,PlayerApp.HomepageUpsell.PhoneVerificationEntry,PlayerApp.HomePageUpsell.VNGApp,PlayerApp.Logout,PlayerApp.OmniSearchResultsPage.UX.Exposure,PlayerApp.PhoneVerification.Android,PlayerApp.PhoneVerification.iOS,Revenue.UA.Gamepass.RobuxUpsell,Universality.AppNav,Social.ProfileViewSocialLinks,Social.JoinGameCardViewProfile,HomePage.UpsellCard,AvatarMarketplace.WidgetPlatformSorts,Universality.FoundationColors,Universality.AppNav.2,AvatarExperience.UA.ActionBarView,Universality.MorePage,UniversalApp.MoreLayout.Exposure,Experience.Menu.Settings.Exposure,PlayerApp.HomePage.UX.TileLayer,Social.FriendsCarouselAddFriendsEntry,Social.PartyRollout,PlayerApp.HomePage.UX.WholePageRanking,Social.PartyVoice,PlatformExcellence.Consoles.Features,ProfileQRCodeScannerLayer,AvatarExperience.UA.SearchView,Social.ViewFriendSortInGameFriends,Social.AppChat,Social.CommunityProfileView,UIEcosystem.User,InExperience.Performance,CreatorSuccess.VirtualEvents,ContactImporter.DevicePermissionNeededModal.Exposure,PlayerApp.ConsoleAndVR.HomePage.UX.TileLayer,PlayerApp.Homepage.Serving.SDUI,Experience.Menu.VR,UIEcosystem.User.Migration,User.Communication.ConsoleVoice,Social.RM,Party.Coordination.ExperienceJoin2,PlayerApp.GameDetailsPage.Exposure,CoreServices.Thumbnail.ServeThumbnailsFromEdge,Experience.Menu.HelpPage.Exposure,Social.ProfilePeekView.Secondary,Economy.DeveloperMonetization.EdpVirtualProductsRanking,Universality.MorePage.Access,Party.ConversationPage,Party.PartySheet,Party.LandingPage,Party.EntryPoint,Party.Toast,Party.Push,PlayerApp.Badges.Exposure,Party.Coordination.UnifyCoplay,Social.SelfUserProfileCompletion,PartySchedule,AvatarMarketplace.TimedOption,ExperienceChat.SystemMessages,Portal.UniverseChat.NewInputBar-1781035962,AvatarExperience.UA.AllViews.Secondary,P13N.TopCharts.ChartsMigration,Social.MomentsMigration,Discovery.Homepage.NotInterestedCoachmark.Exposure,Ads.RewardedAds.PlayWithRewardBeta.Android,PlayerApp.Homepage.Serving.Evidence,PlayerApp.Homepage.Serving.EvidenceV2,Party.Coordination.ExperienceJoin3,PlayerApp.SearchResultsPage.PowerSearch,UniversalApp.PageLoad,UniverseChat.PresetChatAutocomplete,UniversalApp.SettingsRootPage,Ads.GamePreviewVideo,User.Communication.JoinGame.HasChatAccess.UserId,Economy.DeveloperMonetization.EdpStorePreview,Economy.DeveloperMonetization.UnifiedGameItemRanking,Economy.DeveloperMonetization.Omnisearch",
+            "name": "FStringIxpNewLayersForRegistration"
+          }
+        ],
+        "removed": [
+          "DFFlagAnimRigLabelDedupe_Staged",
+          "DFFlagCLI240100_Staged",
+          "DFFlagCLI241487_Staged",
+          "DFFlagFriendsCallingAudioQualityCaptureEnabled_Staged",
+          "DFFlagHttpServiceBlockRawIpLiterals2_Staged",
+          "DFFlagRbxTransportDummyServerIgnorePings_Staged",
+          "DFIntFriendsCallingAudioQualitySampleRateThousandths_Staged",
+          "DFIntHarmonyMemorySignalThrottleHundredthsPercent_Staged",
+          "FFlagAuroraScriptPreventUpload_Staged",
+          "FFlagBuildChatKeepSentImagePreviews_Staged",
+          "FFlagBuildExperienceComposerFtuxDictationLayout_Staged",
+          "FFlagCrashMetricFloorAtDefaultMemoryBuffer_Staged",
+          "FFlagDMCTComputeTeardownEnabled_Staged",
+          "FFlagDisableLegacyReportToDiag_Staged",
+          "FFlagEnableSubTabOverride_Staged",
+          "FFlagFixCLI241477_Staged",
+          "FFlagFixCLI243883_Staged",
+          "FFlagGraphicsGLErrorOnBeginFrame_Staged",
+          "FFlagGraphicsVulkanVideoMemoryFromHeaps_Staged",
+          "FFlagGuiServiceSelectionRenderWeakCapture_Staged",
+          "FFlagLuaAppInterstitialAdViewableFrameCap_Staged",
+          "FFlagSimBufferZoneExpansionPolicyFromHost_Staged",
+          "FFlagSimDataRegistryFixes_Staged",
+          "FFlagSimRaycastBatchFullLaneMask_Staged",
+          "FFlagSimRemoveSRBRefreshDependencyOnBody2_Staged",
+          "FFlagSimWorldCachedServerAuthority_Staged",
+          "FFlagSlimLoadBalancerUseMemoryTierPolicy_Staged",
+          "FFlagStartupMessagePassOsVersionParams_Staged",
+          "FFlagUniverseRateLimitBypassEnabled_Staged",
+          "FFlagVulkanAllocatorTrackDeviceMemory_Staged",
+          "FIntDestroyLuaAppV2ThresholdMB_Staged",
+          "FIntPerformanceControlCrashMetricPostProcessingAlgorithmType2_Staged",
+          "FStringIxpNewLayersForRegistration_Staged",
+          "FStringRenderWebGpuMsaaDenyList_Staged"
+        ],
+        "unchanged": 27643
+      }
+    },
+    "Web": {
+      "current": "6eddce53fd6cc58907fa54ff752e114afa467ca9a7f9e7f894e473cc818eced3",
+      "files": {
+        "added": [
+          "js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Authentication.LogoutModal.js",
+          "js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Authentication.Passkey.js",
+          "js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.Recommendations.js",
+          "js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.ShopDialog.js",
+          "js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Purchasing.RedeemGameCard.js",
+          "js.rbxcdn.com/page-0/Navigation.js",
+          "js.rbxcdn.com/page-0/PresenceRegistration.js",
+          "js.rbxcdn.com/page-0/ReactLanding.js",
+          "js.rbxcdn.com/page-0/SearchLandingPage.js",
+          "js.rbxcdn.com/page-0/UserProfiles.js"
+        ],
+        "changed": [
+          "assets.json",
+          "js.rbxcdn.com/page-0/pageEnd.js",
+          "metadata.json"
+        ],
+        "removed": [
+          "js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.SduiLandingPage.js",
+          "js.rbxcdn.com/page-0/PromptsOrchestrator.js",
+          "js.rbxcdn.com/page-0/SduiLandingPage.js"
+        ],
+        "unchanged": 218
+      },
+      "previous": "9b2e255c02d60d4bc235e1355e0fc488d5215febb7f321ebb9b8a96adf1fe550",
+      "semantic": null
+    }
+  },
+  "schemaVersion": 1
+}
