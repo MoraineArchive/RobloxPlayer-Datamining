@@ -1,0 +1,445 @@
+[![Moraine Roblox Datamining](https://github.com/MoraineArchive/Moraine-asset/blob/main/roblox/banner_roblox.png?raw=true)](https://github.com/MoraineArchive/Moraine-asset/blob/main/roblox/banner_roblox.png)
+
+# Roblox Player Datamining Diff
+
+**Observed:** 17/12/2026, 01:51:04 CET (00:51:04 UTC)
+
+## LiveSettings
+
+**File changes:** +0 ~1 -0
+
+- **Changed:** [`current.json`](../../../../current/LiveSettings/current.json)
+
+### Values
+
+- **Added:** `DFFlagAcceptInterProcessRequestsByContent`
+- **Added:** `DFFlagAnimRigLabelDedupe_Staged`
+- **Added:** `DFFlagCLI214901`
+- **Added:** `DFFlagCLI240100_Staged`
+- **Added:** `DFFlagCLI241487_Staged`
+- **Added:** `DFFlagCLI242074`
+- **Added:** `DFFlagCLI242732`
+- **Added:** `DFFlagCLI243025H`
+- **Added:** `DFFlagCLI246240`
+- **Added:** `DFFlagFriendsCallingAudioQualityCaptureEnabled_Staged`
+- **Added:** `DFFlagHttpServiceBlockRawIpLiterals2_Staged`
+- **Added:** `DFFlagOCFixClipBadPoly`
+- **Added:** `DFFlagRakNetIgnoreNakForAckedPackets`
+- **Added:** `DFFlagRbxTransportDummyServerIgnorePings_Staged`
+- **Added:** `DFFlagSDLGamepadBackendTelemetry`
+- **Added:** `DFFlagScreenshotCatchErrorsAndInvalidDimensions`
+- **Added:** `DFFlagSimCLI243958`
+- **Added:** `DFFlagSimMeshDecompValidateDecode`
+- **Added:** `DFFlagSummarizeErrorsPastShutdownDeadline`
+- **Added:** `DFFlagTM2FixOrthoTextureResolutionScale`
+- **Added:** `DFFlagTeleportJoinDataAuthKeyTelemetry`
+- **Added:** `DFFlagVoxelGridFragmentChunkLevelBound`
+- **Added:** `DFIntFriendsCallingAudioQualitySampleRateThousandths_Staged`
+- **Added:** `DFIntHarmonyMemorySignalThrottleHundredthsPercent_Staged`
+- **Added:** `DFIntProductInfoBatchingMaxSize_PlaceFilter`
+- **Added:** `FFlagAuroraScriptPreventUpload_Staged`
+- **Added:** `FFlagAvatarReadBundledScriptsViaAssetReader_Staged`
+- **Added:** `FFlagBuildChatAttachTextFiles2`
+- **Added:** `FFlagBuildChatAttachmentMenu`
+- **Added:** `FFlagBuildChatAttachmentTelemetry`
+- **Added:** `FFlagBuildChatAttachmentTileShiftBackground`
+- **Added:** `FFlagBuildChatAttachmentsInComposer`
+- **Added:** `FFlagBuildChatCaptureUploadConsistency`
+- **Added:** `FFlagBuildChatCapturesMaxImagesMessage`
+- **Added:** `FFlagBuildChatCompactMessageAttachments`
+- **Added:** `FFlagBuildChatKeepSentImagePreviews_Staged`
+- **Added:** `FFlagBuildChatLimitAndroidComposerText`
+- **Added:** `FFlagBuildChatPromptAttachmentTelemetry`
+- **Added:** `FFlagBuildExperienceChatAccordionScrollAnchor`
+- **Added:** `FFlagBuildExperienceCompactEmptyState`
+- **Added:** `FFlagBuildExperienceComposerFtuxDictationLayout_Staged`
+- **Added:** `FFlagBuildExperienceInertResourceAttachmentChip`
+- **Added:** `FFlagBuildExperienceLibraryAppTheme`
+- **Added:** `FFlagBuildExperienceLibraryFolderIcon`
+- **Added:** `FFlagBuildExperienceLibraryHeaderTopPadding`
+- **Added:** `FFlagBuildExperienceModelPickerChipShrink`
+- **Added:** `FFlagBuildExperiencePlaytestAppTheme`
+- **Added:** `FFlagBuildExperiencePromptIsInExperienceTelemetry`
+- **Added:** `FFlagBuildLibraryAttachPhotosAndFiles`
+- **Added:** `FFlagBuildModeLaunchKeepsWrittenPayload`
+- **Added:** `FFlagCLI242965`
+- **Added:** `FFlagCaptureServiceFixUploadCompletionCallbacks`
+- **Added:** `FFlagCrashMetricFloorAtDefaultMemoryBuffer_Staged`
+- **Added:** `FFlagCreationDBSkipSaveHooksWithoutTracking`
+- **Added:** `FFlagDMCTComputeTeardownEnabled_Staged`
+- **Added:** `FFlagDeprecatePlaceVersionHistoryController`
+- **Added:** `FFlagDiffFilterComparesSavedDeprecatedProperties`
+- **Added:** `FFlagDisableLegacyReportToDiag_Staged`
+- **Added:** `FFlagDmDiffCompareProtectedStringByContent`
+- **Added:** `FFlagDurationLoggerMemoryTrackingFields`
+- **Added:** `FFlagEnableLandingPageShareLink`
+- **Added:** `FFlagEnableSubTabOverride_Staged`
+- **Added:** `FFlagEnableVoiceChatDevConsoleTab3`
+- **Added:** `FFlagFixCLI241477_Staged`
+- **Added:** `FFlagFixCLI243883_Staged`
+- **Added:** `FFlagFixVideoCaptureDRSUpscale`
+- **Added:** `FFlagGraphicsGLErrorOnBeginFrame_Staged`
+- **Added:** `FFlagGraphicsVulkanVideoMemoryFromHeaps_Staged`
+- **Added:** `FFlagGuiServiceSelectionRenderWeakCapture_Staged`
+- **Added:** `FFlagHttpWrapperCaptureResponseHeaders`
+- **Added:** `FFlagLuaAppConfigureSduiCardImageScaleType`
+- **Added:** `FFlagLuaAppInterstitialAdViewableFrameCap_Staged`
+- **Added:** `FFlagLuauBufferVectorLibrary_Staged`
+- **Added:** `FFlagMomentsLinkCopiedOnce`
+- **Added:** `FFlagNavigationSnapshotTriangleMeshTaskData`
+- **Added:** `FFlagPVHGenerateNotesQuotaMessage`
+- **Added:** `FFlagReactiveVoiceRestrictionsUFR4`
+- **Added:** `FFlagRenderMeshUseMemoryTierPolicy`
+- **Added:** `FFlagRenderTextureMipSkipUseMemoryTierPolicy`
+- **Added:** `FFlagSduiImageShareFunnelTelemetry_Staged`
+- **Added:** `FFlagSduiImageShareLinkFallback_Staged`
+- **Added:** `FFlagSignalsCompactComputed_IXP`
+- **Added:** `FFlagSignalsCompactEffect_IXP`
+- **Added:** `FFlagSignalsCompactSignal_IXP`
+- **Added:** `FFlagSimBufferZoneExpansionPolicyFromHost_Staged`
+- **Added:** `FFlagSimDataRegistryFixes_Staged`
+- **Added:** `FFlagSimFixReducedMeshLBFGSToleranceLatch`
+- **Added:** `FFlagSimRaycastBatchFullLaneMask_Staged`
+- **Added:** `FFlagSimRemoveSRBRefreshDependencyOnBody2_Staged`
+- **Added:** `FFlagSimSpatialHashGridIndexRangeFix_Staged`
+- **Added:** `FFlagSimWorldCachedServerAuthority_Staged`
+- **Added:** `FFlagSlimLoadBalancerUseMemoryTierPolicy_Staged`
+- **Added:** `FFlagSnapScrollFocusNavInput_Staged`
+- **Added:** `FFlagSnapScrollInputModeSwitchFix_Staged`
+- **Added:** `FFlagStartupMessagePassOsVersionParams_Staged`
+- **Added:** `FFlagStudioFlagEditorSetting`
+- **Added:** `FFlagTreeDiffExcludesUnnamedClasses`
+- **Added:** `FFlagTreeDiffJointsKeyOnUniqueId`
+- **Added:** `FFlagUniverseRateLimitBypassEnabled_Staged`
+- **Added:** `FFlagVoxelGridStableChunkPool`
+- **Added:** `FFlagVulkanAllocatorTrackDeviceMemory_Staged`
+- **Added:** `FIntBuildChatTextAttachmentMaxUtf16CodeUnits`
+- **Added:** `FIntDestroyLuaAppV2ThresholdMB_Staged`
+- **Added:** `FIntPerformanceControlCrashMetricPostProcessingAlgorithmType2_Staged`
+- **Added:** `FStringIxpNewLayersForRegistration_Staged`
+- **Added:** `FStringRenderWebGpuMsaaDenyList_Staged`
+- **Changed:** `DFIntLoadTestStartTimeUnix_PlaceFilter`
+  - Before: `1797449400;119319574401111;133470009013038;107778070777162;80978566387592`
+  - After: `1797462600;119319574401111;133470009013038;107778070777162;80978566387592`
+- **Changed:** `DFIntPlayerJoinWindowSummaryServerHundredthsPercentage`
+  - Before: `100`
+  - After: `10000`
+- **Changed:** `DFIntRobloxTelemetryLoadTestEndV2ThrottleHundredthsPercent_PlaceFilter`
+  - Before: `126;119319574401111;133470009013038;107778070777162;80978566387592`
+  - After: `149;119319574401111;133470009013038;107778070777162;80978566387592`
+- **Changed:** `DFIntRobloxTelemetryLoadTestStartThrottleHundredthsPercent_PlaceFilter`
+  - Before: `126;119319574401111;133470009013038;107778070777162;80978566387592`
+  - After: `149;119319574401111;133470009013038;107778070777162;80978566387592`
+- **Changed:** `DFStringFlagRepoGitHashDynamicString`
+  - Before: `0f0b08c5b105f2a8897403f624eee72eba863797`
+  - After: `6f7aed9956c355ee09d04dc65da94cf29248d61d`
+- **Changed:** `DFStringFlipTimeStampDynamicString`
+  - Before: `2026-12-16T21:57:22.260Z`
+  - After: `2026-12-17T00:48:05.501Z`
+- **Changed:** `DFStringLoadTestArguments_PlaceFilter`
+  - Before: `0|1|3611606470:1,3611606487:1,3611606493:1,3611606501:1,3611606507:1,3611606516:1,3611606528:1,3611606539:1,3611606545:1,3611606552:1,3611606562:1,3611606570:1,3611606588:1,3611606597:1,3611606604:1,3611606611:1,3611606618:1,3611606628:1,3611606636:1,3611606645:1,3611606648:1,3611606653:1,3611606661:1,3611606667:1,3611606677:1,3611606688:1,3611606694:1,3611606701:1,3611606706:1,3611606718:1,3611606728:1,3611606732:1,3611606739:1,3611606747:1,3611606754:1,3611606764:1,3611606768:1,3611606773:1...`
+  - After: `0|1|3611606470:1,3611606487:1,3611606493:1,3611606501:1,3611606507:1,3611606516:1,3611606528:1,3611606539:1,3611606545:1,3611606552:1,3611606562:1,3611606570:1,3611606588:1,3611606597:1,3611606604:1,3611606611:1,3611606618:1,3611606628:1,3611606636:1,3611606645:1,3611606648:1,3611606653:1,3611606661:1,3611606667:1,3611606677:1,3611606688:1,3611606694:1,3611606701:1,3611606706:1,3611606718:1,3611606728:1,3611606732:1,3611606739:1,3611606747:1,3611606754:1,3611606764:1,3611606768:1,3611606773:1...`
+- **Changed:** `FFlagAXWearTimeListItemUnifiedLogging`
+  - Before: `True`
+  - After: `False`
+- **Changed:** `FFlagBuildExperienceUnreadService`
+  - Before: `True`
+  - After: `False`
+- **Changed:** `FFlagDMCTMigrateInstanceOnDemandComponents`
+  - Before: `True`
+  - After: `False`
+- **Changed:** `FFlagLuauHeapProfilerFoundationUI`
+  - Before: `True`
+  - After: `False`
+- **Changed:** `FFlagNavBarSlideInJank2`
+  - Before: `True`
+  - After: `False`
+- **Changed:** `FStringFlagRepoGitHashFastString`
+  - Before: `0f0b08c5b105f2a8897403f624eee72eba863797`
+  - After: `6f7aed9956c355ee09d04dc65da94cf29248d61d`
+- **Changed:** `FStringFlipTimeStampFastString`
+  - Before: `2026-12-16T21:57:22.260Z`
+  - After: `2026-12-17T00:48:05.501Z`
+- **Removed:** `DFFlagCLI214901_Staged`
+- **Removed:** `DFFlagCLI242074_Staged`
+- **Removed:** `DFFlagCLI242732_Staged`
+- **Removed:** `DFFlagCLI243025H_Staged`
+- **Removed:** `DFFlagRakNetIgnoreNakForAckedPackets_Staged`
+- **Removed:** `DFFlagSDLGamepadBackendTelemetry_Staged`
+- **Removed:** `DFFlagScreenshotCatchErrorsAndInvalidDimensions_Staged`
+- **Removed:** `DFFlagTM2FixOrthoTextureResolutionScale_Staged`
+- **Removed:** `FFlagAvatarBackgroundThumbnailUseClickTexture_Staged`
+- **Removed:** `FFlagBuildChatAttachTextFiles2_Staged`
+- **Removed:** `FFlagBuildChatAttachmentMenu_Staged`
+- **Removed:** `FFlagBuildChatAttachmentTelemetry_Staged`
+- **Removed:** `FFlagBuildChatAttachmentTileShiftBackground_Staged`
+- **Removed:** `FFlagBuildChatAttachmentsInComposer_Staged`
+- **Removed:** `FFlagBuildChatCaptureUploadConsistency_Staged`
+- **Removed:** `FFlagBuildChatCapturesMaxImagesMessage_Staged`
+- **Removed:** `FFlagBuildChatLimitAndroidComposerText_Staged`
+- **Removed:** `FFlagBuildChatPromptAttachmentTelemetry_Staged`
+- **Removed:** `FFlagBuildExperienceChatAccordionScrollAnchor_Staged`
+- **Removed:** `FFlagBuildExperienceCompactEmptyState_Staged`
+- **Removed:** `FFlagBuildExperienceInertResourceAttachmentChip_Staged`
+- **Removed:** `FFlagBuildExperienceLibraryAppTheme_Staged`
+- **Removed:** `FFlagBuildExperienceLibraryFolderIcon_Staged`
+- **Removed:** `FFlagBuildExperienceLibraryHeaderTopPadding_Staged`
+- **Removed:** `FFlagBuildExperienceModelPickerChipShrink_Staged`
+- **Removed:** `FFlagBuildExperiencePlaytestAppTheme_Staged`
+- **Removed:** `FFlagBuildLibraryAttachPhotosAndFiles_Staged`
+- **Removed:** `FFlagCLI242965_Staged`
+- **Removed:** `FFlagCaptureServiceFixUploadCompletionCallbacks_Staged`
+- **Removed:** `FFlagCreationDBSkipSaveHooksWithoutTracking_Staged`
+- **Removed:** `FFlagDMCTMigrateInstanceOnDemandComponents_Staged`
+- **Removed:** `FFlagDeprecatePlaceVersionHistoryController_Staged`
+- **Removed:** `FFlagDiffFilterComparesSavedDeprecatedProperties_Staged`
+- **Removed:** `FFlagDmDiffCompareProtectedStringByContent_Staged`
+- **Removed:** `FFlagDurationLoggerMemoryTrackingFields_Staged`
+- **Removed:** `FFlagEnableLandingPageShareLink_Staged`
+- **Removed:** `FFlagFixVideoCaptureDRSUpscale_Staged`
+- **Removed:** `FFlagHttpWrapperCaptureResponseHeaders_Staged`
+- **Removed:** `FFlagLuaAppConfigureSduiCardImageScaleType_Staged`
+- **Removed:** `FFlagLuauHeapProfilerFoundationUI_Staged`
+- **Removed:** `FFlagMomentsLinkCopiedOnce_Staged`
+- **Removed:** `FFlagNavBarSlideInJank2_Staged`
+- **Removed:** `FFlagNavigationSnapshotTriangleMeshTaskData_Staged`
+- **Removed:** `FFlagPVHGenerateNotesQuotaMessage_Staged`
+- **Removed:** `FFlagReactiveVoiceRestrictionsUFR4_Staged`
+- **Removed:** `FFlagRenderMeshUseMemoryTierPolicy_Staged`
+- **Removed:** `FFlagRenderTextureMipSkipUseMemoryTierPolicy_Staged`
+- **Removed:** `FFlagSimFixReducedMeshLBFGSToleranceLatch_Staged`
+- **Removed:** `FFlagStudioFlagEditorSetting_Staged`
+- **Removed:** `FFlagTreeDiffExcludesUnnamedClasses_Staged`
+- **Removed:** `FFlagTreeDiffJointsKeyOnUniqueId_Staged`
+- **Removed:** `FFlagVoxelGridStableChunkPool_Staged`
+- **Removed:** `FIntBuildChatTextAttachmentMaxUtf16CodeUnits_Staged`
+
+## Web
+
+**File changes:** +222 ~1 -1
+
+- **Added:** [`js.rbxcdn.com/page-0/AccessManagementUpsell.js`](../../../../current/Web/js.rbxcdn.com/page-0/AccessManagementUpsell.js)
+- **Added:** [`js.rbxcdn.com/page-0/AccessManagementUpsellV2.js`](../../../../current/Web/js.rbxcdn.com/page-0/AccessManagementUpsellV2.js)
+- **Added:** [`js.rbxcdn.com/page-0/AccountSwitcher.js`](../../../../current/Web/js.rbxcdn.com/page-0/AccountSwitcher.js)
+- **Added:** [`js.rbxcdn.com/page-0/AngularJsUtilities.js`](../../../../current/Web/js.rbxcdn.com/page-0/AngularJsUtilities.js)
+- **Added:** [`js.rbxcdn.com/page-0/Builder.js`](../../../../current/Web/js.rbxcdn.com/page-0/Builder.js)
+- **Added:** [`js.rbxcdn.com/page-0/Challenge.js`](../../../../current/Web/js.rbxcdn.com/page-0/Challenge.js)
+- **Added:** [`js.rbxcdn.com/page-0/CookieBannerV3.js`](../../../../current/Web/js.rbxcdn.com/page-0/CookieBannerV3.js)
+- **Added:** [`js.rbxcdn.com/page-0/CoreUtilities.js`](../../../../current/Web/js.rbxcdn.com/page-0/CoreUtilities.js)
+- **Added:** [`js.rbxcdn.com/page-0/CrossTabCommunication.js`](../../../../current/Web/js.rbxcdn.com/page-0/CrossTabCommunication.js)
+- **Added:** [`js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Amp.FAEUpsell.js`](../../../../current/Web/js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Amp.FAEUpsell.js)
+- **Added:** [`js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Amp.Upsell.js`](../../../../current/Web/js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Amp.Upsell.js)
+- **Added:** [`js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Authentication.AccountPicker.js`](../../../../current/Web/js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Authentication.AccountPicker.js)
+- **Added:** [`js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Authentication.AccountSwitch.js`](../../../../current/Web/js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Authentication.AccountSwitch.js)
+- **Added:** [`js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Authentication.Captcha.js`](../../../../current/Web/js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Authentication.Captcha.js)
+- **Added:** [`js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Authentication.Login.js`](../../../../current/Web/js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Authentication.Login.js)
+- **Added:** [`js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Authentication.OneTimePasscode.js`](../../../../current/Web/js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Authentication.OneTimePasscode.js)
+- **Added:** [`js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Authentication.SignUp.js`](../../../../current/Web/js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Authentication.SignUp.js)
+- **Added:** [`js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Authentication.TwoStepVerification.js`](../../../../current/Web/js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Authentication.TwoStepVerification.js)
+- **Added:** [`js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Common.AlertsAndOptions.js`](../../../../current/Web/js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Common.AlertsAndOptions.js)
+- **Added:** [`js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Common.Captcha.js`](../../../../current/Web/js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Common.Captcha.js)
+- **Added:** [`js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Common.Presence.js`](../../../../current/Web/js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Common.Presence.js)
+- **Added:** [`js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Common.VisitGame.js`](../../../../current/Web/js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Common.VisitGame.js)
+- **Added:** [`js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_CommonUI.Controls.js`](../../../../current/Web/js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_CommonUI.Controls.js)
+- **Added:** [`js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_CommonUI.Features.js`](../../../../current/Web/js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_CommonUI.Features.js)
+- **Added:** [`js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_CommonUI.Messages.js`](../../../../current/Web/js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_CommonUI.Messages.js)
+- **Added:** [`js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_CommonUI.UserAgreements.js`](../../../../current/Web/js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_CommonUI.UserAgreements.js)
+- **Added:** [`js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.AccountSettings.js`](../../../../current/Web/js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.AccountSettings.js)
+- **Added:** [`js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.AgeVerificationUpsell.js`](../../../../current/Web/js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.AgeVerificationUpsell.js)
+- **Added:** [`js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.BiometricChallenge.js`](../../../../current/Web/js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.BiometricChallenge.js)
+- **Added:** [`js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.BuyRobux.js`](../../../../current/Web/js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.BuyRobux.js)
+- **Added:** [`js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.CaptchaV2Challenge.js`](../../../../current/Web/js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.CaptchaV2Challenge.js)
+- **Added:** [`js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.Catalog.js`](../../../../current/Web/js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.Catalog.js)
+- **Added:** [`js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.Denied.js`](../../../../current/Web/js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.Denied.js)
+- **Added:** [`js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.DeviceIntegrityChallenge.js`](../../../../current/Web/js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.DeviceIntegrityChallenge.js)
+- **Added:** [`js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.DownloadLanding.js`](../../../../current/Web/js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.DownloadLanding.js)
+- **Added:** [`js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.EmailVerificationChallenge.js`](../../../../current/Web/js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.EmailVerificationChallenge.js)
+- **Added:** [`js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.ExperienceDetails.js`](../../../../current/Web/js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.ExperienceDetails.js)
+- **Added:** [`js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.ForceAuthenticator.js`](../../../../current/Web/js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.ForceAuthenticator.js)
+- **Added:** [`js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.ForcePasswordlessLogin.js`](../../../../current/Web/js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.ForcePasswordlessLogin.js)
+- **Added:** [`js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.ForceTwoStepVerification.js`](../../../../current/Web/js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.ForceTwoStepVerification.js)
+- **Added:** [`js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.Friends.js`](../../../../current/Web/js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.Friends.js)
+- **Added:** [`js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.GameLaunchGuestMode.js`](../../../../current/Web/js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.GameLaunchGuestMode.js)
+- **Added:** [`js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.IdVerification.js`](../../../../current/Web/js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.IdVerification.js)
+- **Added:** [`js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.Item.js`](../../../../current/Web/js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.Item.js)
+- **Added:** [`js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.ItemModel.js`](../../../../current/Web/js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.ItemModel.js)
+- **Added:** [`js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.Landing.js`](../../../../current/Web/js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.Landing.js)
+- **Added:** [`js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.LegallySensitiveContent.js`](../../../../current/Web/js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.LegallySensitiveContent.js)
+- **Added:** [`js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.NotApproved.js`](../../../../current/Web/js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.NotApproved.js)
+- **Added:** [`js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.Parents.js`](../../../../current/Web/js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.Parents.js)
+- **Added:** [`js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.PhoneVerificationChallenge.js`](../../../../current/Web/js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.PhoneVerificationChallenge.js)
+- **Added:** [`js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.PlacesList.js`](../../../../current/Web/js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.PlacesList.js)
+- **Added:** [`js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.Premium.js`](../../../../current/Web/js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.Premium.js)
+- **Added:** [`js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.Privacy.js`](../../../../current/Web/js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.Privacy.js)
+- **Added:** [`js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.PrivateAccessTokenChallenge.js`](../../../../current/Web/js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.PrivateAccessTokenChallenge.js)
+- **Added:** [`js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.ProfileBadges.js`](../../../../current/Web/js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.ProfileBadges.js)
+- **Added:** [`js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.ProofOfSpaceChallenge.js`](../../../../current/Web/js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.ProofOfSpaceChallenge.js)
+- **Added:** [`js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.ProofOfWorkChallenge.js`](../../../../current/Web/js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.ProofOfWorkChallenge.js)
+- **Added:** [`js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.Reauthentication.js`](../../../../current/Web/js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.Reauthentication.js)
+- **Added:** [`js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.RobloxSubscription.js`](../../../../current/Web/js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.RobloxSubscription.js)
+- **Added:** [`js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.RostileChallenge.js`](../../../../current/Web/js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.RostileChallenge.js)
+- **Added:** [`js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.SduiLandingPage.js`](../../../../current/Web/js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.SduiLandingPage.js)
+- **Added:** [`js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.SecurityQuestions.js`](../../../../current/Web/js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.SecurityQuestions.js)
+- **Added:** [`js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.Tracking.js`](../../../../current/Web/js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.Tracking.js)
+- **Added:** [`js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.VerificationUpsell.js`](../../../../current/Web/js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Feature.VerificationUpsell.js)
+- **Added:** [`js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_IAPExperience.PurchaseError.js`](../../../../current/Web/js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_IAPExperience.PurchaseError.js)
+- **Added:** [`js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Purchasing.PurchaseDialog.js`](../../../../current/Web/js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Purchasing.PurchaseDialog.js)
+- **Added:** [`js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Verification.Identity.js`](../../../../current/Web/js.rbxcdn.com/page-0/DynamicLocalizationResourceScript_Verification.Identity.js)
+- **Added:** [`js.rbxcdn.com/page-0/EmailVerifyCodeModal.js`](../../../../current/Web/js.rbxcdn.com/page-0/EmailVerifyCodeModal.js)
+- **Added:** [`js.rbxcdn.com/page-0/EnvironmentUrls.js`](../../../../current/Web/js.rbxcdn.com/page-0/EnvironmentUrls.js)
+- **Added:** [`js.rbxcdn.com/page-0/Experimentation.js`](../../../../current/Web/js.rbxcdn.com/page-0/Experimentation.js)
+- **Added:** [`js.rbxcdn.com/page-0/Footer.js`](../../../../current/Web/js.rbxcdn.com/page-0/Footer.js)
+- **Added:** [`js.rbxcdn.com/page-0/GameLaunch.js`](../../../../current/Web/js.rbxcdn.com/page-0/GameLaunch.js)
+- **Added:** [`js.rbxcdn.com/page-0/GlobalPrivacyControlChecker.js`](../../../../current/Web/js.rbxcdn.com/page-0/GlobalPrivacyControlChecker.js)
+- **Added:** [`js.rbxcdn.com/page-0/HeaderScripts.js`](../../../../current/Web/js.rbxcdn.com/page-0/HeaderScripts.js)
+- **Added:** [`js.rbxcdn.com/page-0/IdVerification.js`](../../../../current/Web/js.rbxcdn.com/page-0/IdVerification.js)
+- **Added:** [`js.rbxcdn.com/page-0/InternationalAngularJs.js`](../../../../current/Web/js.rbxcdn.com/page-0/InternationalAngularJs.js)
+- **Added:** [`js.rbxcdn.com/page-0/InternationalCore.js`](../../../../current/Web/js.rbxcdn.com/page-0/InternationalCore.js)
+- **Added:** [`js.rbxcdn.com/page-0/ItemDetailsHydrationService.js`](../../../../current/Web/js.rbxcdn.com/page-0/ItemDetailsHydrationService.js)
+- **Added:** [`js.rbxcdn.com/page-0/ItemPurchase.js`](../../../../current/Web/js.rbxcdn.com/page-0/ItemPurchase.js)
+- **Added:** [`js.rbxcdn.com/page-0/ItemPurchaseUpsell.js`](../../../../current/Web/js.rbxcdn.com/page-0/ItemPurchaseUpsell.js)
+- **Added:** [`js.rbxcdn.com/page-0/Linkify.js`](../../../../current/Web/js.rbxcdn.com/page-0/Linkify.js)
+- **Added:** [`js.rbxcdn.com/page-0/Polyfill.js`](../../../../current/Web/js.rbxcdn.com/page-0/Polyfill.js)
+- **Added:** [`js.rbxcdn.com/page-0/PresenceStatus.js`](../../../../current/Web/js.rbxcdn.com/page-0/PresenceStatus.js)
+- **Added:** [`js.rbxcdn.com/page-0/PromptsOrchestrator.js`](../../../../current/Web/js.rbxcdn.com/page-0/PromptsOrchestrator.js)
+- **Added:** [`js.rbxcdn.com/page-0/React.js`](../../../../current/Web/js.rbxcdn.com/page-0/React.js)
+- **Added:** [`js.rbxcdn.com/page-0/ReactStyleGuide.js`](../../../../current/Web/js.rbxcdn.com/page-0/ReactStyleGuide.js)
+- **Added:** [`js.rbxcdn.com/page-0/ReactUtilities.js`](../../../../current/Web/js.rbxcdn.com/page-0/ReactUtilities.js)
+- **Added:** [`js.rbxcdn.com/page-0/RealTime.js`](../../../../current/Web/js.rbxcdn.com/page-0/RealTime.js)
+- **Added:** [`js.rbxcdn.com/page-0/RobloxBadges.js`](../../../../current/Web/js.rbxcdn.com/page-0/RobloxBadges.js)
+- **Added:** [`js.rbxcdn.com/page-0/SduiLandingPage.js`](../../../../current/Web/js.rbxcdn.com/page-0/SduiLandingPage.js)
+- **Added:** [`js.rbxcdn.com/page-0/Sentry.js`](../../../../current/Web/js.rbxcdn.com/page-0/Sentry.js)
+- **Added:** [`js.rbxcdn.com/page-0/StyleGuide.js`](../../../../current/Web/js.rbxcdn.com/page-0/StyleGuide.js)
+- **Added:** [`js.rbxcdn.com/page-0/Theme.js`](../../../../current/Web/js.rbxcdn.com/page-0/Theme.js)
+- **Added:** [`js.rbxcdn.com/page-0/Thumbnails.js`](../../../../current/Web/js.rbxcdn.com/page-0/Thumbnails.js)
+- **Added:** [`js.rbxcdn.com/page-0/TranslationResources.js`](../../../../current/Web/js.rbxcdn.com/page-0/TranslationResources.js)
+- **Added:** [`js.rbxcdn.com/page-0/UserAgreementsChecker.js`](../../../../current/Web/js.rbxcdn.com/page-0/UserAgreementsChecker.js)
+- **Added:** [`js.rbxcdn.com/page-0/VerificationUpsell.js`](../../../../current/Web/js.rbxcdn.com/page-0/VerificationUpsell.js)
+- **Added:** [`js.rbxcdn.com/page-0/WebBlox.js`](../../../../current/Web/js.rbxcdn.com/page-0/WebBlox.js)
+- **Added:** [`js.rbxcdn.com/page-0/XsrfProtection.js`](../../../../current/Web/js.rbxcdn.com/page-0/XsrfProtection.js)
+- **Added:** [`js.rbxcdn.com/page-0/angular.js`](../../../../current/Web/js.rbxcdn.com/page-0/angular.js)
+- **Added:** [`js.rbxcdn.com/page-0/headerinit.js`](../../../../current/Web/js.rbxcdn.com/page-0/headerinit.js)
+- **Added:** [`js.rbxcdn.com/page-0/intl-polyfill.js`](../../../../current/Web/js.rbxcdn.com/page-0/intl-polyfill.js)
+- **Added:** [`js.rbxcdn.com/page-0/leanbase.js`](../../../../current/Web/js.rbxcdn.com/page-0/leanbase.js)
+- **Added:** [`js.rbxcdn.com/page-0/page.js`](../../../../current/Web/js.rbxcdn.com/page-0/page.js)
+- **Added:** [`js.rbxcdn.com/page-0/pageEnd.js`](../../../../current/Web/js.rbxcdn.com/page-0/pageEnd.js)
+- **Added:** [`js.rbxcdn.com/page-1/AccessManagementUpsell.js`](../../../../current/Web/js.rbxcdn.com/page-1/AccessManagementUpsell.js)
+- **Added:** [`js.rbxcdn.com/page-1/AccessManagementUpsellV2.js`](../../../../current/Web/js.rbxcdn.com/page-1/AccessManagementUpsellV2.js)
+- **Added:** [`js.rbxcdn.com/page-1/AccountSwitcher.js`](../../../../current/Web/js.rbxcdn.com/page-1/AccountSwitcher.js)
+- **Added:** [`js.rbxcdn.com/page-1/AngularJsUtilities.js`](../../../../current/Web/js.rbxcdn.com/page-1/AngularJsUtilities.js)
+- **Added:** [`js.rbxcdn.com/page-1/Builder.js`](../../../../current/Web/js.rbxcdn.com/page-1/Builder.js)
+- **Added:** [`js.rbxcdn.com/page-1/Challenge.js`](../../../../current/Web/js.rbxcdn.com/page-1/Challenge.js)
+- **Added:** [`js.rbxcdn.com/page-1/CookieBannerV3.js`](../../../../current/Web/js.rbxcdn.com/page-1/CookieBannerV3.js)
+- **Added:** [`js.rbxcdn.com/page-1/CoreUtilities.js`](../../../../current/Web/js.rbxcdn.com/page-1/CoreUtilities.js)
+- **Added:** [`js.rbxcdn.com/page-1/CrossTabCommunication.js`](../../../../current/Web/js.rbxcdn.com/page-1/CrossTabCommunication.js)
+- **Added:** [`js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Amp.FAEUpsell.js`](../../../../current/Web/js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Amp.FAEUpsell.js)
+- **Added:** [`js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Amp.Upsell.js`](../../../../current/Web/js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Amp.Upsell.js)
+- **Added:** [`js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Authentication.AccountPicker.js`](../../../../current/Web/js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Authentication.AccountPicker.js)
+- **Added:** [`js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Authentication.AccountSwitch.js`](../../../../current/Web/js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Authentication.AccountSwitch.js)
+- **Added:** [`js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Authentication.Captcha.js`](../../../../current/Web/js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Authentication.Captcha.js)
+- **Added:** [`js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Authentication.Login.js`](../../../../current/Web/js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Authentication.Login.js)
+- **Added:** [`js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Authentication.LogoutModal.js`](../../../../current/Web/js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Authentication.LogoutModal.js)
+- **Added:** [`js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Authentication.OneTimePasscode.js`](../../../../current/Web/js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Authentication.OneTimePasscode.js)
+- **Added:** [`js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Authentication.Passkey.js`](../../../../current/Web/js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Authentication.Passkey.js)
+- **Added:** [`js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Authentication.TwoStepVerification.js`](../../../../current/Web/js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Authentication.TwoStepVerification.js)
+- **Added:** [`js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Common.AlertsAndOptions.js`](../../../../current/Web/js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Common.AlertsAndOptions.js)
+- **Added:** [`js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Common.GameSorts.js`](../../../../current/Web/js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Common.GameSorts.js)
+- **Added:** [`js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Common.Presence.js`](../../../../current/Web/js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Common.Presence.js)
+- **Added:** [`js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Common.VisitGame.js`](../../../../current/Web/js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Common.VisitGame.js)
+- **Added:** [`js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_CommonUI.Controls.js`](../../../../current/Web/js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_CommonUI.Controls.js)
+- **Added:** [`js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_CommonUI.Features.js`](../../../../current/Web/js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_CommonUI.Features.js)
+- **Added:** [`js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_CommonUI.Messages.js`](../../../../current/Web/js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_CommonUI.Messages.js)
+- **Added:** [`js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_CommonUI.UserAgreements.js`](../../../../current/Web/js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_CommonUI.UserAgreements.js)
+- **Added:** [`js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.AccountSettings.js`](../../../../current/Web/js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.AccountSettings.js)
+- **Added:** [`js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.AgeVerificationUpsell.js`](../../../../current/Web/js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.AgeVerificationUpsell.js)
+- **Added:** [`js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.BiometricChallenge.js`](../../../../current/Web/js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.BiometricChallenge.js)
+- **Added:** [`js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.BuyRobux.js`](../../../../current/Web/js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.BuyRobux.js)
+- **Added:** [`js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.CaptchaV2Challenge.js`](../../../../current/Web/js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.CaptchaV2Challenge.js)
+- **Added:** [`js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.Catalog.js`](../../../../current/Web/js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.Catalog.js)
+- **Added:** [`js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.Denied.js`](../../../../current/Web/js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.Denied.js)
+- **Added:** [`js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.DeviceIntegrityChallenge.js`](../../../../current/Web/js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.DeviceIntegrityChallenge.js)
+- **Added:** [`js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.DownloadLanding.js`](../../../../current/Web/js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.DownloadLanding.js)
+- **Added:** [`js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.EmailVerificationChallenge.js`](../../../../current/Web/js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.EmailVerificationChallenge.js)
+- **Added:** [`js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.ExperienceDetails.js`](../../../../current/Web/js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.ExperienceDetails.js)
+- **Added:** [`js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.ForceAuthenticator.js`](../../../../current/Web/js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.ForceAuthenticator.js)
+- **Added:** [`js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.ForcePasswordlessLogin.js`](../../../../current/Web/js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.ForcePasswordlessLogin.js)
+- **Added:** [`js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.ForceTwoStepVerification.js`](../../../../current/Web/js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.ForceTwoStepVerification.js)
+- **Added:** [`js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.Friends.js`](../../../../current/Web/js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.Friends.js)
+- **Added:** [`js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.GameLaunchGuestMode.js`](../../../../current/Web/js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.GameLaunchGuestMode.js)
+- **Added:** [`js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.GamePage.js`](../../../../current/Web/js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.GamePage.js)
+- **Added:** [`js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.IdVerification.js`](../../../../current/Web/js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.IdVerification.js)
+- **Added:** [`js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.Item.js`](../../../../current/Web/js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.Item.js)
+- **Added:** [`js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.ItemModel.js`](../../../../current/Web/js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.ItemModel.js)
+- **Added:** [`js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.LegallySensitiveContent.js`](../../../../current/Web/js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.LegallySensitiveContent.js)
+- **Added:** [`js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.NotApproved.js`](../../../../current/Web/js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.NotApproved.js)
+- **Added:** [`js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.Parents.js`](../../../../current/Web/js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.Parents.js)
+- **Added:** [`js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.PeopleList.js`](../../../../current/Web/js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.PeopleList.js)
+- **Added:** [`js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.PhoneVerificationChallenge.js`](../../../../current/Web/js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.PhoneVerificationChallenge.js)
+- **Added:** [`js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.PlacesList.js`](../../../../current/Web/js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.PlacesList.js)
+- **Added:** [`js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.Premium.js`](../../../../current/Web/js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.Premium.js)
+- **Added:** [`js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.Privacy.js`](../../../../current/Web/js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.Privacy.js)
+- **Added:** [`js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.PrivateAccessTokenChallenge.js`](../../../../current/Web/js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.PrivateAccessTokenChallenge.js)
+- **Added:** [`js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.ProfileBadges.js`](../../../../current/Web/js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.ProfileBadges.js)
+- **Added:** [`js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.ProofOfSpaceChallenge.js`](../../../../current/Web/js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.ProofOfSpaceChallenge.js)
+- **Added:** [`js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.ProofOfWorkChallenge.js`](../../../../current/Web/js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.ProofOfWorkChallenge.js)
+- **Added:** [`js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.Reauthentication.js`](../../../../current/Web/js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.Reauthentication.js)
+- **Added:** [`js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.Recommendations.js`](../../../../current/Web/js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.Recommendations.js)
+- **Added:** [`js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.RobloxSubscription.js`](../../../../current/Web/js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.RobloxSubscription.js)
+- **Added:** [`js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.RostileChallenge.js`](../../../../current/Web/js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.RostileChallenge.js)
+- **Added:** [`js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.SecurityQuestions.js`](../../../../current/Web/js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.SecurityQuestions.js)
+- **Added:** [`js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.ShopDialog.js`](../../../../current/Web/js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.ShopDialog.js)
+- **Added:** [`js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.Tracking.js`](../../../../current/Web/js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.Tracking.js)
+- **Added:** [`js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.VerificationUpsell.js`](../../../../current/Web/js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Feature.VerificationUpsell.js)
+- **Added:** [`js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_IAPExperience.PurchaseError.js`](../../../../current/Web/js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_IAPExperience.PurchaseError.js)
+- **Added:** [`js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Purchasing.PurchaseDialog.js`](../../../../current/Web/js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Purchasing.PurchaseDialog.js)
+- **Added:** [`js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Purchasing.RedeemGameCard.js`](../../../../current/Web/js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Purchasing.RedeemGameCard.js)
+- **Added:** [`js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Verification.Identity.js`](../../../../current/Web/js.rbxcdn.com/page-1/DynamicLocalizationResourceScript_Verification.Identity.js)
+- **Added:** [`js.rbxcdn.com/page-1/EmailVerifyCodeModal.js`](../../../../current/Web/js.rbxcdn.com/page-1/EmailVerifyCodeModal.js)
+- **Added:** [`js.rbxcdn.com/page-1/EnvironmentUrls.js`](../../../../current/Web/js.rbxcdn.com/page-1/EnvironmentUrls.js)
+- **Added:** [`js.rbxcdn.com/page-1/Experimentation.js`](../../../../current/Web/js.rbxcdn.com/page-1/Experimentation.js)
+- **Added:** [`js.rbxcdn.com/page-1/Footer.js`](../../../../current/Web/js.rbxcdn.com/page-1/Footer.js)
+- **Added:** [`js.rbxcdn.com/page-1/GameCarousel.js`](../../../../current/Web/js.rbxcdn.com/page-1/GameCarousel.js)
+- **Added:** [`js.rbxcdn.com/page-1/GameLaunch.js`](../../../../current/Web/js.rbxcdn.com/page-1/GameLaunch.js)
+- **Added:** [`js.rbxcdn.com/page-1/GlobalPrivacyControlChecker.js`](../../../../current/Web/js.rbxcdn.com/page-1/GlobalPrivacyControlChecker.js)
+- **Added:** [`js.rbxcdn.com/page-1/HeaderScripts.js`](../../../../current/Web/js.rbxcdn.com/page-1/HeaderScripts.js)
+- **Added:** [`js.rbxcdn.com/page-1/IdVerification.js`](../../../../current/Web/js.rbxcdn.com/page-1/IdVerification.js)
+- **Added:** [`js.rbxcdn.com/page-1/InternationalAngularJs.js`](../../../../current/Web/js.rbxcdn.com/page-1/InternationalAngularJs.js)
+- **Added:** [`js.rbxcdn.com/page-1/InternationalCore.js`](../../../../current/Web/js.rbxcdn.com/page-1/InternationalCore.js)
+- **Added:** [`js.rbxcdn.com/page-1/ItemDetailsHydrationService.js`](../../../../current/Web/js.rbxcdn.com/page-1/ItemDetailsHydrationService.js)
+- **Added:** [`js.rbxcdn.com/page-1/ItemPurchase.js`](../../../../current/Web/js.rbxcdn.com/page-1/ItemPurchase.js)
+- **Added:** [`js.rbxcdn.com/page-1/ItemPurchaseUpsell.js`](../../../../current/Web/js.rbxcdn.com/page-1/ItemPurchaseUpsell.js)
+- **Added:** [`js.rbxcdn.com/page-1/Linkify.js`](../../../../current/Web/js.rbxcdn.com/page-1/Linkify.js)
+- **Added:** [`js.rbxcdn.com/page-1/Navigation.js`](../../../../current/Web/js.rbxcdn.com/page-1/Navigation.js)
+- **Added:** [`js.rbxcdn.com/page-1/PeopleList.js`](../../../../current/Web/js.rbxcdn.com/page-1/PeopleList.js)
+- **Added:** [`js.rbxcdn.com/page-1/Polyfill.js`](../../../../current/Web/js.rbxcdn.com/page-1/Polyfill.js)
+- **Added:** [`js.rbxcdn.com/page-1/PresenceStatus.js`](../../../../current/Web/js.rbxcdn.com/page-1/PresenceStatus.js)
+- **Added:** [`js.rbxcdn.com/page-1/React.js`](../../../../current/Web/js.rbxcdn.com/page-1/React.js)
+- **Added:** [`js.rbxcdn.com/page-1/ReactStyleGuide.js`](../../../../current/Web/js.rbxcdn.com/page-1/ReactStyleGuide.js)
+- **Added:** [`js.rbxcdn.com/page-1/ReactUtilities.js`](../../../../current/Web/js.rbxcdn.com/page-1/ReactUtilities.js)
+- **Added:** [`js.rbxcdn.com/page-1/RealTime.js`](../../../../current/Web/js.rbxcdn.com/page-1/RealTime.js)
+- **Added:** [`js.rbxcdn.com/page-1/RobloxBadges.js`](../../../../current/Web/js.rbxcdn.com/page-1/RobloxBadges.js)
+- **Added:** [`js.rbxcdn.com/page-1/SearchLandingPage.js`](../../../../current/Web/js.rbxcdn.com/page-1/SearchLandingPage.js)
+- **Added:** [`js.rbxcdn.com/page-1/Sentry.js`](../../../../current/Web/js.rbxcdn.com/page-1/Sentry.js)
+- **Added:** [`js.rbxcdn.com/page-1/StyleGuide.js`](../../../../current/Web/js.rbxcdn.com/page-1/StyleGuide.js)
+- **Added:** [`js.rbxcdn.com/page-1/Theme.js`](../../../../current/Web/js.rbxcdn.com/page-1/Theme.js)
+- **Added:** [`js.rbxcdn.com/page-1/Thumbnails.js`](../../../../current/Web/js.rbxcdn.com/page-1/Thumbnails.js)
+- **Added:** [`js.rbxcdn.com/page-1/TranslationResources.js`](../../../../current/Web/js.rbxcdn.com/page-1/TranslationResources.js)
+- **Added:** [`js.rbxcdn.com/page-1/UserAgreementsChecker.js`](../../../../current/Web/js.rbxcdn.com/page-1/UserAgreementsChecker.js)
+- **Added:** [`js.rbxcdn.com/page-1/UserProfiles.js`](../../../../current/Web/js.rbxcdn.com/page-1/UserProfiles.js)
+- **Added:** [`js.rbxcdn.com/page-1/VerificationUpsell.js`](../../../../current/Web/js.rbxcdn.com/page-1/VerificationUpsell.js)
+- **Added:** [`js.rbxcdn.com/page-1/WebBlox.js`](../../../../current/Web/js.rbxcdn.com/page-1/WebBlox.js)
+- **Added:** [`js.rbxcdn.com/page-1/XsrfProtection.js`](../../../../current/Web/js.rbxcdn.com/page-1/XsrfProtection.js)
+- **Added:** [`js.rbxcdn.com/page-1/angular.js`](../../../../current/Web/js.rbxcdn.com/page-1/angular.js)
+- **Added:** [`js.rbxcdn.com/page-1/eventtracker.js`](../../../../current/Web/js.rbxcdn.com/page-1/eventtracker.js)
+- **Added:** [`js.rbxcdn.com/page-1/headerinit.js`](../../../../current/Web/js.rbxcdn.com/page-1/headerinit.js)
+- **Added:** [`js.rbxcdn.com/page-1/intl-polyfill.js`](../../../../current/Web/js.rbxcdn.com/page-1/intl-polyfill.js)
+- **Added:** [`js.rbxcdn.com/page-1/leanbase.js`](../../../../current/Web/js.rbxcdn.com/page-1/leanbase.js)
+- **Added:** [`js.rbxcdn.com/page-1/page.js`](../../../../current/Web/js.rbxcdn.com/page-1/page.js)
+- **Added:** [`js.rbxcdn.com/page-1/pageEnd.js`](../../../../current/Web/js.rbxcdn.com/page-1/pageEnd.js)
+- **Added:** [`roblox.com/page-0/script-007.js`](../../../../current/Web/roblox.com/page-0/script-007.js)
+- **Added:** [`roblox.com/page-1/script-007.js`](../../../../current/Web/roblox.com/page-1/script-007.js)
+- **Added:** [`www.roblox.com/page-0/script-000.js`](../../../../current/Web/www.roblox.com/page-0/script-000.js)
+- **Added:** [`www.roblox.com/page-1/script-000.js`](../../../../current/Web/www.roblox.com/page-1/script-000.js)
+- **Changed:** [`assets.json`](../../../../current/Web/assets.json)
+- **Removed:** `unavailable.json`
+
