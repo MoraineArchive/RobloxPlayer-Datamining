@@ -1,0 +1,85 @@
+{
+  "build": {
+    "engineRevision": 1,
+    "guid": "version-43c2aca1168645f1",
+    "manifestFiles": 2864,
+    "packages": 22,
+    "version": "0.751.0.7511594"
+  },
+  "datasets": {
+    "LiveSettings": {
+      "current": "b5f40e34d088dbd8365919f21fce95d88b2e92b839c22468317abe1555253790",
+      "files": {
+        "added": [],
+        "changed": [
+          "current.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 0
+      },
+      "previous": "8d27503ebbd0b7b99e04c06c8c11079d78a2cd4aa3432f2854aea99f75bc47d7",
+      "semantic": {
+        "added": [
+          "DFFlagDMCTDeltaReplayWith",
+          "DFFlagPerformanceControlTelemetryDecoupledSampling_Staged",
+          "DFFlagPerformanceControlTelemetrySendOutsideLock_Staged",
+          "DFIntPerformanceControlTelemetrySampleIntervalMs_Staged",
+          "DFStringHttpServiceOpenCloudUrlAllowlist_Staged",
+          "FFlagAccountSettingsEntryPointsXRLeaveConfirmation_Staged",
+          "FFlagAccountSettingsQrDialogFocusNavigation_Staged",
+          "FFlagLuaAppMediaGalleryHideScrollArrowsOnTouch_Staged",
+          "FFlagLuauEZAddBuiltins_Staged",
+          "FFlagPerformanceControlPhysicsComputePrimaryEnabled_IXP",
+          "FFlagPlayerListReskin4_IXP",
+          "FIntPerformanceControlPhysicsClientDutyStepSize_IXP"
+        ],
+        "changed": [
+          {
+            "after": "4396242ac49812d1fabbbd7c918d3fcec2ec29ec",
+            "before": "3bf5797740513a31965a3b5a3593be16224dc3d4",
+            "name": "DFStringFlagRepoGitHashDynamicString"
+          },
+          {
+            "after": "2026-12-18T18:25:54.357Z",
+            "before": "2026-12-18T07:03:23.764Z",
+            "name": "DFStringFlipTimeStampDynamicString"
+          },
+          {
+            "after": "4396242ac49812d1fabbbd7c918d3fcec2ec29ec",
+            "before": "3bf5797740513a31965a3b5a3593be16224dc3d4",
+            "name": "FStringFlagRepoGitHashFastString"
+          },
+          {
+            "after": "2026-12-18T18:25:54.357Z",
+            "before": "2026-12-18T07:03:23.764Z",
+            "name": "FStringFlipTimeStampFastString"
+          }
+        ],
+        "removed": [
+          "DFFlagPerformanceControlTelemetryDecoupledSampling_IXP",
+          "DFFlagPerformanceControlTelemetrySendOutsideLock_IXP",
+          "DFIntPerformanceControlTelemetrySampleIntervalMs_IXP"
+        ],
+        "unchanged": 27737
+      }
+    },
+    "Web": {
+      "current": "109a9074b32b4c168deec858310fd4352452771294233487722787ced8d6e122",
+      "files": {
+        "added": [],
+        "changed": [
+          "assets.json",
+          "js.rbxcdn.com/page-0/Builder.js",
+          "js.rbxcdn.com/page-1/Builder.js",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 220
+      },
+      "previous": "4d7bbe92fda63e387d41b9dd4d4f7ff32dec222856eed715643c8c18b180f635",
+      "semantic": null
+    }
+  },
+  "schemaVersion": 1
+}
