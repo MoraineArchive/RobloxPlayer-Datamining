@@ -1,0 +1,80 @@
+{
+  "build": {
+    "engineRevision": 1,
+    "guid": "version-43c2aca1168645f1",
+    "manifestFiles": 2864,
+    "packages": 22,
+    "version": "0.751.0.7511594"
+  },
+  "datasets": {
+    "LiveSettings": {
+      "current": "7b40afd23b280c4549b61d8abd3951b73e62ee92306e0b7d14f650ef89fca18e",
+      "files": {
+        "added": [],
+        "changed": [
+          "current.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 0
+      },
+      "previous": "aa3ec75748fc2e9e3a668b6f919d807e787aaeb87c40fefc1290095ea2ba1cbc",
+      "semantic": {
+        "added": [],
+        "changed": [
+          {
+            "after": "240",
+            "before": "120",
+            "name": "DFIntBatchWorkflowRefreshMaxWaitMs"
+          },
+          {
+            "after": "60",
+            "before": "30",
+            "name": "DFIntBatchWorkflowRefreshMinWaitMs"
+          },
+          {
+            "after": "4ab5c961156acbc0d86290e6ddd30d79e0c3763d",
+            "before": "a4acae23894dc382c207861ede7cbb19fe00d48d",
+            "name": "DFStringFlagRepoGitHashDynamicString"
+          },
+          {
+            "after": "2026-12-18T00:57:25.518Z",
+            "before": "2026-12-18T00:42:36.276Z",
+            "name": "DFStringFlipTimeStampDynamicString"
+          },
+          {
+            "after": "4ab5c961156acbc0d86290e6ddd30d79e0c3763d",
+            "before": "a4acae23894dc382c207861ede7cbb19fe00d48d",
+            "name": "FStringFlagRepoGitHashFastString"
+          },
+          {
+            "after": "2026-12-18T00:57:25.518Z",
+            "before": "2026-12-18T00:42:36.276Z",
+            "name": "FStringFlipTimeStampFastString"
+          }
+        ],
+        "removed": [
+          "DFIntBatchWorkflowRefreshMaxWaitMs_Staged",
+          "DFIntBatchWorkflowRefreshMinWaitMs_Staged"
+        ],
+        "unchanged": 27738
+      }
+    },
+    "Web": {
+      "current": "2ef7d5563bd6930fba53f22128c1c14b7a0b49aaff0cfb8d0a6e5c0de4cf6f73",
+      "files": {
+        "added": [],
+        "changed": [
+          "assets.json",
+          "js.rbxcdn.com/page-1/GameLaunch.js",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 221
+      },
+      "previous": "a90e8f3ab64c4d3ca9a53f3bd0705d446108f5df067b313dacdf174f640933d0",
+      "semantic": null
+    }
+  },
+  "schemaVersion": 1
+}
