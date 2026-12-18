@@ -1,0 +1,70 @@
+{
+  "build": {
+    "engineRevision": 1,
+    "guid": "version-43c2aca1168645f1",
+    "manifestFiles": 2864,
+    "packages": 22,
+    "version": "0.751.0.7511594"
+  },
+  "datasets": {
+    "LiveSettings": {
+      "current": "a4a11380186090a521552cb55ff49decf0131fcf1e258c4d10867412d6dda663",
+      "files": {
+        "added": [],
+        "changed": [
+          "current.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 0
+      },
+      "previous": "d8a72822532da66b48d2fa82de532993986a5c927ce4bd2156d36b021e98a3fa",
+      "semantic": {
+        "added": [
+          "FFlagAccountSettingsEntryPointsXRLeaveConfirmation",
+          "FFlagAccountSettingsQrDialogFocusNavigation",
+          "FFlagEnableDeeplinkColdStartTaskResetAndroid",
+          "FFlagLuaAppMediaGalleryHideScrollArrowsOnTouch",
+          "FFlagLuauEZAddBuiltins",
+          "FFlagRCCInstanceTrackingCachedEndState"
+        ],
+        "changed": [
+          {
+            "after": "ecc70e134c278b51ba2d16583dac62f688b4dd99",
+            "before": "8ea984a28ed8e9a218f4bc0ac6cfd9377eff0294",
+            "name": "DFStringFlagRepoGitHashDynamicString"
+          },
+          {
+            "after": "2026-12-18T22:03:15.839Z",
+            "before": "2026-12-18T19:38:21.071Z",
+            "name": "DFStringFlipTimeStampDynamicString"
+          },
+          {
+            "after": "False",
+            "before": "True",
+            "name": "FFlagBodyScalingPreservesJointTopology"
+          },
+          {
+            "after": "ecc70e134c278b51ba2d16583dac62f688b4dd99",
+            "before": "8ea984a28ed8e9a218f4bc0ac6cfd9377eff0294",
+            "name": "FStringFlagRepoGitHashFastString"
+          },
+          {
+            "after": "2026-12-18T22:03:15.839Z",
+            "before": "2026-12-18T19:38:21.071Z",
+            "name": "FStringFlipTimeStampFastString"
+          }
+        ],
+        "removed": [
+          "FFlagAccountSettingsEntryPointsXRLeaveConfirmation_Staged",
+          "FFlagAccountSettingsQrDialogFocusNavigation_Staged",
+          "FFlagBodyScalingPreservesJointTopology_Staged",
+          "FFlagLuaAppMediaGalleryHideScrollArrowsOnTouch_Staged",
+          "FFlagLuauEZAddBuiltins_Staged"
+        ],
+        "unchanged": 27743
+      }
+    }
+  },
+  "schemaVersion": 1
+}
