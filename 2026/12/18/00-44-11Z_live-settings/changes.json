@@ -1,0 +1,68 @@
+{
+  "build": {
+    "engineRevision": 1,
+    "guid": "version-43c2aca1168645f1",
+    "manifestFiles": 2864,
+    "packages": 22,
+    "version": "0.751.0.7511594"
+  },
+  "datasets": {
+    "LiveSettings": {
+      "current": "aa3ec75748fc2e9e3a668b6f919d807e787aaeb87c40fefc1290095ea2ba1cbc",
+      "files": {
+        "added": [],
+        "changed": [
+          "current.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 0
+      },
+      "previous": "fde3390d024b1cc7a79a407b4195477cc3a8486ffa7c666d5e81ec476d9e018d",
+      "semantic": {
+        "added": [
+          "DFFlagSerializationServiceSerializeValue3_Staged",
+          "FFlagBuildExperienceChainOfThought2",
+          "FFlagCLI242080",
+          "FFlagExplorerAvatarIcons_Staged",
+          "FFlagSduiPreloadImageClientHint"
+        ],
+        "changed": [
+          {
+            "after": "a4acae23894dc382c207861ede7cbb19fe00d48d",
+            "before": "dbe6f4924e465b9da9f7a9c88d2397a6f04b70bf",
+            "name": "DFStringFlagRepoGitHashDynamicString"
+          },
+          {
+            "after": "2026-12-18T00:42:36.276Z",
+            "before": "2026-12-17T23:55:01.968Z",
+            "name": "DFStringFlipTimeStampDynamicString"
+          },
+          {
+            "after": "True;10470145549;10789500970",
+            "before": "True;10470145549",
+            "name": "FFlagHarmonyMemoryPressureApi_UniverseFilter"
+          },
+          {
+            "after": "a4acae23894dc382c207861ede7cbb19fe00d48d",
+            "before": "dbe6f4924e465b9da9f7a9c88d2397a6f04b70bf",
+            "name": "FStringFlagRepoGitHashFastString"
+          },
+          {
+            "after": "2026-12-18T00:42:36.276Z",
+            "before": "2026-12-17T23:55:01.968Z",
+            "name": "FStringFlipTimeStampFastString"
+          }
+        ],
+        "removed": [
+          "FFlagAXDurables2Option4_IXP",
+          "FFlagBuildExperienceChainOfThought2_Staged",
+          "FFlagCLI242080_Staged",
+          "FFlagSduiPreloadImageClientHint_Staged"
+        ],
+        "unchanged": 27736
+      }
+    }
+  },
+  "schemaVersion": 1
+}

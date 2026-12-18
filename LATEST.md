@@ -2,9 +2,9 @@
 
 # Latest Roblox Player Datamining
 
-**Observed:** 18/12/2026, 00:58:17 CET (23:58:17 UTC)
+**Observed:** 18/12/2026, 01:44:11 CET (00:44:11 UTC)
 
-**Event:** [`2026/12/17/23-58-17Z_build_version-43c2aca1168645f1/`](2026/12/17/23-58-17Z_build_version-43c2aca1168645f1/)
+**Event:** [`2026/12/18/00-44-11Z_live-settings/`](2026/12/18/00-44-11Z_live-settings/)
 
 **Build:** [`0.751.0.7511594`](current/Build/version.json)
 
@@ -13,17 +13,8 @@
 ## Summary
 
 ```text
-Build files        +0 ~3 -0
-LuaPackages files  +0 ~6 -0
-Native files       +0 ~5 -0
-FastVariables files +0 ~1 -0
 LiveSettings files +0 ~1 -0
-Web files          +0 ~3 -0
-Packages           +0 ~6 -0
-Files              +0 ~10 -0
-LuaPackages sources +0 ~0 -0
-FastVariables      +0 ~30 -0
-LiveSettings       +14 ~7 -9
+LiveSettings       +5 ~5 -4
 ```
 
 File counts describe canonical files. Nested semantic rows describe values or API/source records inside those files.
@@ -32,4 +23,4 @@ File counts describe canonical files. Nested semantic rows describe values or AP
 
 No correlated findings for this event.
 
-See the [summary](2026/12/17/23-58-17Z_build_version-43c2aca1168645f1/summary.md), [diff](2026/12/17/23-58-17Z_build_version-43c2aca1168645f1/diff.md), [findings](2026/12/17/23-58-17Z_build_version-43c2aca1168645f1/findings.md), and [changes.json](2026/12/17/23-58-17Z_build_version-43c2aca1168645f1/changes.json).
+See the [summary](2026/12/18/00-44-11Z_live-settings/summary.md), [diff](2026/12/18/00-44-11Z_live-settings/diff.md), [findings](2026/12/18/00-44-11Z_live-settings/findings.md), and [changes.json](2026/12/18/00-44-11Z_live-settings/changes.json).
