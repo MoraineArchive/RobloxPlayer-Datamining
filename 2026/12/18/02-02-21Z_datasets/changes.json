@@ -1,0 +1,77 @@
+{
+  "build": {
+    "engineRevision": 1,
+    "guid": "version-43c2aca1168645f1",
+    "manifestFiles": 2864,
+    "packages": 22,
+    "version": "0.751.0.7511594"
+  },
+  "datasets": {
+    "LiveSettings": {
+      "current": "dbd4bf749354fb4e507ced6b6d3cc215d3d3e366ddc7d008a33ad3bb1ff9dd4d",
+      "files": {
+        "added": [],
+        "changed": [
+          "current.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 0
+      },
+      "previous": "7b40afd23b280c4549b61d8abd3951b73e62ee92306e0b7d14f650ef89fca18e",
+      "semantic": {
+        "added": [
+          "DFFlagSerializationServiceSerializeValue3",
+          "FFlagMetalBatchPresentTelemetry",
+          "FFlagSimAdaptiveTimestepSolverBodyData",
+          "FStringCrashUploadToSentryAndroidMinidumpUrl"
+        ],
+        "changed": [
+          {
+            "after": "61fb96c46d5d508bda361c50c2c064b218b2a608",
+            "before": "4ab5c961156acbc0d86290e6ddd30d79e0c3763d",
+            "name": "DFStringFlagRepoGitHashDynamicString"
+          },
+          {
+            "after": "2026-12-18T01:58:03.981Z",
+            "before": "2026-12-18T00:57:25.518Z",
+            "name": "DFStringFlipTimeStampDynamicString"
+          },
+          {
+            "after": "61fb96c46d5d508bda361c50c2c064b218b2a608",
+            "before": "4ab5c961156acbc0d86290e6ddd30d79e0c3763d",
+            "name": "FStringFlagRepoGitHashFastString"
+          },
+          {
+            "after": "2026-12-18T01:58:03.981Z",
+            "before": "2026-12-18T00:57:25.518Z",
+            "name": "FStringFlipTimeStampFastString"
+          }
+        ],
+        "removed": [
+          "DFFlagSerializationServiceSerializeValue3_Staged",
+          "FFlagMetalBatchPresentTelemetry_Staged",
+          "FFlagSimAdaptiveTimestepSolverBodyData_Staged",
+          "FStringCrashUploadToSentryAndroidMinidumpUrl_Staged"
+        ],
+        "unchanged": 27736
+      }
+    },
+    "Web": {
+      "current": "4d7bbe92fda63e387d41b9dd4d4f7ff32dec222856eed715643c8c18b180f635",
+      "files": {
+        "added": [],
+        "changed": [
+          "assets.json",
+          "js.rbxcdn.com/page-0/GameLaunch.js",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 221
+      },
+      "previous": "2ef7d5563bd6930fba53f22128c1c14b7a0b49aaff0cfb8d0a6e5c0de4cf6f73",
+      "semantic": null
+    }
+  },
+  "schemaVersion": 1
+}
