@@ -1,0 +1,57 @@
+{
+  "build": {
+    "engineRevision": 1,
+    "guid": "version-43c2aca1168645f1",
+    "manifestFiles": 2864,
+    "packages": 22,
+    "version": "0.751.0.7511594"
+  },
+  "datasets": {
+    "LiveSettings": {
+      "current": "1443fe13fd8f377bdf45eb3897c857a74f28683acaada31b84805982caa7c97f",
+      "files": {
+        "added": [],
+        "changed": [
+          "current.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 0
+      },
+      "previous": "dbd4bf749354fb4e507ced6b6d3cc215d3d3e366ddc7d008a33ad3bb1ff9dd4d",
+      "semantic": {
+        "added": [
+          "FFlagCLI242080_Staged",
+          "FFlagExplorerAvatarIcons"
+        ],
+        "changed": [
+          {
+            "after": "eb298403b9b43dbdf4f93093ea661db40b81778b",
+            "before": "61fb96c46d5d508bda361c50c2c064b218b2a608",
+            "name": "DFStringFlagRepoGitHashDynamicString"
+          },
+          {
+            "after": "2026-12-18T04:32:55.881Z",
+            "before": "2026-12-18T01:58:03.981Z",
+            "name": "DFStringFlipTimeStampDynamicString"
+          },
+          {
+            "after": "eb298403b9b43dbdf4f93093ea661db40b81778b",
+            "before": "61fb96c46d5d508bda361c50c2c064b218b2a608",
+            "name": "FStringFlagRepoGitHashFastString"
+          },
+          {
+            "after": "2026-12-18T04:32:55.881Z",
+            "before": "2026-12-18T01:58:03.981Z",
+            "name": "FStringFlipTimeStampFastString"
+          }
+        ],
+        "removed": [
+          "FFlagExplorerAvatarIcons_Staged"
+        ],
+        "unchanged": 27739
+      }
+    }
+  },
+  "schemaVersion": 1
+}
