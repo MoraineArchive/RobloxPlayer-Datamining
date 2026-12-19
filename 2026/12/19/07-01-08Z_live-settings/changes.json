@@ -1,0 +1,52 @@
+{
+  "build": {
+    "engineRevision": 1,
+    "guid": "version-c1f9d027352b4852",
+    "manifestFiles": 2864,
+    "packages": 22,
+    "version": "0.751.0.7511602"
+  },
+  "datasets": {
+    "LiveSettings": {
+      "current": "40459e5824040dae2864b1b7505a647c6ff27558bb261f8f636e67f020a1dac5",
+      "files": {
+        "added": [],
+        "changed": [
+          "current.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 0
+      },
+      "previous": "db33faefc867f170b570aad3125e80f21075b511b6c28a61a0eb1aac4c5e35f5",
+      "semantic": {
+        "added": [],
+        "changed": [
+          {
+            "after": "d68ec0a075c7e8a9941fde5b5d3204f75c9a34a2",
+            "before": "66c5e1d33eb249281642df3155851a64438f5bb7",
+            "name": "DFStringFlagRepoGitHashDynamicString"
+          },
+          {
+            "after": "2026-12-19T04:59:26.928Z",
+            "before": "2026-12-19T04:02:28.564Z",
+            "name": "DFStringFlipTimeStampDynamicString"
+          },
+          {
+            "after": "d68ec0a075c7e8a9941fde5b5d3204f75c9a34a2",
+            "before": "66c5e1d33eb249281642df3155851a64438f5bb7",
+            "name": "FStringFlagRepoGitHashFastString"
+          },
+          {
+            "after": "2026-12-19T04:59:26.928Z",
+            "before": "2026-12-19T04:02:28.564Z",
+            "name": "FStringFlipTimeStampFastString"
+          }
+        ],
+        "removed": [],
+        "unchanged": 27751
+      }
+    }
+  },
+  "schemaVersion": 1
+}
