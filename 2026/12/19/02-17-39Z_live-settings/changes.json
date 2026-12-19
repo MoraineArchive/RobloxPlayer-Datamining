@@ -1,0 +1,59 @@
+{
+  "build": {
+    "engineRevision": 1,
+    "guid": "version-c1f9d027352b4852",
+    "manifestFiles": 2864,
+    "packages": 22,
+    "version": "0.751.0.7511602"
+  },
+  "datasets": {
+    "LiveSettings": {
+      "current": "42b8b07a58c3baa7c2bdc3250f051d6d0d5887acaa1e91f128fb6775ae47879f",
+      "files": {
+        "added": [],
+        "changed": [
+          "current.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 0
+      },
+      "previous": "44e67e52663de6f04e1446a60f075a9d5e755e2a48ef862b13d79f6381b5410e",
+      "semantic": {
+        "added": [],
+        "changed": [
+          {
+            "after": "a07c6e65ed68a908eb7e442fa848161485f3165d",
+            "before": "1bd50af8908803200b298edb1cdd7ae4ac9528a1",
+            "name": "DFStringFlagRepoGitHashDynamicString"
+          },
+          {
+            "after": "2026-12-19T02:02:41.247Z",
+            "before": "2026-12-19T01:24:03.692Z",
+            "name": "DFStringFlipTimeStampDynamicString"
+          },
+          {
+            "after": "False",
+            "before": "True",
+            "name": "FFlagEnableConnectivityV2ForAndroid"
+          },
+          {
+            "after": "a07c6e65ed68a908eb7e442fa848161485f3165d",
+            "before": "1bd50af8908803200b298edb1cdd7ae4ac9528a1",
+            "name": "FStringFlagRepoGitHashFastString"
+          },
+          {
+            "after": "2026-12-19T02:02:41.247Z",
+            "before": "2026-12-19T01:24:03.692Z",
+            "name": "FStringFlipTimeStampFastString"
+          }
+        ],
+        "removed": [
+          "FFlagEnableConnectivityV2ForAndroid_Staged"
+        ],
+        "unchanged": 27750
+      }
+    }
+  },
+  "schemaVersion": 1
+}
