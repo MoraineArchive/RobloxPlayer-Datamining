@@ -1,0 +1,163 @@
+{
+  "Build": [
+    {
+      "bytes": 103,
+      "sha256": "c258ab595fe771b1f6438cbd112fe071e2d807ceedc44e796dba8211254d653e",
+      "sourceType": "official",
+      "sourceUrl": "https://clientsettings.roblox.com/v2/client-version/WindowsPlayer"
+    },
+    {
+      "buildGuid": "version-c1f9d027352b4852",
+      "bytes": 1637,
+      "sha256": "63e6943c22da801b3c25cf3694dfd24af5c8c7dae107d05ee510024b401d2f3c",
+      "sourceType": "official",
+      "sourceUrl": "https://setup.rbxcdn.com/version-c1f9d027352b4852-rbxPkgManifest.txt"
+    },
+    {
+      "buildGuid": "version-c1f9d027352b4852",
+      "bytes": 254896,
+      "sha256": "6d393e1d33dd14686c50ea03fde66447a158f66bb13931790cbf20b7b4eb7def",
+      "sourceType": "official",
+      "sourceUrl": "https://setup.rbxcdn.com/version-c1f9d027352b4852-rbxManifest.txt"
+    }
+  ],
+  "FastVariables": [
+    {
+      "buildGuid": "version-c1f9d027352b4852",
+      "bytes": 144372333,
+      "derivedFrom": "RobloxPlayerBeta.exe",
+      "sha256": "cd6956f9ce7d1d6932b590dfbb4cea14e52957309fa54d5b27524ee5c8c63a4d",
+      "sourceType": "derived-official",
+      "sourceUrl": "https://setup.rbxcdn.com/version-c1f9d027352b4852-RobloxApp.zip"
+    },
+    {
+      "bytes": 42907,
+      "reference": "https://devforum.roblox.com/t/extreme-memory-leak-after-being-kicked-from-tower-of-hell/3978837",
+      "sha256": "48719b6019e93ea558c3096550e2a7a8bbd2335c3d46c315951f38e5c68dfa7c",
+      "sourceType": "official",
+      "sourceUrl": "https://clientsettingscdn.roblox.com/v2/ota-version/WindowsPlayer?version=0.750.0.7502041&tag=Release&name=app-patch-in-experience"
+    },
+    {
+      "bytes": 18836686,
+      "derivedFrom": "InExperience.rbxm",
+      "sha256": "6359ba34d2729a55d140bd7072c2ded93f42fa9b07947d542eccc36582a0db9d",
+      "sourceType": "derived-official",
+      "sourceUrl": "https://assetdelivery.roblox.com/v1/asset/?id=80471914653504&version=19465"
+    },
+    {
+      "bytes": 42908,
+      "reference": "https://devforum.roblox.com/t/extreme-memory-leak-after-being-kicked-from-tower-of-hell/3978837",
+      "sha256": "ab8f07b5d99fded77a699c4db53ca1430a569265241d04d11b4df759d39bf16e",
+      "sourceType": "official",
+      "sourceUrl": "https://clientsettingscdn.roblox.com/v2/ota-version/WindowsPlayer?version=0.750.0.7502041&tag=Release&name=app-patch-universal-app"
+    },
+    {
+      "bytes": 17254665,
+      "derivedFrom": "UniversalApp.rbxm",
+      "sha256": "be7816a5fe1e6bae373a8b87c0a9dbf5ed0b3ef95b2c956963856a007a907539",
+      "sourceType": "derived-official",
+      "sourceUrl": "https://assetdelivery.roblox.com/v1/asset/?id=118593852151835&version=19570"
+    },
+    {
+      "buildGuid": "version-c1f9d027352b4852",
+      "bytes": 307060,
+      "derivedFrom": "content-configs.zip",
+      "sha256": "4a1d840ce684729d04d86b7d11c83bc6d8a3456a380b029413573ea97e1c54f6",
+      "sourceType": "derived-official",
+      "sourceUrl": "https://setup.rbxcdn.com/version-c1f9d027352b4852-content-configs.zip"
+    },
+    {
+      "buildGuid": "version-c1f9d027352b4852",
+      "bytes": 620166,
+      "derivedFrom": "content-models.zip",
+      "sha256": "bd9d84b18399042e0478ccdc989081d48a82279a498b36efaa197a317e01df76",
+      "sourceType": "derived-official",
+      "sourceUrl": "https://setup.rbxcdn.com/version-c1f9d027352b4852-content-models.zip"
+    },
+    {
+      "buildGuid": "version-c1f9d027352b4852",
+      "bytes": 2784087,
+      "derivedFrom": "extracontent-luapackages.zip",
+      "sha256": "bd2fe42ce20da5fcf5823788b8bd0ad70d24c992720872c952e50c435616cdfb",
+      "sourceType": "derived-official",
+      "sourceUrl": "https://setup.rbxcdn.com/version-c1f9d027352b4852-extracontent-luapackages.zip"
+    },
+    {
+      "buildGuid": "version-c1f9d027352b4852",
+      "bytes": 31634493,
+      "derivedFrom": "extracontent-models.zip",
+      "sha256": "2a28a1ba7e7f2d48b2831c54a2433c48b23a96892369dda959bbb66f592ae953",
+      "sourceType": "derived-official",
+      "sourceUrl": "https://setup.rbxcdn.com/version-c1f9d027352b4852-extracontent-models.zip"
+    },
+    {
+      "buildGuid": "version-c1f9d027352b4852",
+      "bytes": 599851,
+      "derivedFrom": "extracontent-translations.zip",
+      "sha256": "8f7a11dd205835f032e64cf2dde927b5a2825937e55b1672e2c0b1cc65c681a7",
+      "sourceType": "derived-official",
+      "sourceUrl": "https://setup.rbxcdn.com/version-c1f9d027352b4852-extracontent-translations.zip"
+    }
+  ],
+  "LiveSettings": [
+    {
+      "bytes": 1615129,
+      "reference": "https://raw.githubusercontent.com/MaximumADHD/Roblox-FFlag-Tracker/main/README.md",
+      "sha256": "76de5756260fe1335f6d17d0d11b485e46f6510b960cf6b4b81c89337b12fb1a",
+      "sourceType": "official",
+      "sourceUrl": "https://clientsettings.roblox.com/v2/settings/application/PCDesktopClient"
+    }
+  ],
+  "LuaPackages": [
+    {
+      "buildGuid": "version-c1f9d027352b4852",
+      "bytes": 307060,
+      "derivedFrom": "content-configs.zip",
+      "sha256": "4a1d840ce684729d04d86b7d11c83bc6d8a3456a380b029413573ea97e1c54f6",
+      "sourceType": "derived-official",
+      "sourceUrl": "https://setup.rbxcdn.com/version-c1f9d027352b4852-content-configs.zip"
+    },
+    {
+      "buildGuid": "version-c1f9d027352b4852",
+      "bytes": 620166,
+      "derivedFrom": "content-models.zip",
+      "sha256": "bd9d84b18399042e0478ccdc989081d48a82279a498b36efaa197a317e01df76",
+      "sourceType": "derived-official",
+      "sourceUrl": "https://setup.rbxcdn.com/version-c1f9d027352b4852-content-models.zip"
+    },
+    {
+      "buildGuid": "version-c1f9d027352b4852",
+      "bytes": 2784087,
+      "derivedFrom": "extracontent-luapackages.zip",
+      "sha256": "bd2fe42ce20da5fcf5823788b8bd0ad70d24c992720872c952e50c435616cdfb",
+      "sourceType": "derived-official",
+      "sourceUrl": "https://setup.rbxcdn.com/version-c1f9d027352b4852-extracontent-luapackages.zip"
+    },
+    {
+      "buildGuid": "version-c1f9d027352b4852",
+      "bytes": 31634493,
+      "derivedFrom": "extracontent-models.zip",
+      "sha256": "2a28a1ba7e7f2d48b2831c54a2433c48b23a96892369dda959bbb66f592ae953",
+      "sourceType": "derived-official",
+      "sourceUrl": "https://setup.rbxcdn.com/version-c1f9d027352b4852-extracontent-models.zip"
+    },
+    {
+      "buildGuid": "version-c1f9d027352b4852",
+      "bytes": 599851,
+      "derivedFrom": "extracontent-translations.zip",
+      "sha256": "8f7a11dd205835f032e64cf2dde927b5a2825937e55b1672e2c0b1cc65c681a7",
+      "sourceType": "derived-official",
+      "sourceUrl": "https://setup.rbxcdn.com/version-c1f9d027352b4852-extracontent-translations.zip"
+    }
+  ],
+  "Native": [
+    {
+      "buildGuid": "version-c1f9d027352b4852",
+      "bytes": 144372333,
+      "derivedFrom": "RobloxPlayerBeta.exe",
+      "sha256": "cd6956f9ce7d1d6932b590dfbb4cea14e52957309fa54d5b27524ee5c8c63a4d",
+      "sourceType": "derived-official",
+      "sourceUrl": "https://setup.rbxcdn.com/version-c1f9d027352b4852-RobloxApp.zip"
+    }
+  ]
+}

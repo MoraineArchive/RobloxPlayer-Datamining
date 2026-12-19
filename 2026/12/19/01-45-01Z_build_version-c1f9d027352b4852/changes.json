@@ -1,0 +1,264 @@
+{
+  "build": {
+    "engineRevision": 1,
+    "guid": "version-c1f9d027352b4852",
+    "manifestFiles": 2864,
+    "packages": 22,
+    "version": "0.751.0.7511602"
+  },
+  "datasets": {
+    "Build": {
+      "current": "5ce9261181634c7a9f3d335ec28c323d4acc4db52ab3035702e3f4f906d8bc74",
+      "files": {
+        "added": [],
+        "changed": [
+          "FileManifest.json",
+          "Packages.json",
+          "metadata.json",
+          "version.json"
+        ],
+        "removed": [],
+        "unchanged": 0
+      },
+      "previous": "f2a43ca787ca8287ac8f2fe51c0ac9b74fa134e06979dc1ff93dba74631fad36",
+      "semantic": {
+        "files": {
+          "added": [],
+          "changed": [
+            "ExtraContent/models/CrossExpVoiceDataModelPatch/CrossExpVoiceDataModelPatch.rbxm",
+            "ExtraContent/models/InExperience/InExperience.rbxm",
+            "ExtraContent/models/InExperience/InExperience_checksum",
+            "ExtraContent/models/UniversalApp/UniversalApp.rbxm",
+            "ExtraContent/models/UniversalApp/UniversalApp_checksum",
+            "RobloxCrashHandler.exe",
+            "RobloxPlayerBeta.dll",
+            "RobloxPlayerBeta.exe"
+          ],
+          "removed": [],
+          "unchanged": 2856
+        },
+        "packages": {
+          "added": [],
+          "changed": [
+            {
+              "after": {
+                "checksum": "473a202ba47342b333c43716382ad3d1",
+                "compressedSize": 144372333,
+                "name": "RobloxApp.zip",
+                "uncompressedSize": 182187563
+              },
+              "before": {
+                "checksum": "844a61f9074fb66297bb51c3f9a4f457",
+                "compressedSize": 144393692,
+                "name": "RobloxApp.zip",
+                "uncompressedSize": 182209067
+              },
+              "name": "RobloxApp.zip"
+            },
+            {
+              "after": {
+                "checksum": "6e12cc4534d81ae0e7cf443ba6ac7724",
+                "compressedSize": 13890000,
+                "name": "RobloxPlayerInstaller.exe",
+                "uncompressedSize": 13890000
+              },
+              "before": {
+                "checksum": "4a39ca77763aebfa54caf424c6ecf1d8",
+                "compressedSize": 13890000,
+                "name": "RobloxPlayerInstaller.exe",
+                "uncompressedSize": 13890000
+              },
+              "name": "RobloxPlayerInstaller.exe"
+            },
+            {
+              "after": {
+                "checksum": "4e6ca737ba9791b5567b3a68c440511c",
+                "compressedSize": 83405,
+                "name": "WebView2.zip",
+                "uncompressedSize": 166000
+              },
+              "before": {
+                "checksum": "adc78bf5e613ab966a26bc21e58b2175",
+                "compressedSize": 83405,
+                "name": "WebView2.zip",
+                "uncompressedSize": 166000
+              },
+              "name": "WebView2.zip"
+            },
+            {
+              "after": {
+                "checksum": "8f6c80d1adf242f24f015044fa907456",
+                "compressedSize": 31634493,
+                "name": "extracontent-models.zip",
+                "uncompressedSize": 31712495
+              },
+              "before": {
+                "checksum": "451ef16fd674a3419e43eca0ccc6eda5",
+                "compressedSize": 31634452,
+                "name": "extracontent-models.zip",
+                "uncompressedSize": 31712513
+              },
+              "name": "extracontent-models.zip"
+            },
+            {
+              "after": {
+                "checksum": "64b3139d728cb4101f4a0b4b796f8ee4",
+                "compressedSize": 142498,
+                "name": "ssl.zip",
+                "uncompressedSize": 248842
+              },
+              "before": {
+                "checksum": "893b7958397d053846cfc8b047e171a6",
+                "compressedSize": 142498,
+                "name": "ssl.zip",
+                "uncompressedSize": 248842
+              },
+              "name": "ssl.zip"
+            }
+          ],
+          "removed": [],
+          "unchanged": 17
+        }
+      }
+    },
+    "FastVariables": {
+      "current": "13c716b0093cad54ab3f047b5555cdd662354c9724572295c9af239ad77e2b5b",
+      "files": {
+        "added": [],
+        "changed": [
+          "combined.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 2
+      },
+      "previous": "d978f26cac4d9a6295fdaeec4ca9b3ab48ba594530a604cd0b10505ffb416fb5",
+      "semantic": {
+        "variables": {
+          "added": [],
+          "changed": [
+            "C++:DFFlagSoundServiceMockOutputDevices",
+            "C++:DFIntGameNetLocalSpaceMaxSendIndex",
+            "C++:DFIntIpv6ConnectAttemptCount",
+            "C++:DFIntIpv6ConnectTimeoutMs",
+            "C++:DFStringVideoUsageLabelAllowlistCsv",
+            "C++:FFlagAvatarCreationServiceMockSelfieInput",
+            "C++:FFlagCollectionServiceTagAddedRemovedOnInstanceSignals",
+            "C++:FFlagDebugEnableLocalAppUpdateChecks",
+            "C++:FFlagDebugEnableTestCoordinatorService",
+            "C++:FFlagDebugEnableTestServiceDeterministicCapture",
+            "C++:FFlagDebugEnableTestServiceVideoCapture",
+            "C++:FFlagDebugUTPController",
+            "C++:FFlagFeatureMatchingEnabled",
+            "C++:FFlagFeatureMatchingSearchEnabled",
+            "C++:FFlagLCQualityValidation",
+            "C++:FFlagLDP1124PluginIdentityHandle",
+            "C++:FFlagLuauExpressionReferencesMethod",
+            "C++:FFlagPerformanceControlHarmonyMemoryPressureCallbackEnabled",
+            "C++:FFlagUGCValidateCurveAnimationRenderedFrames",
+            "C++:FFlagUGCValidateInstanceTreesEquivalent",
+            "C++:FFlagUGCValidatePropertiesSensible",
+            "C++:FFlagUGCValidateSerializeExcludeCollisionPhysics",
+            "C++:FFlagVideoCaptureServiceMockInput",
+            "C++:FFlagVoiceUseWebRTCSession",
+            "C++:FStringDebugRenderingTestVideoCapturePath",
+            "C++:FStringDebugUTPLauncherWebSocketUri",
+            "C++:FStringLogReporterSentryDsn",
+            "C++:FStringPerformanceControlIncludedTunables",
+            "C++:FStringSlimTranscoderResourcePath",
+            "C++:FStringTextureTranscodeRollout"
+          ],
+          "removed": [],
+          "unchanged": 0
+        }
+      }
+    },
+    "LiveSettings": {
+      "current": "44e67e52663de6f04e1446a60f075a9d5e755e2a48ef862b13d79f6381b5410e",
+      "files": {
+        "added": [],
+        "changed": [
+          "current.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 0
+      },
+      "previous": "51aeac7f61c69b4269916d0073b1ded21f3e78a6b0b6d89e48a1892360ab2684",
+      "semantic": {
+        "added": [
+          "FFlagEnableConnectivityV2ForAndroid_Staged",
+          "FFlagVideoCaptureWindowsAvoidMJPEG_Staged"
+        ],
+        "changed": [
+          {
+            "after": "1bd50af8908803200b298edb1cdd7ae4ac9528a1",
+            "before": "38965c6f19514eda8e31b93cb287588daa0d0317",
+            "name": "DFStringFlagRepoGitHashDynamicString"
+          },
+          {
+            "after": "2026-12-19T01:24:03.692Z",
+            "before": "2026-12-18T23:09:53.411Z",
+            "name": "DFStringFlipTimeStampDynamicString"
+          },
+          {
+            "after": "1bd50af8908803200b298edb1cdd7ae4ac9528a1",
+            "before": "38965c6f19514eda8e31b93cb287588daa0d0317",
+            "name": "FStringFlagRepoGitHashFastString"
+          },
+          {
+            "after": "2026-12-19T01:24:03.692Z",
+            "before": "2026-12-18T23:09:53.411Z",
+            "name": "FStringFlipTimeStampFastString"
+          }
+        ],
+        "removed": [],
+        "unchanged": 27750
+      }
+    },
+    "LuaPackages": {
+      "current": "0a93be88fdb547f4860cbef771b6a638a70fff9688ab04f642d8b0bb30339e20",
+      "files": {
+        "added": [],
+        "changed": [
+          "extracontent-models/CrossExpVoiceDataModelPatch/CrossExpVoiceDataModelPatch/instances.json",
+          "extracontent-models/InExperience/InExperience/instances.json",
+          "extracontent-models/UniversalApp/UniversalApp/instances.json",
+          "index.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 102
+      },
+      "previous": "fa76ffe71d7a927cabcc393a9031ba381f0954302f115991fc165f4e1358d30d",
+      "semantic": {
+        "localizations": [],
+        "sources": {
+          "added": [],
+          "changed": [],
+          "removed": [],
+          "unchanged": 0
+        }
+      }
+    },
+    "Native": {
+      "current": "99ffeed38a2e85895078163d12d8a6aa3e16e3c35913ff338e2e22071aa89fc4",
+      "files": {
+        "added": [],
+        "changed": [
+          "metadata.json",
+          "pe.json",
+          "strings/ascii.txt",
+          "strings/identifiers.txt",
+          "strings/utf16.txt",
+          "strings/utf8.txt"
+        ],
+        "removed": [],
+        "unchanged": 8
+      },
+      "previous": "675789ec113d795021f5c718c2bfccdecfe12fdeac9cbeb33006e41b594b2519",
+      "semantic": null
+    }
+  },
+  "schemaVersion": 1
+}

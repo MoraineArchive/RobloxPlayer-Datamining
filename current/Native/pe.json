@@ -3,26 +3,26 @@
     "AmdPowerXpressRequestHighPerformance",
     "NvOptimusEnablement"
   ],
-  "fileBytes": 150098896,
+  "fileBytes": 150101968,
   "imageSize": 160911360,
   "imports": [
     "RobloxPlayerBeta.dll"
   ],
   "machine": 34404,
-  "peTimestamp": 457118602,
+  "peTimestamp": 1141258681,
   "sections": [
     {
       "characteristics": 32,
       "name": ".text",
       "rawOffset": 1536,
-      "rawSize": 110330880,
+      "rawSize": 110333440,
       "virtualAddress": 4096,
-      "virtualSize": 110330460
+      "virtualSize": 110333148
     },
     {
       "characteristics": 1610612768,
       "name": ".rodata",
-      "rawOffset": 110332416,
+      "rawOffset": 110334976,
       "rawSize": 2560,
       "virtualAddress": 110338048,
       "virtualSize": 2288
@@ -30,31 +30,31 @@
     {
       "characteristics": 1073741888,
       "name": ".rdata",
-      "rawOffset": 110334976,
-      "rawSize": 30822912,
+      "rawOffset": 110337536,
+      "rawSize": 30823424,
       "virtualAddress": 110342144,
-      "virtualSize": 30822532
+      "virtualSize": 30823124
     },
     {
       "characteristics": 3221225536,
       "name": ".data",
-      "rawOffset": 141157888,
+      "rawOffset": 141160960,
       "rawSize": 3577344,
       "virtualAddress": 141168640,
-      "virtualSize": 14362460
+      "virtualSize": 14362780
     },
     {
       "characteristics": 1073741888,
       "name": "",
-      "rawOffset": 144735232,
-      "rawSize": 3282944,
+      "rawOffset": 144738304,
+      "rawSize": 3283456,
       "virtualAddress": 155533312,
-      "virtualSize": 3282924
+      "virtualSize": 3283020
     },
     {
       "characteristics": 3221225536,
       "name": ".didat",
-      "rawOffset": 148018176,
+      "rawOffset": 148021760,
       "rawSize": 512,
       "virtualAddress": 158818304,
       "virtualSize": 376
@@ -62,7 +62,7 @@
     {
       "characteristics": 3221225536,
       "name": "CPADinfo",
-      "rawOffset": 148018688,
+      "rawOffset": 148022272,
       "rawSize": 512,
       "virtualAddress": 158822400,
       "virtualSize": 56
@@ -70,7 +70,7 @@
     {
       "characteristics": 1073741888,
       "name": "_RDATA",
-      "rawOffset": 148019200,
+      "rawOffset": 148022784,
       "rawSize": 1024,
       "virtualAddress": 158826496,
       "virtualSize": 560
@@ -78,15 +78,15 @@
     {
       "characteristics": 1073741888,
       "name": "ls",
-      "rawOffset": 148020224,
+      "rawOffset": 148023808,
       "rawSize": 137216,
       "virtualAddress": 158830592,
-      "virtualSize": 136928
+      "virtualSize": 136960
     },
     {
       "characteristics": 3254779968,
       "name": ".xbld",
-      "rawOffset": 148157440,
+      "rawOffset": 148161024,
       "rawSize": 512,
       "virtualAddress": 158969856,
       "virtualSize": 445
@@ -94,7 +94,7 @@
     {
       "characteristics": 3221225536,
       "name": ".rsrc",
-      "rawOffset": 148157952,
+      "rawOffset": 148161536,
       "rawSize": 761344,
       "virtualAddress": 158973952,
       "virtualSize": 761016
@@ -102,15 +102,15 @@
     {
       "characteristics": 1107296320,
       "name": ".reloc",
-      "rawOffset": 148919296,
-      "rawSize": 1167360,
+      "rawOffset": 148922880,
+      "rawSize": 1166848,
       "virtualAddress": 159735808,
-      "virtualSize": 1166896
+      "virtualSize": 1166796
     },
     {
       "characteristics": 3221225536,
       "name": "tempest",
-      "rawOffset": 150086656,
+      "rawOffset": 150089728,
       "rawSize": 512,
       "virtualAddress": 160903168,
       "virtualSize": 20
@@ -118,18 +118,18 @@
     {
       "characteristics": 3221225536,
       "name": ".byfron",
-      "rawOffset": 150087168,
+      "rawOffset": 150090240,
       "rawSize": 1024,
       "virtualAddress": 160907264,
       "virtualSize": 594
     }
   ],
-  "sha256": "19eac8f830837a0f9cd2b966131bf9e59309b68c784d3bd69616d23228e815ff",
+  "sha256": "0b173bbf7444c8e7f479638b08c9fc6718d24ec0aaca60cea00577a75c30a1a4",
   "signing": {
     "certificates": [
       {
         "revision": 512,
-        "sha256": "d6af48a55f6f07ed27d49048eac5bc82f117d3a79da9be70ef1fce5380abd4d9",
+        "sha256": "7f27adf195a0743987f77a25b98c1d6a9071d110ba372ea9dcceb7b082f8fcb4",
         "size": 10704,
         "type": 2
       }
@@ -140,8 +140,8 @@
   "versionResource": {
     "fileFlags": 0,
     "fileType": 1,
-    "fileVersion": "0.751.0.40490",
-    "productVersion": "0.751.0.40490"
+    "fileVersion": "0.751.0.40498",
+    "productVersion": "0.751.0.40498"
   },
   "warnings": []
 }
