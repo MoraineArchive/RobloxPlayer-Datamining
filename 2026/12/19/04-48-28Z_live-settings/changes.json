@@ -1,0 +1,56 @@
+{
+  "build": {
+    "engineRevision": 1,
+    "guid": "version-c1f9d027352b4852",
+    "manifestFiles": 2864,
+    "packages": 22,
+    "version": "0.751.0.7511602"
+  },
+  "datasets": {
+    "LiveSettings": {
+      "current": "db33faefc867f170b570aad3125e80f21075b511b6c28a61a0eb1aac4c5e35f5",
+      "files": {
+        "added": [],
+        "changed": [
+          "current.json",
+          "metadata.json"
+        ],
+        "removed": [],
+        "unchanged": 0
+      },
+      "previous": "42b8b07a58c3baa7c2bdc3250f051d6d0d5887acaa1e91f128fb6775ae47879f",
+      "semantic": {
+        "added": [
+          "FFlagVideoCaptureWindowsAvoidMJPEG"
+        ],
+        "changed": [
+          {
+            "after": "66c5e1d33eb249281642df3155851a64438f5bb7",
+            "before": "a07c6e65ed68a908eb7e442fa848161485f3165d",
+            "name": "DFStringFlagRepoGitHashDynamicString"
+          },
+          {
+            "after": "2026-12-19T04:02:28.564Z",
+            "before": "2026-12-19T02:02:41.247Z",
+            "name": "DFStringFlipTimeStampDynamicString"
+          },
+          {
+            "after": "66c5e1d33eb249281642df3155851a64438f5bb7",
+            "before": "a07c6e65ed68a908eb7e442fa848161485f3165d",
+            "name": "FStringFlagRepoGitHashFastString"
+          },
+          {
+            "after": "2026-12-19T04:02:28.564Z",
+            "before": "2026-12-19T02:02:41.247Z",
+            "name": "FStringFlipTimeStampFastString"
+          }
+        ],
+        "removed": [
+          "FFlagVideoCaptureWindowsAvoidMJPEG_Staged"
+        ],
+        "unchanged": 27750
+      }
+    }
+  },
+  "schemaVersion": 1
+}
